@@ -57,8 +57,8 @@
     { "id": "soir", "nom": "Récupération le soir même", "prix": 150, "offres": ["essentiel", "signature"] }
   ],
   "zones": [
-    { "id": "z1", "nom": "Jusqu'à 1 h de route d'Arcueil (Paris et Île-de-France)", "prix": 0 },
-    { "id": "z2", "nom": "Entre 1 h et 1 h 30 de route", "prix": 100 },
+    { "id": "z1", "nom": "Paris et Île-de-France", "prix": 0 },
+    { "id": "z2", "nom": "Hors Île-de-France, jusqu'à 100 km de Paris", "prix": 100 },
     { "id": "z3", "nom": "Plus loin", "prix": null }
   ],
   "entreprise": {

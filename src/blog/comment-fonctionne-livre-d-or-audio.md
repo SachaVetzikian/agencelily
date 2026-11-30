@@ -3,7 +3,7 @@ title: "Comment fonctionne un livre d'or audio ? Guide complet"
 h1: "Comment fonctionne un livre d'or audio ? Le guide complet"
 meta: "Comment fonctionne un livre d'or audio (audio guest book) : téléphone vintage, message d'accueil, enregistrement, récupération des messages."
 extrait: "Un téléphone vintage, un message d'accueil, un bip : le livre d'or audio est simple à utiliser. Voici comment il fonctionne, de l'installation à la récupération des messages."
-enBref: "Un livre d'or audio, ou audio guest book, est un téléphone vintage transformé en enregistreur. Vos invités décrochent le combiné, écoutent votre message d'accueil personnalisé et laissent témoignage, vœux ou anecdote drôle après le bip. Après la fête, vous recevez tous les messages par lien en ligne. Chez Agence Lily, il est livré et installé à Paris et en Île-de-France, dès 300 €."
+enBref: "Un livre d'or audio, ou audio guest book, est un téléphone vintage transformé en enregistreur. Vos invités décrochent le combiné, écoutent votre message d'accueil personnalisé et laissent témoignage, vœux ou anecdote drôle après le bip. Après la fête, vous retrouvez tous les messages en ligne sous 24 h. Chez Agence Lily, il est livré et installé à Paris et en Île-de-France, dès 420 €."
 image: "/assets/photos/trio-message.webp"
 banniere: "/assets/photos/hero-livre-dor.webp"
 date: 2026-09-26
@@ -15,11 +15,11 @@ faq:
   - q: "Faut-il une prise électrique ?"
     a: "<strong>Une simple prise dans la salle suffit.</strong> Le téléphone peut aussi être installé en extérieur : nous nous occupons du branchement."
   - q: "Combien de temps dure la location ?"
-    a: "<strong>3 heures avec l'Essentiel, toute la soirée avec la Signature.</strong> Vous pouvez ajouter des heures à l'Essentiel, et nous récupérons le téléphone le lendemain."
+    a: "<strong>Toute la soirée, dans toutes les formules.</strong> Nous récupérons la borne le lendemain matin, ou le soir même en option (150 €)."
   - q: "Quand récupère-t-on les messages ?"
-    a: "<strong>Sous 2 semaines, par lien de téléchargement</strong> (48 h avec l'option express). Avec le coffret souvenir (clé USB dans un écrin), vous les avez aussi sur un support à ranger avec vos photos."
+    a: "<strong>Sous 24 h, sur votre espace en ligne.</strong> Avec le coffret écrin (inclus dans la Signature), vous les avez aussi sur une clé USB à ranger avec vos photos."
   - q: "Combien coûte un livre d'or audio ?"
-    a: "<strong>À partir de 300 €</strong>, livraison et installation comprises à Paris et en Île-de-France. Le prix exact dépend de la formule et de la durée : vous le recevez sur devis sous 24 h."
+    a: "<strong>Dès 249 € en click & collect</strong>, 420 € livré et installé à Paris et en Île-de-France, 650 € avec la vidéo et la mise en scène. Votre devis s'affiche dès que vous choisissez votre formule."
 ressources:
   - titre: "Livre d'or audio et vidéo sur téléphone vintage"
     url: "/livre-d-or-audio-video/"
@@ -61,7 +61,7 @@ ressources:
 
 **La plupart des messages durent de 30 secondes à 2 minutes.** Certains invités reviennent plusieurs fois dans la soirée, souvent en groupe. Les messages sont illimités.
 
-**Avec la formule Signature, un espace filmé enregistre aussi leur visage.** Vous gardez la voix et l'expression de chacun. C'est notre formule la plus choisie.
+**Avec la formule Signature, une tablette enregistre aussi leur visage, dans un coin habillé de draps et de fleurs.** Vous gardez la voix et l'expression de chacun. C'est notre formule la plus choisie.
 
 {% set avisIndex = 0 %}{% include "partials/blog-avis.njk" %}
 
@@ -75,10 +75,10 @@ ressources:
 
 | Formule | Ce que vous gardez | Pour qui |
 |---|---|---|
-| Essentiel (300 €) | Les voix de vos invités, pendant 3 h | Petits comités, anniversaires, baptêmes |
-| Signature (600 €) | Les voix et les visages, toute la soirée, avec 1 h d'animation | La plupart des mariages et grandes fêtes |
+| Essentiel (420 €) | Les voix de vos invités, toute la soirée | Petits comités, anniversaires, baptêmes |
+| Signature (650 €) | Les voix et les visages, avec la mise en scène et le coffret écrin | La plupart des mariages et grandes fêtes |
 
-Besoin de plus de messages encore ? Ajoutez une heure d'animation (100 €) à la Signature.
+Besoin de plus de messages encore ? Ajoutez un animateur (60 € de l'heure, 2 h minimum).
 
 {% set ctaTitre = "Trouvez la bonne formule pour votre date" %}{% include "partials/blog-cta.njk" %}
 

@@ -3,7 +3,7 @@ title: "Comment faire participer les invités timides à un mariage | Agence Lil
 h1: "Comment faire participer les invités timides à un mariage"
 meta: "Invités réservés, discrets ou mal à l'aise en groupe ? Nos conseils pour les inclure dans votre mariage sans les forcer, du vin d'honneur au livre d'or audio."
 extrait: "Dans chaque mariage, il y a ceux qui prennent le micro sans qu'on leur demande, et ceux qui rasent les murs avec leur coupe. Voici comment donner une place aux seconds, sans les mettre au supplice."
-enBref: "Un invité timide participe volontiers quand il n'est ni seul, ni exposé, ni pris par surprise. Proposez des animations qui se vivent en petit comité, donnez-lui un rôle concret, prévenez à l'avance de ce qui l'attend et laissez toujours une porte de sortie. Le livre d'or audio s'y prête bien, puisqu'on y parle à l'oreille, sans public. Avec la formule Signature d'Agence Lily, un animateur passe une heure au cocktail à aller chercher les invités, y compris les plus réservés."
+enBref: "Un invité timide participe volontiers quand il n'est ni seul, ni exposé, ni pris par surprise. Proposez des animations qui se vivent en petit comité, donnez-lui un rôle concret, prévenez à l'avance de ce qui l'attend et laissez toujours une porte de sortie. Le livre d'or audio s'y prête bien, puisqu'on y parle à l'oreille, sans public. Chez Agence Lily, un animateur en option va chercher les invités au cocktail, y compris les plus réservés."
 image: "/assets/photos/formule-animateur.webp"
 banniere: "/assets/photos/blog-animation-mariage.webp"
 date: 2026-12-08
@@ -16,10 +16,10 @@ faq:
     a: "<strong>Celles qui désignent quelqu'un au hasard devant la salle.</strong> Les jeux où l'on appelle un invité au micro ou sur la piste mettent souvent les timides au supplice."
   - q: "Le livre d'or audio convient-il aux invités timides ?"
     a: "<strong>Oui, plutôt bien.</strong> On parle dans un combiné, sans public ni caméra braquée, et on peut venir à plusieurs. Beaucoup d'invités réservés s'y sentent plus à l'aise que devant un micro."
-  - q: "À quoi sert l'heure d'animation de la formule Signature ?"
+  - q: "À quoi sert l'animateur en option ?"
     a: "<strong>À aller chercher les invités pendant le cocktail.</strong> L'animateur explique le principe, rassure ceux qui hésitent et forme des petits groupes autour du téléphone."
   - q: "Peut-on prolonger l'animation ?"
-    a: "<strong>La Signature en comprend déjà une pendant le cocktail.</strong> Avec l'Essentiel, vous pouvez ajouter une heure d'animation en option, à 100 €."
+    a: "<strong>Oui, avec l'Essentiel comme avec la Signature.</strong> L'animateur coûte 60 € de l'heure, avec 2 h minimum."
 ressources:
   - titre: "Livre d'or vidéo installé et animé"
     url: "/livre-d-or-video/"
@@ -37,7 +37,7 @@ Vous les voyez sûrement déjà. Le collègue de votre conjoint qui ne connaît 
 
 Ils sont venus, ils sont contents d'être là. Ils n'ont simplement aucune envie d'être au centre de l'attention.
 
-Je m'appelle Sacha, et avec Agence Lily j'installe des livres d'or audio et vidéo dans des mariages. Une bonne partie de mon travail, pendant le cocktail, consiste justement à aller chercher ces invités-là. J'en retiens qu'un timide participe volontiers, à condition de ne se sentir ni seul ni exposé.
+Je m'appelle Sacha, et avec Agence Lily j'installe des livres d'or audio et vidéo dans des mariages. Quand nous animons sur place, une bonne partie du travail, pendant le cocktail, consiste justement à aller chercher ces invités-là. J'en retiens qu'un timide participe volontiers, à condition de ne se sentir ni seul ni exposé.
 
 Voici comment s'y prendre.
 
@@ -100,11 +100,11 @@ Quelques réglages aident encore. Un téléphone placé en léger retrait du pas
 
 Un téléphone posé sur une table attend. Un animateur, lui, va vers les gens.
 
-Avec notre formule Signature, un membre de l'équipe passe une heure au cocktail à faire exactement ça. Il repère les invités qui tournent autour du téléphone sans oser, et ceux qui disent « Ah non, moi je ne sais pas parler ». Il ne les force pas. Il explique, il plaisante un peu, il propose de venir avec un ami, il lance une idée de phrase. Souvent, il commence par un groupe de copains enthousiastes, et les plus discrets suivent, rassurés par l'exemple.
+Avec l'option animateur, un membre de l'équipe passe le cocktail à faire exactement ça. Il repère les invités qui tournent autour du téléphone sans oser, et ceux qui disent « Ah non, moi je ne sais pas parler ». Il ne les force pas. Il explique, il plaisante un peu, il propose de venir avec un ami, il lance une idée de phrase. Souvent, il commence par un groupe de copains enthousiastes, et les plus discrets suivent, rassurés par l'exemple.
 
 Les messages de ces invités-là sont souvent parmi les plus touchants. Ceux qui parlent peu choisissent leurs mots.
 
-Avec l'Essentiel, une heure d'animation en option coûte 100 €. Tout le fonctionnement est détaillé sur notre page [livre d'or vidéo](/livre-d-or-video/).
+L'animateur coûte 60 € de l'heure, 2 h minimum, avec l'Essentiel comme avec la Signature. Tout le fonctionnement est détaillé sur notre page [livre d'or vidéo](/livre-d-or-video/).
 
 ## 🎥 Et la vidéo, pour les timides ?
 

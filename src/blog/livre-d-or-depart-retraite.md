@@ -3,7 +3,7 @@ title: "Livre d'or de départ à la retraite : idées et messages | Agence Lily"
 h1: "Livre d'or de départ à la retraite : idées originales et messages"
 meta: "Idées de livre d'or retraite original pour un pot de départ : téléphone vintage, vidéo, carnet d'anecdotes, messages drôles ou émouvants. Paris et Île-de-France."
 extrait: "La carte signée par tout l'étage, on connaît. Pour un départ à la retraite, un livre d'or original garde les voix des collègues, leurs anecdotes et leurs blagues."
-enBref: "Pour un départ à la retraite, le livre d'or le plus original est un téléphone vintage installé pendant le pot de départ. Chaque collègue décroche et laisse un message vocal, drôle ou émouvant, au futur retraité. La version vidéo garde aussi les visages. Chez Agence Lily, le livre d'or audio est livré et installé dans vos locaux ou dans la salle de réception, à Paris et en Île-de-France, dès 300 €."
+enBref: "Pour un départ à la retraite, le livre d'or le plus original est un téléphone vintage installé pendant le pot de départ. Chaque collègue décroche et laisse un message vocal, drôle ou émouvant, au futur retraité. La version vidéo garde aussi les visages. Chez Agence Lily, le livre d'or audio est livré et installé dans vos locaux ou dans la salle de réception, à Paris et en Île-de-France, dès 420 €."
 image: "/assets/photos/formule-animateur.webp"
 banniere: "/assets/photos/occasion-entreprise.webp"
 date: 2026-11-06
@@ -16,9 +16,9 @@ faq:
   - q: "Peut-on installer le livre d'or dans nos bureaux ?"
     a: "<strong>Oui, il suffit d'une petite table et d'une prise électrique.</strong> Nous installons et testons le téléphone dans vos locaux ou dans la salle que vous avez réservée."
   - q: "La formule Essentiel suffit-elle pour un pot de départ ?"
-    a: "<strong>Le plus souvent, oui.</strong> La borne reste 3 h, ce qui couvre la plupart des pots. Pour une soirée plus longue, la Signature garde la borne toute la soirée."
+    a: "<strong>Le plus souvent, oui.</strong> La borne reste toute la journée et la soirée, ce qui couvre largement un pot de départ."
   - q: "Comment offrir les messages au retraité ?"
-    a: "<strong>Avec le coffret souvenir à 50 €</strong>, une clé USB dans un écrin. Les messages sont aussi disponibles en téléchargement sous 2 semaines."
+    a: "<strong>Avec le coffret écrin</strong>, une clé USB dans un écrin (50 € avec l'Essentiel, inclus dans la Signature). Les messages sont aussi en ligne sous 24 h."
 ressources:
   - titre: "Livre d'or entreprise, retraite et départ"
     url: "/livre-d-or-entreprise/"
@@ -109,19 +109,19 @@ Pensez aussi aux anciens collègues. Un départ à la retraite fait revenir des 
 
 Et ceux qui ne pourront pas venir ? Un collègue en déplacement, une ancienne partie vivre en Bretagne. Rien ne les empêche d'enregistrer un message vocal sur leur smartphone et de vous l'envoyer. Vous l'ajouterez aux autres fichiers, et le retraité aura tout au même endroit.
 
-Nous installons et testons le téléphone sur place, à Paris et en Île-de-France, avant l'arrivée des premiers invités. La livraison est offerte à Paris et en petite couronne.
+Nous installons et testons le téléphone sur place, à Paris et en Île-de-France, avant l'arrivée des premiers invités. Le déplacement est compris dans toute l'Île-de-France.
 
 ## 🎁 L'offrir au futur retraité
 
-Les messages arrivent en téléchargement sous 2 semaines, ou sous 48 h avec l'option express à 30 €. Pratique si vous voulez les remettre au retraité pendant qu'il a encore la tête au bureau.
+Les messages arrivent en ligne sous 24 h. Pratique si vous voulez les remettre au retraité pendant qu'il a encore la tête au bureau.
 
-Le coffret souvenir, à 50 €, contient une clé USB dans un écrin. Un vrai cadeau à lui tendre, qui complète très bien le cadeau collectif. La touche florale, à 50 € aussi, habille la table du téléphone pour que l'ensemble ait de l'allure sur les photos.
+Le coffret écrin contient une clé USB avec tous les messages. Un vrai cadeau à lui tendre, qui complète très bien le cadeau collectif. Avec la Signature, des draps et des fleurs habillent le coin du téléphone pour que l'ensemble ait de l'allure sur les photos.
 
 ## 💶 Quelle formule pour un pot de départ ?
 
-L'Essentiel, à 300 €, couvre la plupart des pots de départ. Le livre d'or audio, la borne pendant 3 h, les messages illimités, la livraison et l'installation.
+L'Essentiel, à 420 €, couvre la plupart des pots de départ. La borne et le téléphone vintage, les messages illimités, la livraison et l'installation.
 
-Pour une vraie soirée de départ, avec dîner et discours, la Signature à 600 € ajoute le livre d'or vidéo, une heure d'animation pendant le cocktail et la borne toute la soirée. L'animateur va chercher les collègues un par un, y compris ceux qui jurent qu'ils n'ont « rien d'intéressant à raconter ». Et avec l'Essentiel, une heure d'animation en option coûte 100 €.
+Pour une vraie soirée de départ, avec dîner et discours, la Signature à 650 € ajoute le livre d'or vidéo, les draps et les fleurs, et le coffret écrin. Un animateur en option (60 € de l'heure, 2 h minimum) va chercher les collègues un par un, y compris ceux qui jurent qu'ils n'ont « rien d'intéressant à raconter ».
 
 Tous les détails sont sur notre page [tarifs](/tarifs/).
 

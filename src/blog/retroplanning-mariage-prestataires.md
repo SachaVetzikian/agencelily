@@ -3,7 +3,7 @@ title: "Rétroplanning de mariage : quand réserver chaque prestataire ? | Agenc
 h1: "Rétroplanning de mariage : quand réserver chaque prestataire ?"
 meta: "Lieu, traiteur, photographe, DJ, animations, livre d'or audio : dans quel ordre et avec quelle avance réserver vos prestataires de mariage. Nos conseils de calendrier."
 extrait: "Le lieu d'abord, le livre d'or plus tard, mais pas trop. Voici dans quel ordre réserver vos prestataires de mariage, avec des fourchettes de délais prudentes et quelques pièges à éviter."
-enBref: "Réservez d'abord le lieu, car il fixe la date et conditionne tout le reste. Viennent ensuite le traiteur, puis le photographe et le vidéaste, puis le DJ. Les animations et le livre d'or audio se réservent plus tard, souvent quelques mois avant, mais plus tôt pour un samedi de printemps ou d'été. Les délais donnés ici sont des repères à ajuster selon votre date, votre région et vos coups de cœur. Chez Agence Lily, une date se bloque avec un acompte de 50 %."
+enBref: "Réservez d'abord le lieu, car il fixe la date et conditionne tout le reste. Viennent ensuite le traiteur, puis le photographe et le vidéaste, puis le DJ. Les animations et le livre d'or audio se réservent plus tard, souvent quelques mois avant, mais plus tôt pour un samedi de printemps ou d'été. Les délais donnés ici sont des repères à ajuster selon votre date, votre région et vos coups de cœur. Chez Agence Lily, une date se bloque avec un acompte de 30 %."
 image: "/assets/photos/formule-audio.webp"
 banniere: "/assets/photos/hero-paris.webp"
 date: 2026-12-11
@@ -17,7 +17,7 @@ faq:
   - q: "Quand réserver un livre d'or audio pour un mariage ?"
     a: "<strong>Quelques mois avant, en général.</strong> Pour un samedi entre le printemps et la fin de l'été, mieux vaut s'y prendre plus tôt. Une réservation tardive reste possible si la date est encore libre."
   - q: "Comment réserver une date chez Agence Lily ?"
-    a: "<strong>Avec un acompte de 50 %.</strong> Si vous réglez la totalité à la réservation, vous bénéficiez de 15 % de remise."
+    a: "<strong>Avec un acompte de 30 %</strong>, en ligne ou par virement. Le solde se règle 7 jours avant le mariage."
   - q: "Peut-on organiser un mariage en moins d'un an ?"
     a: "<strong>Oui, avec un peu de souplesse.</strong> Un vendredi, un dimanche ou une date hors saison libèrent beaucoup de possibilités, chez les lieux comme chez les prestataires."
 ressources:
@@ -91,9 +91,9 @@ On arrive à notre spécialité. Le livre d'or est souvent l'un des derniers pre
 
 Attention quand même à ne pas trop attendre. Comme pour le photographe, chaque téléphone ne sert qu'à une fête à la fois, et les samedis de printemps et d'été restent les plus demandés.
 
-**Quand s'y prendre ?** Trois à six mois avant est un bon repère. Plus tôt pour un samedi de belle saison, surtout si vous voulez la formule Signature, avec la vidéo et l'heure d'animation pendant le cocktail. Et si vous lisez ceci à six semaines du mariage, demandez quand même, votre date est peut-être encore libre.
+**Quand s'y prendre ?** Trois à six mois avant est un bon repère. Plus tôt pour un samedi de belle saison, surtout si vous voulez la formule Signature, avec la vidéo et la mise en scène. Et si vous lisez ceci à six semaines du mariage, demandez quand même, votre date est peut-être encore libre.
 
-Chez Agence Lily, la formule Essentiel coûte 300 € et la Signature 600 €, livraison et installation comprises. Un acompte de 50 % suffit à bloquer votre date, et le paiement intégral à la réservation donne droit à 15 % de remise. Tout le détail se trouve sur notre page [livre d'or de mariage](/livre-d-or-mariage/).
+Chez Agence Lily, la formule Essentiel coûte 420 € et la Signature 650 €, livraison et installation comprises. Un acompte de 30 % suffit à bloquer votre date. Tout le détail se trouve sur notre page [livre d'or de mariage](/livre-d-or-mariage/).
 
 ## 📋 Le récapitulatif
 

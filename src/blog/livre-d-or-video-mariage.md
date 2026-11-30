@@ -3,7 +3,7 @@ title: "Livre d'or vidéo de mariage : comment ça marche ? | Agence Lily"
 h1: "Livre d'or vidéo de mariage : comment ça marche ?"
 meta: "Téléphone vintage, caméra, animation, fichiers reçus après la fête : le livre d'or vidéo de mariage expliqué étape par étape, avec son prix à Paris et en Île-de-France."
 extrait: "Un téléphone vintage, une caméra discrète, et vos invités qui vous parlent les yeux dans le vague, comme au téléphone. Voici comment se déroule un livre d'or vidéo, de la réservation jusqu'aux fichiers."
-enBref: "Le livre d'or vidéo associe un téléphone vintage et une caméra. Vos invités décrochent, écoutent votre message d'accueil et vous parlent après le bip, pendant que la caméra filme leur visage. Chez Agence Lily, il fait partie de la formule Signature à 600 €, avec une heure d'animation pendant le cocktail et la borne toute la soirée. Vous recevez l'audio et la vidéo séparément, en téléchargement sous 2 semaines, ou sous 48 h avec l'option express à 30 €."
+enBref: "Le livre d'or vidéo associe un téléphone vintage et une caméra. Vos invités décrochent, écoutent votre message d'accueil et vous parlent après le bip, pendant que la caméra filme leur visage. Chez Agence Lily, il fait partie de la formule Signature à 650 €, avec les draps, les fleurs et le coffret écrin. Vous retrouvez l'audio et la vidéo séparément, en ligne sous 24 h."
 image: "/assets/photos/formule-video.webp"
 banniere: "/assets/photos/hero-video.webp"
 date: 2026-12-01
@@ -11,15 +11,15 @@ publication: 2026-12-01
 draft: true
 faq:
   - q: "Combien coûte un livre d'or vidéo de mariage ?"
-    a: "<strong>600 € avec la formule Signature</strong>, qui comprend aussi le livre d'or audio, une heure d'animation pendant le cocktail, la borne toute la soirée, la livraison et l'installation."
+    a: "<strong>650 € avec la formule Signature</strong>, qui comprend aussi le livre d'or audio, les draps et les fleurs, le coffret écrin, la livraison et l'installation."
   - q: "Les invités doivent-ils parler face caméra ?"
     a: "<strong>Non, ils parlent au téléphone.</strong> La caméra filme pendant qu'ils s'adressent à vous dans le combiné, ce qui donne des visages beaucoup plus naturels qu'un face-à-face avec un objectif."
   - q: "Le livre d'or vidéo remplace-t-il le vidéaste ?"
     a: "<strong>Non, les deux se complètent.</strong> Le vidéaste raconte votre journée. Le livre d'or vidéo recueille ce que chacun de vos invités a envie de vous dire."
   - q: "Sous quel format reçoit-on les messages ?"
-    a: "<strong>En téléchargement, avec l'audio et la vidéo séparés</strong>, sous 2 semaines. L'option express à 30 € réduit ce délai à 48 h."
+    a: "<strong>Sur votre espace en ligne, avec l'audio et la vidéo séparés</strong>, sous 24 h."
   - q: "Peut-on avoir seulement l'audio ?"
-    a: "<strong>Oui, avec la formule Essentiel à 300 €.</strong> Le téléphone reste 3 heures et vous recevez les messages vocaux, sans la vidéo ni l'animation."
+    a: "<strong>Oui, avec la formule Essentiel à 420 €.</strong> Le téléphone reste toute la soirée et vous recevez les messages vocaux, sans la vidéo ni la mise en scène."
 ressources:
   - titre: "Location de livre d'or vidéo à Paris et en Île-de-France"
     url: "/livre-d-or-video/"
@@ -55,7 +55,7 @@ La caméra reste visible, simplement discrète. Personne n'est filmé à son ins
 
 ## 🗓️ Avant le mariage
 
-Tout commence par la réservation. Un acompte de 50 % bloque votre date, et le paiement intégral à la réservation donne droit à 15 % de remise.
+Tout commence par la réservation. Un acompte de 30 % bloque votre date, en ligne ou par virement, et le solde se règle 7 jours avant.
 
 Ensuite, deux choses à préparer de votre côté.
 
@@ -69,7 +69,7 @@ Nous arrivons avant vos invités. On installe le téléphone, la borne vidéo (a
 
 Puis le cocktail commence.
 
-C'est là que l'heure d'animation entre en jeu. Un membre de l'équipe va chercher les invités, explique le principe en deux mots, rassure ceux qui hésitent. Les groupes se forment, les témoins s'entraînent les uns les autres, un oncle demande s'il peut chanter. Il peut.
+C'est là que l'animateur en option entre en jeu. Un membre de l'équipe va chercher les invités, explique le principe en deux mots, rassure ceux qui hésitent. Les groupes se forment, les témoins s'entraînent les uns les autres, un oncle demande s'il peut chanter. Il peut.
 
 Cette heure compte énormément. Un téléphone seul attend qu'on vienne à lui, alors qu'un animateur crée le mouvement, et le mouvement attire les autres. Vous, pendant ce temps, vous êtes ailleurs, en photos ou en train d'embrasser votre grand-tante, et c'est très bien comme ça.
 
@@ -85,9 +85,9 @@ Un conseil, si le dîner a lieu dans une autre salle que le cocktail. Parlez-en 
 
 ## 📦 Après la fête, les fichiers
 
-Sous 2 semaines, vous recevez vos messages en téléchargement. L'audio et la vidéo arrivent séparément, ce qui laisse de la liberté pour la suite (réécouter les voix seules dans la voiture, ou monter un petit film pour les parents).
+Sous 24 h, vous retrouvez vos messages en ligne. L'audio et la vidéo arrivent séparément, ce qui laisse de la liberté pour la suite (réécouter les voix seules dans la voiture, ou monter un petit film pour les parents).
 
-Si vous êtes pressés, l'option express à 30 € réduit ce délai à 48 h. Et le coffret souvenir, une clé USB dans un écrin, existe en option à 50 €, pour ceux qui préfèrent un objet à un lien de téléchargement.
+Et le coffret écrin, une clé USB dans un écrin, est inclus, pour ceux qui préfèrent un objet à un lien.
 
 Petit avertissement quand même. Prévoyez du temps et des mouchoirs pour le premier visionnage.
 
@@ -115,16 +115,16 @@ Et puis il y a les messages à plusieurs, ces petites bandes serrées autour du 
 
 ## 💶 Le prix, et ce qu'il comprend
 
-Chez nous, le livre d'or vidéo fait partie de la formule Signature, à 600 €.
+Chez nous, le livre d'or vidéo fait partie de la formule Signature, à 650 €.
 
 <ul class="post-check">
 <li>✅ Le livre d'or audio et vidéo <span>→ messages illimités, voix et visage</span></li>
-<li>✅ Une heure d'animation pendant le cocktail <span>→ pour aller chercher les invités</span></li>
+<li>✅ Les draps et les fleurs aux couleurs du mariage <span>→ un vrai coin souvenir</span></li>
 <li>✅ La borne toute la soirée <span>→ récupérée le lendemain</span></li>
-<li>✅ La livraison et l'installation <span>→ offerte à Paris et en petite couronne</span></li>
+<li>✅ La livraison et l'installation <span>→ comprises dans toute l'Île-de-France</span></li>
 </ul>
 
-Au-delà de la petite couronne, les frais de déplacement figurent sur le devis. Si vous voulez prolonger l'animation, l'heure supplémentaire coûte 100 €. Et si la vidéo ne vous parle pas, la formule Essentiel à 300 € garde le livre d'or audio seul, pendant 3 h.
+Hors Île-de-France, jusqu'à 100 km de Paris, le déplacement coûte 100 €. Un animateur en option coûte 60 € de l'heure, 2 h minimum. Et si la vidéo ne vous parle pas, la formule Essentiel à 420 € garde le livre d'or audio seul, toute la soirée.
 
 ## 🏁 En résumé
 

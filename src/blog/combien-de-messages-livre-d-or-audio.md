@@ -3,7 +3,7 @@ title: "Combien de messages sur un livre d'or audio ? Ce qui fait (vraiment) la 
 h1: "Combien de messages sur un livre d'or audio ? Ce qui fait (vraiment) la différence"
 meta: "Combien de messages espérer sur un livre d'or audio ? Nombre d'invités, emplacement, moment, message d'accueil et surtout animation. Ce qui fait varier le résultat, expliqué par un loueur."
 extrait: "Certains livres d'or audio débordent de messages, d'autres restent étonnamment silencieux. La taille de la fête compte moins qu'on ne le croit. Voici ce qui fait vraiment la différence."
-enBref: "Le nombre de messages sur un livre d'or audio dépend moins du nombre d'invités que de quatre leviers, l'emplacement du téléphone, le moment choisi, le message d'accueil et l'animation. Un animateur qui va chercher les invités change nettement le résultat. Chez Agence Lily, la formule Signature à 600 € comprend une heure d'animation pendant le cocktail et la borne toute la soirée."
+enBref: "Le nombre de messages sur un livre d'or audio dépend moins du nombre d'invités que de quatre leviers, l'emplacement du téléphone, le moment choisi, le message d'accueil et l'animation. Un animateur qui va chercher les invités change nettement le résultat. Chez Agence Lily, un animateur en option (60 € de l'heure) va chercher les invités, et la borne reste toute la soirée dans toutes les formules."
 image: "/assets/photos/formule-animateur.webp"
 banniere: "/assets/photos/blog-animation-mariage.webp"
 date: 2026-11-24
@@ -12,13 +12,13 @@ faq:
   - q: "Combien de messages peut-on espérer sur un livre d'or audio ?"
     a: "<strong>Cela dépend surtout de l'organisation, plus que du nombre d'invités.</strong> Un téléphone bien placé, annoncé au micro et animé recueille bien plus de messages qu'un téléphone oublié dans un coin."
   - q: "Y a-t-il une limite de messages ?"
-    a: "<strong>Non, les messages sont illimités</strong> dans nos deux formules, l'Essentiel à 300 € comme la Signature à 600 €."
+    a: "<strong>Non, les messages sont illimités</strong> dans toutes nos formules, du click & collect à 249 € à la Signature à 650 €."
   - q: "Un message correspond-il à un invité ?"
     a: "<strong>Rarement.</strong> Les invités viennent souvent à deux ou en bande, et se passent le combiné. Un seul message peut donc réunir plusieurs voix."
   - q: "L'animation change-t-elle vraiment le nombre de messages ?"
     a: "<strong>Oui, c'est le levier le plus efficace.</strong> L'animateur va chercher les invités qui n'auraient jamais osé, et ce sont souvent eux qui laissent les plus beaux messages."
   - q: "Peut-on ajouter du temps d'animation ?"
-    a: "<strong>Oui, avec l'Essentiel, l'heure d'animation est en option à 100 €.</strong> La Signature, elle, en comprend déjà une pendant le cocktail."
+    a: "<strong>Oui, en option avec l'Essentiel comme avec la Signature.</strong> L'animateur coûte 60 € de l'heure, avec 2 h minimum."
 ressources:
   - titre: "Location de livre d'or vidéo à Paris et en Île-de-France"
     url: "/livre-d-or-video/"
@@ -72,7 +72,7 @@ Pendant le dîner, ça ralentit forcément. Tout le monde est assis, les plats s
 
 Puis la soirée commence, et un deuxième public apparaît. Celui qui n'avait pas osé à 18 h et qui, vers minuit, a soudain beaucoup de choses à vous dire. Ces messages-là sont souvent les plus drôles, parfois les plus touchants aussi.
 
-D'où l'intérêt de la durée. Avec la formule Essentiel, la borne reste 3 h, ce qui couvre bien un vin d'honneur. Avec la Signature, elle reste toute la soirée et capte les deux vagues.
+D'où l'intérêt de la durée. Chez nous, la borne reste toute la soirée, quelle que soit la formule, et capte les deux vagues.
 
 {% set ctaTitre = "Envie d'un téléphone qui déborde ? Réservez votre date" %}{% include "partials/blog-cta.njk" %}
 
@@ -96,7 +96,7 @@ Un animateur va les chercher.
 
 Il fait le tour des groupes pendant le cocktail, explique en deux mots, tend le combiné, rassure. Il propose une idée quand l'invité sèche (« Racontez-leur comment vous les avez rencontrés »). Il sent aussi quand un groupe est prêt à y aller ensemble. Sans pression, avec le sourire, il transforme un objet de décoration en vraie animation.
 
-La formule Signature, à 600 €, comprend cette heure d'animation pendant le cocktail, ainsi que le livre d'or vidéo et la borne toute la soirée. Avec l'Essentiel, vous pouvez ajouter une heure d'animation à 100 €. Tout le fonctionnement est décrit sur notre page [livre d'or vidéo](/livre-d-or-video/).
+L'animateur est en option, à 60 € de l'heure avec 2 h minimum, avec l'Essentiel comme avec la Signature. La Signature, à 650 €, ajoute aussi le livre d'or vidéo et un coin habillé de draps et de fleurs, qui attire l'œil à lui seul. Tout le fonctionnement est décrit sur notre page [livre d'or vidéo](/livre-d-or-video/).
 
 <div class="post-callout"><p class="post-callout-title">💡 Bon à savoir</p><p><strong>Les messages recueillis grâce à l'animateur sont souvent les plus précieux.</strong> L'invité qui disait « Ah non, pas moi » finit parfois par parler plusieurs minutes.</p></div>
 
@@ -121,4 +121,4 @@ Or ces messages-là viennent rarement seuls. Ils naissent d'un invité mis à l'
 
 Oubliez le compteur. Un livre d'or réussi vous rend la voix des gens qui comptent, y compris ceux qui n'auraient jamais décroché d'eux-mêmes.
 
-Si vous voulez mettre toutes les chances de votre côté, misez sur l'animation et regardez la formule Signature sur notre page [livre d'or vidéo](/livre-d-or-video/). Pour comparer les budgets, notre article [combien coûte un livre d'or audio](/blog/combien-coute-livre-d-or-audio/) détaille chaque option.
+Si vous voulez mettre toutes les chances de votre côté, misez sur l'animateur en option et regardez la formule Signature sur notre page [livre d'or vidéo](/livre-d-or-video/). Pour comparer les budgets, notre article [combien coûte un livre d'or audio](/blog/combien-coute-livre-d-or-audio/) détaille chaque option.
