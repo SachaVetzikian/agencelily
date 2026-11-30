@@ -1,0 +1,70 @@
+{
+  "_note": "Source unique des prix du livre d'or. Le formulaire, le devis en ligne et l'acompte lisent ce fichier. Prix TTC.",
+  "tauxTva": 0.2,
+  "acompte": 0.3,
+  "validiteJours": 15,
+  "soldeAvantJours": 7,
+  "cautionClickCollect": 800,
+  "offres": [
+    {
+      "id": "signature",
+      "nom": "Signature",
+      "prix": 650,
+      "populaire": true,
+      "livree": true,
+      "accroche": "Le coin souvenir complet, livré et mis en scène",
+      "inclus": [
+        "Borne capsule, téléphone vintage et néon « laissez un message »",
+        "Tablette pour les messages vidéo",
+        "Draps et fleurs aux couleurs de votre événement",
+        "Panneau et écran d'accueil à vos prénoms",
+        "Coffret écrin avec tous les messages sur clé USB",
+        "Livraison, installation et récupération le lendemain matin",
+        "Messages sur votre espace en ligne sous 24 h"
+      ]
+    },
+    {
+      "id": "essentiel",
+      "nom": "Essentiel",
+      "prix": 420,
+      "livree": true,
+      "accroche": "Le livre d'or audio, livré et installé",
+      "inclus": [
+        "Borne capsule, téléphone vintage et néon « laissez un message »",
+        "Livraison, installation et récupération le lendemain matin",
+        "Messages sur votre espace en ligne sous 24 h"
+      ]
+    },
+    {
+      "id": "click-collect",
+      "nom": "Click & collect",
+      "prix": 249,
+      "livree": false,
+      "accroche": "Vous venez la chercher, vous la ramenez",
+      "inclus": [
+        "Borne capsule, téléphone vintage et néon « laissez un message »",
+        "Guide et vidéo de mise en place",
+        "Retrait et retour à notre atelier (caution de 800 €)",
+        "Messages sur votre espace en ligne sous 24 h"
+      ]
+    }
+  ],
+  "options": [
+    { "id": "coffret", "nom": "Coffret écrin avec tous les messages sur clé USB", "prix": 50, "offres": ["click-collect", "essentiel"] },
+    { "id": "panneau", "nom": "Panneau personnalisé à vos prénoms et à la date", "prix": 40, "offres": ["click-collect", "essentiel"] },
+    { "id": "film", "nom": "Film monté à partir des messages vidéo", "prix": 300, "offres": ["signature"] },
+    { "id": "animateur", "nom": "Animateur sur place", "prix": 60, "parHeure": true, "minHeures": 2, "offres": ["essentiel", "signature"] },
+    { "id": "soir", "nom": "Récupération le soir même", "prix": 150, "offres": ["essentiel", "signature"] }
+  ],
+  "zones": [
+    { "id": "z1", "nom": "Jusqu'à 1 h de route d'Arcueil (Paris et Île-de-France)", "prix": 0 },
+    { "id": "z2", "nom": "Entre 1 h et 1 h 30 de route", "prix": 100 },
+    { "id": "z3", "nom": "Plus loin", "prix": null }
+  ],
+  "entreprise": {
+    "nom": "Sacha Vetzikian EI, Agence Lily",
+    "siret": "981 018 138 00017",
+    "tva": "",
+    "adresse": ""
+  }
+}

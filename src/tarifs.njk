@@ -1,43 +1,43 @@
 ---
 layout: layouts/base.njk
 title: "Tarifs location livre d'or audio | Agence Lily"
-meta: "Tarifs de location d'un livre d'or audio et vidéo sur téléphone vintage : formules, options, ce qui est inclus. Paris et IDF. Devis gratuit en 24 h."
+meta: "Tarifs de location d'un livre d'or audio et vidéo sur téléphone vintage : Click & collect 249 €, Essentiel 420 €, Signature 650 €. Paris et IDF. Devis immédiat."
 ---
 {% from "partials/icon.njk" import icon, iconDefs %}{{ iconDefs() }}
 {% set crumbs = [{ nom: "Tarifs" }] %}
 {% set heroImg = "/assets/photos/hero-tarifs.webp" %}{% set heroAlt = "Téléphone vintage de livre d'or audio posé sur une table en bois" %}{% set heroEyebrow = "Prix transparents" %}
 {% set heroTitle = "Tarifs de location d'un livre d'or audio et vidéo" %}
 {% set heroIntro = "Livraison et installation comprises à Paris et en Île-de-France. Frais de déplacement indiqués sur le devis, avant toute réservation." %}
-{% set heroAside %}<div class="price-box"><strong>Dès 300 €</strong><span>formule Essentiel, livraison comprise</span></div>
+{% set heroAside %}<div class="price-box"><strong>Dès 249 €</strong><span>en click & collect, 420 € livré et installé</span></div>
 <div class="btns"><a class="btn primary" href="/devis/" data-track="devis">Réserver ma date</a><a class="btn" href="/configurateur/">Simuler mon budget</a></div>{% endset %}
 {% include "partials/hero-full.njk" %}
 
 <section class="section alt"><div class="wrap">
-<div class="section-title"><span class="eyebrow">Livre d'or</span><h2>Deux formules, un seul téléphone</h2></div>
+<div class="section-title"><span class="eyebrow">Livre d'or</span><h2>Trois façons de l'avoir chez vous</h2></div>
 {% include "partials/formules-livre.njk" %}
 <div class="btns u-center"><a class="btn" href="/livre-d-or-audio-video/">Découvrir le livre d'or</a></div>
 </div></section>
 
 <section class="section"><div class="wrap split-lead">
 <h2>Prix d'un livre d'or audio : ce qui fait varier le tarif</h2>
-<div><p>Trois choses : la formule (Essentiel ou Signature), la durée et votre lieu en Île-de-France pour les frais de déplacement.</p>
-<p>Avec la formule Essentiel, le téléphone est disponible 3 heures (par exemple de 18 h à 21 h), et vous pouvez ajouter des heures. Avec la formule Signature, il reste toute la soirée, sans limite d'heure, et nous le récupérons le lendemain.</p></div>
+<div><p>Deux choses seulement : la formule et la distance de votre lieu. Jusqu'à 1 h de route d'Arcueil, le déplacement est compris. Entre 1 h et 1 h 30, il coûte 100 €.</p>
+<p>Toute la soirée, dans toutes les formules. Nous livrons et installons avant l'arrivée des invités, et nous récupérons la borne le lendemain matin. Si votre lieu impose de tout retirer le soir même, l'option coûte 150 €.</p></div>
 </div></section>
 
 <section class="section alt"><div class="wrap split-lead">
-<h2>Ce qui est inclus dans tous les tarifs</h2>
+<h2>Ce qui est inclus</h2>
 <ul class="pt-ilist pt-ilist-lg">
 <li><span class="pt-ico">{{ icon("phone") }}</span><span>Le téléphone vintage, son combiné et son affiche</span></li>
 <li><span class="pt-ico">{{ icon("mic") }}</span><span>Votre message d'accueil personnalisé</span></li>
-<li><span class="pt-ico">{{ icon("truck") }}</span><span>La livraison, l'installation et la récupération du matériel</span></li>
+<li><span class="pt-ico">{{ icon("truck") }}</span><span>La livraison, l'installation et la récupération du matériel (Essentiel et Signature)</span></li>
 <li><span class="pt-ico">{{ icon("check") }}</span><span>La vérification sur place avant l'arrivée des invités</span></li>
-<li><span class="pt-ico">{{ icon("calendar") }}</span><span>Des messages illimités, remis par lien numérique</span></li>
+<li><span class="pt-ico">{{ icon("calendar") }}</span><span>Des messages illimités, sur votre espace en ligne sous 24 h</span></li>
 </ul>
 </div></section>
 
 <section class="section"><div class="wrap split-lead">
 <h2>Réservation et paiement</h2>
-<div><p>Un acompte de 50 % bloque votre date, le solde est réglé avant l'événement. Si vous réglez la totalité à la réservation, vous bénéficiez de 15 % de remise.</p><p>Jusqu'à 30 jours avant l'événement, vous pouvez reporter votre date sans frais (selon nos disponibilités) ; en cas d'annulation, l'acompte reste acquis et le reste vous est remboursé. À moins de 30 jours, la prestation est due en totalité.</p></div>
+<div><p>Un acompte de 30 % bloque votre date, en ligne ou par virement. Le solde est réglé au plus tard 7 jours avant l'événement.</p><p>Jusqu'à 30 jours avant l'événement, vous pouvez reporter votre date sans frais (selon nos disponibilités) ; en cas d'annulation, l'acompte reste acquis et le reste vous est remboursé. À moins de 30 jours, la prestation est due en totalité.</p></div>
 </div></section>
 
 <section class="section"><div class="wrap">
@@ -69,11 +69,11 @@ meta: "Tarifs de location d'un livre d'or audio et vidéo sur téléphone vintag
 <section class="section alt"><div class="wrap faq-center">
 <div class="section-title"><span class="eyebrow">Bon à savoir</span><h2>Vos questions</h2></div>
 {% set faq = [
-  { q: "Combien coûte un livre d'or ?", a: "Un carnet papier coûte quelques dizaines d'euros. Un livre d'or audio et vidéo sur téléphone vintage, livré et installé, démarre chez nous à 300 € ; le prix exact dépend de la formule et de la durée." },
-  { q: "Combien coûte un livre d'or audio ?", a: "À partir de 300 €, livraison et installation comprises à Paris et en Île-de-France. Le prix exact dépend de la formule, de la durée et du lieu : vous le recevez sur devis sous 24 h." },
-  { q: "Les frais de déplacement sont-ils inclus ?", a: "Ils sont calculés selon votre lieu en Île-de-France et indiqués clairement sur votre devis, avant toute réservation." },
-  { q: "Combien de temps dure la location ?", a: "Avec la formule Essentiel, le téléphone est disponible 3 heures (par exemple de 18 h à 21 h), et vous pouvez ajouter des heures. Avec la formule Signature, il reste toute la soirée, sans limite d'heure, et nous le récupérons le lendemain." },
-  { q: "Comment réserver ma date ?", a: "Un acompte de 50 % bloque votre date, le solde est réglé avant l'événement. Si vous réglez la totalité à la réservation, vous bénéficiez de 15 % de remise." },
+  { q: "Combien coûte un livre d'or ?", a: "Un carnet papier coûte quelques dizaines d'euros. Un livre d'or audio et vidéo sur téléphone vintage, livré et installé, coûte chez nous 420 € avec l'Essentiel, ou 249 € si vous venez le chercher." },
+  { q: "Combien coûte un livre d'or audio ?", a: "Dès 249 € en click & collect, 420 € livré et installé à Paris et en Île-de-France, 650 € avec la vidéo et la mise en scène. Choisissez votre formule : votre devis s'affiche tout de suite." },
+  { q: "Les frais de déplacement sont-ils inclus ?", a: "Oui jusqu'à 1 h de route d'Arcueil, soit Paris et l'Île-de-France. Entre 1 h et 1 h 30, ils coûtent 100 €. Au-delà, sur devis." },
+  { q: "Combien de temps reste la borne ?", a: "Toute la soirée, dans toutes les formules. Nous livrons et installons avant l'arrivée des invités, et nous récupérons la borne le lendemain matin. Si votre lieu impose de tout retirer le soir même, l'option coûte 150 €." },
+  { q: "Comment réserver ma date ?", a: "Un acompte de 30 % bloque votre date, en ligne ou par virement. Le solde est réglé au plus tard 7 jours avant l'événement." },
   { q: "Et en cas d'annulation ?", a: "Jusqu'à 30 jours avant l'événement, vous pouvez reporter votre date sans frais (selon nos disponibilités) ; en cas d'annulation, l'acompte reste acquis et le reste vous est remboursé. À moins de 30 jours, la prestation est due en totalité." },
   { q: "Et si j'ai moins d'invités que le minimum ?", a: "Demandez-nous un devis : nous adaptons le forfait aux petits comités." }
 ] %}{% include "partials/faq.njk" %}

@@ -9,8 +9,8 @@
 <p class="zz-price">{{ f.prix }} €</p>
 <p>{{ f.desc }}</p>
 <ul class="check">{% for d in f.detail %}<li>{{ d }}</li>{% endfor %}</ul>
-<div class="btns"><a class="btn" href="/devis/?service=livre-dor-audio-video" data-track="devis">Choisir cette formule</a></div>
+<div class="btns"><a class="btn" href="/devis/?service=livre-dor-audio-video&offre={{ f.id }}" data-track="devis">Choisir cette formule</a></div>
 </div>
 </div>{% endif %}{% endfor %}
 </div>
-<p class="center fm-note u-mt7">Coffret souvenir, touche florale, animation et livraison express en option · livraison et installation comprises</p>
+<p class="center fm-note u-mt7">Film monté, animateur et récupération le soir même en option · messages en ligne sous 24 h</p>
