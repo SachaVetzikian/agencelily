@@ -8,7 +8,6 @@ image: "/assets/photos/formule-video.webp"
 banniere: "/assets/photos/hero-video.webp"
 date: 2026-12-01
 publication: 2026-12-01
-draft: true
 faq:
   - q: "Combien coûte un livre d'or vidéo de mariage ?"
     a: "<strong>600 € avec la formule Signature</strong>, qui comprend aussi le livre d'or audio, une heure d'animation pendant le cocktail, la borne toute la soirée, la livraison et l'installation."
