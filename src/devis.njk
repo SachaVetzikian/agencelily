@@ -1,12 +1,12 @@
 ---
 layout: layouts/base.njk
 title: "Contact et devis livre d'or audio | Agence Lily"
-meta: "Devis gratuit pour la location d'un livre d'or audio et vidéo à Paris et en Île-de-France. Réponse en 24 h. Vérifiez la disponibilité de votre date."
+meta: "Devis immédiat pour la location d'un livre d'or audio et vidéo à Paris et en Île-de-France. Choisissez votre formule, recevez votre devis en ligne."
 faqDevis:
   - q: "Combien de temps à l'avance réserver ?"
     a: "Quelques semaines suffisent en général. Pour un samedi entre mai et septembre, réservez plusieurs mois avant : nous avons un nombre limité de téléphones par date."
   - q: "Comment se passe le paiement ?"
-    a: "Un acompte de 50 % bloque votre date, le solde est réglé avant l'événement. Si vous réglez la totalité à la réservation, vous bénéficiez de 15 % de remise."
+    a: "Un acompte de 30 % bloque votre date, en ligne ou par virement. Le solde est réglé au plus tard 7 jours avant l'événement."
   - q: "Et en cas d'annulation ?"
     a: "Jusqu'à 30 jours avant l'événement, vous pouvez reporter votre date sans frais (selon nos disponibilités) ; en cas d'annulation, l'acompte reste acquis et le reste vous est remboursé. À moins de 30 jours, la prestation est due en totalité."
 ---
@@ -15,7 +15,7 @@ faqDevis:
 <section class="page-head u-pb0"><div class="wrap">
 <span class="eyebrow">Réserver ma date</span>
 <h1>Demandez votre devis livre d'or audio</h1>
-<p class="lede">Disponibilité et devis précis sous {{ site.delaiReponse }}, frais de déplacement compris.</p>
+<p class="lede">Choisissez votre formule : votre devis s'affiche tout de suite, frais de déplacement compris.</p>
 </div></section>
 <section class="section u-pt6"><div class="wrap two-cols">
 <div>
@@ -25,6 +25,22 @@ faqDevis:
 {% set livre = services | findBySlug("livre-dor-audio-video") %}
 <form class="devis-form" id="devis-form" action="/api/devis" method="post" novalidate>
 <div class="box" id="recap" hidden><span class="eyebrow">Votre sélection</span><p class="u-m0" id="recap-text"></p></div>
+{# Choix de la formule : les prix viennent de src/_data/grille.json et sont recalculés par /api/devis #}
+<fieldset class="devis-offre" id="devis-offre">
+<legend class="eyebrow">Votre formule</legend>
+<div class="config-grid">
+{% for o in grille.offres %}<label class="config-item"><input type="radio" name="offre" value="{{ o.id }}"{% if o.populaire %} checked{% endif %}><span class="ci-body"><strong>{{ o.nom }}{% if o.populaire %} · la plus choisie{% endif %}</strong><span>{{ o.prix }} € · {{ o.accroche }}</span></span></label>
+{% endfor %}<label class="config-item"><input type="radio" name="offre" value=""><span class="ci-body"><strong>Je ne sais pas encore</strong><span>Sacha vous conseille sous {{ site.delaiReponse }}</span></span></label>
+</div>
+<div class="config-grid config-options u-mt5" id="devis-options"></div>
+<label class="f-field u-mt5" id="devis-heures" hidden><span>Heures d'animateur <small>2 h minimum</small></span><input name="heures" type="number" min="2" max="12" value="2" inputmode="numeric"></label>
+<label class="f-field u-mt5" id="devis-zone"><span>Distance du lieu</span><select name="zone">
+{% for z in grille.zones %}<option value="{{ z.id }}">{{ z.nom }}{% if z.prix %} (+ {{ z.prix }} €){% elif z.prix === null %} (sur devis){% endif %}</option>{% endfor %}
+</select></label>
+<div class="config-total" id="devis-total-box"><span>Total TTC</span><strong id="devis-total"></strong></div>
+<p class="f-note" id="devis-acompte"></p>
+<input type="hidden" name="options">
+</fieldset>
 <div class="f-row">
 <label class="f-field"><span>Prénom</span><input name="prenom" autocomplete="given-name" required></label>
 <label class="f-field"><span>Date de l'événement</span><input name="date" type="date" required></label>
@@ -44,13 +60,11 @@ faqDevis:
 <label class="f-field"><span>Nombre d'invités <small>environ</small></span><input name="invites" type="number" min="1" max="2000" inputmode="numeric"></label>
 </div>
 <details class="f-more">
-<summary>Préciser la formule ou laisser un message <small>facultatif</small></summary>
+<summary>Laisser un message <small>facultatif</small></summary>
 <div class="f-more-body">
-<label class="f-field"><span>Formule</span><select name="formule">
+<label class="f-field" id="f-formule"><span>Formule</span><select name="formule">
 <option value="Je ne sais pas encore">Je ne sais pas encore</option>
-{% for f in livre.formules %}<option value="{{ f.nom }} (formule)">{{ f.nom }}</option>{% endfor %}
-<option value="Bon cadeau Essentiel">Bon cadeau Essentiel (300 €)</option>
-<option value="Bon cadeau Signature">Bon cadeau Signature (600 €)</option>
+{% for o in grille.offres %}{% if o.livree %}<option value="Bon cadeau {{ o.nom }}">Bon cadeau {{ o.nom }} ({{ o.prix }} €)</option>{% endif %}{% endfor %}
 <option value="Autre prestation">Autre prestation (bar, photobooth…)</option>
 </select></label>
 <label class="f-field"><span>Message</span><textarea name="message" rows="3" placeholder="Une question, une envie particulière…"></textarea></label>
@@ -60,7 +74,7 @@ faqDevis:
 <label class="f-trap" aria-hidden="true">Site web<input name="site_web" tabindex="-1" autocomplete="off"></label>
 <p class="f-error" id="f-error" role="alert" hidden></p>
 <button class="btn primary f-submit" type="submit" data-track="devis-envoi">Réserver ma date</button>
-<p class="f-note">Réponse sous {{ site.delaiReponse }}.{% if site.phone %} Pressé ? Appelez le <a href="tel:{{ site.phone | replace(' ', '') }}" data-track="appel">{{ site.phone }}</a>.{% endif %}</p>
+<p class="f-note" id="f-note-delai">Votre devis s'affiche dès l'envoi.{% if site.phone %} Pressé ? Appelez le <a href="tel:{{ site.phone | replace(' ', '') }}" data-track="appel">{{ site.phone }}</a>.{% endif %}</p>
 </form>
 <script>
 (function () {
@@ -70,11 +84,53 @@ faqDevis:
   var contact = 'écrivez-nous à <a href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.phone %} ou appelez le <a href="tel:{{ site.phone | replace(" ", "") }}">{{ site.phone }}</a>{% endif %}.';
   function erreur(html) { err.innerHTML = html; err.hidden = false; }
 
+  // Formule, options compatibles et total en direct (même calcul que /api/devis)
+  var grille = {{ grille | json | safe }};
+  var bloc = document.getElementById("devis-offre"), boxOptions = document.getElementById("devis-options");
+  var eur = function (n) { return n.toLocaleString("fr-FR") + " €"; };
+  function offreChoisie() { return grille.offres.filter(function (o) { return o.id === form.elements.offre.value; })[0]; }
+  function majOptions() {
+    var o = offreChoisie(), coches = (form.elements.options.value || "").split(",");
+    boxOptions.innerHTML = "";
+    if (!o) return;
+    grille.options.filter(function (x) { return x.offres.indexOf(o.id) > -1; }).forEach(function (x) {
+      var l = document.createElement("label"); l.className = "config-item small";
+      l.innerHTML = '<input type="checkbox" value="' + x.id + '"' + (coches.indexOf(x.id) > -1 ? " checked" : "") + '><span class="ci-body"><strong></strong><span>+ ' + eur(x.prix) + (x.parHeure ? " / h" : "") + "</span></span>";
+      l.querySelector("strong").textContent = x.nom;
+      boxOptions.appendChild(l);
+    });
+  }
+  function majTotal() {
+    var o = offreChoisie();
+    var ids = [].map.call(boxOptions.querySelectorAll("input:checked"), function (i) { return i.value; });
+    form.elements.options.value = ids.join(",");
+    document.getElementById("devis-heures").hidden = ids.indexOf("animateur") < 0;
+    document.getElementById("devis-zone").hidden = !o || !o.livree;
+    ["devis-total-box", "devis-acompte"].forEach(function (id) { document.getElementById(id).hidden = !o; });
+    if (!o) return;
+    var total = o.prix;
+    ids.forEach(function (id) {
+      var x = grille.options.filter(function (y) { return y.id === id; })[0];
+      total += x.parHeure ? x.prix * Math.max(x.minHeures || 1, parseInt(form.elements.heures.value, 10) || 0) : x.prix;
+    });
+    var z = grille.zones.filter(function (y) { return y.id === form.elements.zone.value; })[0];
+    var surDevis = o.livree && z && z.prix === null;
+    if (o.livree && z && z.prix) total += z.prix;
+    document.getElementById("devis-total").textContent = surDevis ? "Sur devis" : eur(total);
+    document.getElementById("devis-acompte").textContent = surDevis ? "Hors zone : Sacha vous envoie votre devis sous {{ site.delaiReponse }}." : "Acompte de " + eur(Math.round(total * grille.acompte * 100) / 100) + " pour bloquer votre date.";
+  }
+  bloc.addEventListener("change", function (e) { if (e.target.name === "offre") majOptions(); majTotal(); });
+  bloc.addEventListener("input", majTotal);
+
   // Préremplissage depuis la page d'origine (simulateur, pages événement et service)
   ["config", "estimation", "service", "pack", "invites"].forEach(function (k) { if (q.get(k)) form.elements[k].value = q.get(k); });
   var ev = q.get("evenement");
   if (ev) [].forEach.call(form.elements.evenement.options, function (o) { if (o.dataset.slug === ev) o.selected = true; });
   var service = q.get("service");
+  if (service && service !== "livre-dor-audio-video") { bloc.hidden = true; form.elements.offre.value = ""; }
+  else document.getElementById("f-formule").hidden = true;
+  if (q.get("offre")) form.elements.offre.value = q.get("offre");
+  majOptions(); majTotal();
   if (service === "bon-cadeau") {
     // Bon cadeau : pas de date obligatoire, formule du bon, prénoms des bénéficiaires dans le message
     form.elements.formule.value = "Bon cadeau Signature";
@@ -128,7 +184,7 @@ faqDevis:
     }).then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
       .then(function (d) {
         if (!d.ok) throw new Error(d.erreur || "envoi");
-        var go = function () { location.href = "/merci/"; };
+        var go = function () { location.href = d.url || "/merci/"; };
         // Conversion : on laisse partir l'événement (au plus 800 ms) avant de changer de page
         var done = false, once = function () { if (!done) { done = true; go(); } };
         {% if site.gtmId %}window.dataLayer.push({ event: "generate_lead", evenement: form.elements.evenement.value, formule: form.elements.formule.value, eventCallback: once, eventTimeout: 800 });
@@ -147,9 +203,9 @@ faqDevis:
 <div class="box" style="position:sticky;top:96px;">
 <h2 style="font-size:var(--fs-body);font-family:var(--font);text-transform:uppercase;letter-spacing:.06em;font-weight:500;">Ce qui se passe ensuite</h2>
 <div class="steps" style="grid-template-columns:1fr;gap:12px;margin-top:16px;">
-<div class="step"><p><strong>Sous {{ site.delaiReponse }}</strong>, on vous confirme la disponibilité et on vous envoie le devis.</p></div>
-<div class="step"><p><strong>Un acompte</strong> bloque votre date.</p></div>
-<div class="step"><p><strong>Le jour J</strong>, on installe, on anime, on range.</p></div>
+<div class="step"><p><strong>Tout de suite</strong>, votre devis s'affiche et vous arrive par e-mail.</p></div>
+<div class="step"><p><strong>Un acompte de 30 %</strong>, en ligne ou par virement, bloque votre date.</p></div>
+<div class="step"><p><strong>Le jour J</strong>, on livre, on installe et on récupère le lendemain matin.</p></div>
 </div>
 {# Le nombre d'avis ne s'affiche qu'à partir du seuil défini dans site.json #}
 {% if site.avis.nombre >= site.avis.seuilAffichage %}<p style="margin-top:20px;color:var(--muted);"><span class="stars">★★★★★</span> {{ site.avis.nombre }} avis Google</p>{% elif site.avis.lien %}<p class="u-mt5"><a href="{{ site.avis.lien }}" rel="noopener" target="_blank">Voir notre fiche Google</a></p>{% endif %}
@@ -165,5 +221,4 @@ faqDevis:
 {% set faq = faqDevis %}{% include "partials/faq-section.njk" %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in faqDevis %}{"@type":"Question","name":{{ f.q | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
-  (function () { var d = document.querySelector(".f-more"); if (d && (form.elements.formule.value !== "Je ne sais pas encore" || form.elements.message.value)) d.open = true; })();
 </script>

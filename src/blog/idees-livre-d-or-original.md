@@ -17,7 +17,7 @@ faq:
   - q: "Le livre d'or audio convient-il aux personnes âgées ?"
     a: "<strong>Oui, c'est même son point fort.</strong> Tout le monde sait décrocher un téléphone et parler : aucune application, aucun QR code."
   - q: "Combien coûte un livre d'or audio ?"
-    a: "<strong>À partir de 300 €</strong>, livraison et installation comprises à Paris et en Île-de-France. Le prix exact dépend de la formule et de la durée."
+    a: "<strong>Dès 249 € en click & collect</strong>, 420 € livré et installé à Paris et en Île-de-France, 650 € avec la vidéo et la mise en scène."
 ressources:
   - titre: "Comment fonctionne un livre d'or audio"
     url: "/blog/comment-fonctionne-livre-d-or-audio/"

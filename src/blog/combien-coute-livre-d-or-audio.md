@@ -3,22 +3,22 @@ title: "Combien coûte un livre d'or audio en 2026 ? Le vrai budget | Agence Lil
 h1: "Combien coûte un livre d'or audio en 2026 ? Le vrai budget"
 meta: "Prix d'un livre d'or audio en 2026 : location installée, location par colis, options, remise et ce qui fait varier la facture. Le budget détaillé par un loueur à Paris."
 extrait: "Location installée, location par colis, options, livraison, remise. Voici ce que coûte vraiment un livre d'or audio en 2026, ligne par ligne, sans mauvaise surprise sur le devis."
-enBref: "La location par colis d'un livre d'or audio se situe en général entre 89 et 249 €, installation à votre charge. Chez Agence Lily, la formule Essentiel coûte 300 € avec livraison, installation et messages illimités, et la formule Signature 600 € avec la vidéo et une heure d'animation. Les options vont de 30 à 100 €. Payer la totalité à la réservation donne 15 % de remise."
+enBref: "La location par colis d'un livre d'or audio se situe en général entre 89 et 249 €, installation à votre charge. Chez Agence Lily, le click & collect coûte 249 €, la formule Essentiel 420 € avec livraison, installation et messages illimités, et la formule Signature 650 € avec la vidéo, la mise en scène et le coffret écrin. Les options vont de 40 à 300 €."
 image: "/assets/photos/formule-video.webp"
 banniere: "/assets/photos/hero-tarifs.webp"
 date: 2026-11-10
 publication: 2026-11-10
 faq:
   - q: "Quel est le prix d'un livre d'or audio en location ?"
-    a: "<strong>300 € avec la formule Essentiel chez Agence Lily</strong>, livraison et installation comprises. Les offres par colis, sans installation, tournent en général entre 89 et 249 €."
-  - q: "Que comprend la formule Signature à 600 € ?"
-    a: "<strong>Tout l'Essentiel, plus la vidéo et l'animation.</strong> Vous avez le livre d'or vidéo, une heure d'animation pendant le cocktail et la borne toute la soirée au lieu de 3 h."
+    a: "<strong>420 € avec la formule Essentiel chez Agence Lily</strong>, livraison et installation comprises, ou 249 € en click & collect. Les offres par colis, sans installation, tournent en général entre 89 et 249 €."
+  - q: "Que comprend la formule Signature à 650 € ?"
+    a: "<strong>Tout l'Essentiel, plus la vidéo et la mise en scène.</strong> Vous avez le livre d'or vidéo, les draps et les fleurs aux couleurs de la fête, le panneau à vos prénoms et le coffret écrin."
   - q: "La livraison est-elle payante ?"
-    a: "<strong>Elle est offerte à Paris et en petite couronne.</strong> Pour le reste de l'Île-de-France, le devis vous indique le montant exact avant toute réservation."
+    a: "<strong>Elle est comprise dans toute l'Île-de-France.</strong> Hors Île-de-France, jusqu'à 100 km de Paris, elle coûte 100 €."
   - q: "Y a-t-il une limite au nombre de messages ?"
-    a: "<strong>Non, les messages sont illimités</strong> dans les deux formules. Vous les recevez en téléchargement sous 2 semaines, ou sous 48 h avec l'option express à 30 €."
+    a: "<strong>Non, les messages sont illimités</strong> dans les deux formules. Vous les retrouvez en ligne sous 24 h."
   - q: "Peut-on payer en plusieurs fois ?"
-    a: "<strong>Un acompte de 50 % suffit pour bloquer la date</strong>, le solde se règle ensuite. Si vous payez tout dès la réservation, vous profitez de 15 % de remise."
+    a: "<strong>Un acompte de 30 % suffit pour bloquer la date</strong>, en ligne ou par virement. Le solde se règle 7 jours avant."
 ressources:
   - titre: "Tarifs de location d'un livre d'or audio"
     url: "/tarifs/"
@@ -52,20 +52,22 @@ Si vous aimez la technique et que votre fête a lieu loin de chez nous, c'est un
 
 C'est notre métier chez Agence Lily. Deux formules, pas de frais cachés.
 
-**La formule Essentiel coûte 300 €.** Elle comprend le livre d'or audio sur téléphone vintage, la borne pendant 3 h, les messages illimités, la livraison et l'installation. On arrive avant vos invités, on branche, on teste, on repart avec le téléphone à la fin. Vous n'avez rien à porter.
+**La formule Essentiel coûte 420 €.** Elle comprend la borne et le téléphone vintage toute la soirée, les messages illimités, la livraison et l'installation. On arrive avant vos invités, on branche, on teste, et on récupère tout le lendemain matin. Vous n'avez rien à porter.
 
-**La formule Signature coûte 600 €.** Elle reprend tout l'Essentiel et ajoute le livre d'or vidéo, une heure d'animation pendant le cocktail et la borne toute la soirée. Vos invités parlent au combiné et sont filmés en même temps, ce qui vous laisse la voix et le visage.
+**La formule Signature coûte 650 €.** Elle reprend tout l'Essentiel et ajoute le livre d'or vidéo, les draps et les fleurs, le panneau à vos prénoms et le coffret écrin. Vos invités parlent au combiné et se filment sur la tablette, ce qui vous laisse la voix et le visage.
 
-La différence de 300 € se justifie surtout par l'humain. Un animateur qui passe une heure à aller chercher les invités, table par table, change franchement la quantité et la qualité des messages (j'y reviendrai dans un autre article, parce que le sujet mérite plus qu'un paragraphe).
+Les 230 € d'écart se voient. La vidéo garde les visages, le décor transforme un téléphone posé sur une table en vrai coin souvenir, et le coffret vous laisse un objet à garder (ou à offrir à vos parents).
+
+Vous préférez venir chercher la borne ? **Le click & collect coûte 249 €**, avec un guide et une vidéo de mise en place. Une caution de 800 € est demandée au retrait.
 
 | | Location par colis | Essentiel | Signature |
 |---|---|---|---|
-| Prix | 89 à 249 € | 300 € | 600 € |
-| Livraison | Par transporteur | Offerte à Paris et petite couronne | Offerte à Paris et petite couronne |
+| Prix | 89 à 249 € | 420 € | 650 € |
+| Livraison | Par transporteur | Comprise en Île-de-France | Comprise en Île-de-France |
 | Installation et tests | Par vous | Par nous | Par nous |
-| Durée de la borne | Selon l'offre | 3 h | Toute la soirée |
+| Durée de la borne | Selon l'offre | Toute la soirée | Toute la soirée |
 | Vidéo | Selon l'offre | Non | Oui |
-| Animation | Non | Non | 1 h pendant le cocktail |
+| Mise en scène | Non | Le néon | Draps, fleurs et panneau |
 | Messages | Selon l'offre | Illimités | Illimités |
 
 ## ✨ Les options, une par une
@@ -73,13 +75,14 @@ La différence de 300 € se justifie surtout par l'humain. Un animateur qui pas
 Les formules suffisent à la plupart des événements. Les options servent à ajuster le détail, selon ce qui compte pour vous.
 
 <ul class="post-check">
-<li>✅ Coffret souvenir, 50 € <span>→ une clé USB avec vos messages, rangée dans un écrin</span></li>
-<li>✅ Touche florale, 50 € <span>→ des fleurs blanches autour du téléphone</span></li>
-<li>✅ Heure d'animation avec l'Essentiel, 100 € <span>→ utile pour un grand nombre d'invités ou des invités timides</span></li>
-<li>✅ Livraison express des messages, 30 € <span>→ vos fichiers sous 48 h au lieu de 2 semaines</span></li>
+<li>✅ Coffret écrin, 50 € avec l'Essentiel <span>→ une clé USB avec vos messages, inclus dans la Signature</span></li>
+<li>✅ Panneau personnalisé, 40 € avec l'Essentiel <span>→ vos prénoms et la date, inclus dans la Signature</span></li>
+<li>✅ Film monté, 300 € avec la Signature <span>→ les plus beaux messages en un film à partager</span></li>
+<li>✅ Animateur, 60 € de l'heure, 2 h minimum <span>→ utile pour un grand nombre d'invités ou des invités timides</span></li>
+<li>✅ Récupération le soir même, 150 € <span>→ si votre lieu impose de tout retirer dans la nuit</span></li>
 </ul>
 
-Le coffret plaît beaucoup aux couples qui veulent offrir les messages aux parents. L'express, lui, séduit ceux qui partent en voyage de noces et veulent écouter la fête dans l'avion.
+Le coffret plaît beaucoup aux couples qui veulent offrir les messages aux parents. Le film, lui, séduit ceux qui veulent partager la fête avec les absents.
 
 Chacun ses priorités.
 
@@ -89,13 +92,13 @@ Chacun ses priorités.
 
 Sur un livre d'or audio, quatre éléments font bouger le total.
 
-**Le lieu.** La livraison est offerte à Paris et en petite couronne. Plus loin en Île-de-France, le devis vous indique le montant avant toute réservation, sans surprise le jour J.
+**Le lieu.** Le déplacement est compris dans toute l'Île-de-France. Hors Île-de-France, jusqu'à 100 km de Paris, il coûte 100 €, et le devis vous l'indique avant toute réservation.
 
-**La durée.** Avec l'Essentiel, la borne reste 3 h, ce qui couvre largement un vin d'honneur. Si vous voulez que vos invités puissent décrocher jusqu'au bout de la nuit, c'est la Signature qui s'impose.
+**La logistique.** Livré et installé, ou en click & collect si vous pouvez transporter la borne vous-même. Dans tous les cas, elle reste toute la soirée.
 
-**Le format.** Audio seul ou audio et vidéo. La vidéo n'existe que dans la Signature, parce qu'elle va de pair avec l'animation et la borne toute la soirée.
+**Le format.** Audio seul ou audio et vidéo. La vidéo n'existe que dans la Signature, parce qu'elle va de pair avec la mise en scène.
 
-**Le mode de paiement.** Un acompte de 50 % bloque votre date. Si vous réglez la totalité dès la réservation, vous bénéficiez de 15 % de remise. Sur la Signature, cela représente 75 € d'économie, de quoi offrir le coffret souvenir à vos parents et garder un peu de monnaie.
+**Les options.** Le film monté et l'animateur font monter la facture. Le reste est déjà compris dans la Signature.
 
 Le nombre d'invités, en revanche, ne change rien au prix. Les messages sont illimités, que vous receviez quarante personnes ou deux cents.
 
@@ -103,15 +106,15 @@ Le nombre d'invités, en revanche, ne change rien au prix. Les messages sont ill
 
 Pour rendre tout ça concret, voici des combinaisons que l'on voit souvent.
 
-**Le budget serré.** Formule Essentiel seule, 300 €. Un anniversaire, un baptême, un pot de départ. Le téléphone tourne pendant 3 h et vous recevez vos messages sous 2 semaines.
+**Le budget serré.** Click & collect, 249 €. Un anniversaire, un baptême, un pot de départ. Vous venez chercher la borne et vous retrouvez vos messages en ligne sous 24 h.
 
-**Le juste milieu.** Formule Essentiel avec le coffret souvenir, soit 250 €. Vous gardez un objet physique, ce qui compte beaucoup quand on veut offrir les messages à une grand-mère qui n'a jamais ouvert un lien de téléchargement de sa vie.
+**Le juste milieu.** Formule Essentiel avec le coffret écrin, soit 470 €. Vous gardez un objet physique, ce qui compte beaucoup quand on veut offrir les messages à une grand-mère qui n'a jamais ouvert un lien de téléchargement de sa vie.
 
-**Le mariage complet.** Formule Signature avec la touche florale et le coffret, soit 600 €. Audio, vidéo, une heure d'animation et un téléphone habillé de fleurs blanches.
+**Le mariage complet.** Formule Signature, 650 €. Audio, vidéo, draps et fleurs, et le coffret écrin.
 
-**Le mariage impatient.** Formule Signature avec la livraison express des messages, soit 530 €. Pour ceux qui ne tiendront pas deux semaines sans réécouter la fête.
+**Le mariage à partager.** Formule Signature avec le film monté, soit 950 €. Pour ceux qui veulent montrer la fête à toute la famille.
 
-Et si vous payez tout d'avance, la remise de 15 % s'applique.
+Dans tous les cas, un acompte de 30 % suffit à bloquer votre date.
 
 ## 🙋 Le piège du moins cher
 

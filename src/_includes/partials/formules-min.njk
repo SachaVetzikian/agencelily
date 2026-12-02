@@ -1,11 +1,11 @@
 {# Formules minimalistes : nom, prix, une ligne. Lien vers la page produit. #}
 {% set livre = services | findBySlug("livre-dor-audio-video") %}
-{% set lignes = ["Messages vocaux, 3 h", "Voix, visages et animation"] %}
+{% set lignes = ["Vidéo, draps et fleurs, coffret", "Livré et installé, audio", "Vous venez la chercher"] %}
 <div class="formules-min">
-{% for f in livre.formules %}<a class="fm{% if f.populaire %} pop{% endif %}" href="/devis/?service=livre-dor-audio-video" data-track="devis">
+{% for f in livre.formules %}<a class="fm{% if f.populaire %} pop{% endif %}" href="/devis/?service=livre-dor-audio-video&offre={{ f.id }}" data-track="devis">
 <span class="tag">{{ f.nom }}</span>
 <span class="fm-price">{{ f.prix }} €</span>
 <span class="fm-line">{{ lignes[loop.index0] }}</span>
 </a>{% endfor %}
 </div>
-<p class="center fm-note">Messages sous 2 semaines · coffret souvenir en option · livraison et installation comprises</p>
+<p class="center fm-note">Messages en ligne sous 24 h · récupération le lendemain matin · devis immédiat</p>

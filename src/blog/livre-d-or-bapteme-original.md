@@ -3,7 +3,7 @@ title: "Livre d'or de baptême original : idées et messages | Agence Lily"
 h1: "Livre d'or de baptême original : idées et messages pour l'enfant"
 meta: "Idées de livre d'or de baptême original et exemples de messages à laisser à l'enfant : parrain, marraine, grands-parents. Livre d'or audio à Paris et en IDF."
 extrait: "Le bébé ne se souviendra pas de sa journée. Un livre d'or de baptême original lui garde les voix de sa famille, avec des messages qu'il découvrira plus tard."
-enBref: "Pour un baptême, le livre d'or le plus original reste le téléphone vintage, où chaque invité laisse un message vocal adressé à l'enfant. Il l'écoutera quand il sera grand, avec la voix de ses grands-parents, de son parrain et de sa marraine. Les autres idées (lettres à ouvrir plus tard, arbre à empreintes) se combinent bien avec. Chez Agence Lily, le livre d'or audio est livré et installé à Paris et en Île-de-France, dès 300 €."
+enBref: "Pour un baptême, le livre d'or le plus original reste le téléphone vintage, où chaque invité laisse un message vocal adressé à l'enfant. Il l'écoutera quand il sera grand, avec la voix de ses grands-parents, de son parrain et de sa marraine. Les autres idées (lettres à ouvrir plus tard, arbre à empreintes) se combinent bien avec. Chez Agence Lily, le livre d'or audio est livré et installé à Paris et en Île-de-France, dès 420 €."
 image: "/assets/photos/trio-souvenirs.webp"
 banniere: "/assets/photos/occasion-bapteme.webp"
 date: 2026-11-03
@@ -16,9 +16,9 @@ faq:
   - q: "Les enfants peuvent-ils laisser un message ?"
     a: "<strong>Oui, et ce sont souvent les messages les plus attendrissants.</strong> Un cousin qui chante une comptine, une grande sœur qui raconte sa journée, tout est bon à garder."
   - q: "Quelle formule prendre pour un baptême ?"
-    a: "<strong>L'Essentiel à 300 € suffit souvent</strong>, avec la borne pendant 3 h et les messages illimités. La Signature à 600 € ajoute la vidéo et une heure d'animation pendant le cocktail."
+    a: "<strong>L'Essentiel à 420 € suffit souvent</strong>, avec la borne toute la journée et les messages illimités. La Signature à 650 € ajoute la vidéo, les draps et les fleurs, et le coffret écrin."
   - q: "Comment garder les messages pour l'enfant ?"
-    a: "<strong>Vous les recevez en téléchargement sous 2 semaines.</strong> Avec le coffret souvenir à 50 € (une clé USB dans un écrin), vous les rangez avec les souvenirs de baptême."
+    a: "<strong>Vous les retrouvez en ligne sous 24 h.</strong> Avec le coffret écrin (une clé USB, 50 € avec l'Essentiel), vous les rangez avec les souvenirs de baptême."
 ressources:
   - titre: "Livre d'or baptême sur téléphone vintage"
     url: "/livre-d-or-bapteme/"
@@ -105,21 +105,21 @@ Au baptême, il y a toujours quelqu'un pour lâcher « Ah non, moi je déteste e
 
 Deux astuces aident. Demandez au parrain ou à la marraine d'ouvrir le bal, devant tout le monde, pour montrer l'exemple. Et proposez aux plus réservés de venir à deux, en couple ou avec un enfant dans les bras. On parle plus facilement quand quelqu'un vous tient compagnie au bout du fil.
 
-Avec la formule Signature, l'animateur s'en charge pendant une heure. Il connaît les phrases qui débloquent, et il repère vite le grand-père qui a envie de parler sans oser le dire.
+Avec l'animateur en option, c'est lui qui s'en charge. Il connaît les phrases qui débloquent, et il repère vite le grand-père qui a envie de parler sans oser le dire.
 
 ## 🎁 Le souvenir à lui offrir plus tard
 
-Les messages arrivent en téléchargement sous 2 semaines, ou sous 48 h avec l'option express à 30 €.
+Les messages arrivent sur votre espace en ligne sous 24 h.
 
 Pour un baptême, je conseille souvent le coffret souvenir à 50 €. Une clé USB dans un écrin, qu'on range avec la robe de baptême, les faire-part, les photos et la gourmette. Le jour où l'enfant sera assez grand, vous aurez un vrai objet à lui remettre, qu'aucune boîte mail ne risque d'engloutir.
 
-La touche florale, à 50 € également, habille la table du téléphone de fleurs blanches. Joli sur les photos de famille.
+Avec la Signature, des draps et des fleurs habillent le coin du téléphone. Joli sur les photos de famille.
 
 ## 💶 Quelle formule pour un baptême ?
 
-L'Essentiel, à 300 €, convient à la plupart des baptêmes. Le livre d'or audio, la borne pendant 3 h, les messages illimités, la livraison et l'installation. La livraison est offerte à Paris et en petite couronne.
+L'Essentiel, à 420 €, convient à la plupart des baptêmes. La borne et le téléphone vintage toute la journée, les messages illimités, la livraison et l'installation, comprises dans toute l'Île-de-France.
 
-Si vous attendez beaucoup de monde, ou si vous voulez garder les visages, la Signature à 600 € ajoute le livre d'or vidéo, une heure d'animation pendant le cocktail et la borne toute la journée. L'animateur va chercher les invités un à un, y compris les plus timides.
+Si vous attendez beaucoup de monde, ou si vous voulez garder les visages, la Signature à 650 € ajoute le livre d'or vidéo, les draps et les fleurs, et le coffret écrin. Un animateur en option (60 € de l'heure) va chercher les invités un à un, y compris les plus timides.
 
 Tous les détails sont sur la page [tarifs](/tarifs/).
 

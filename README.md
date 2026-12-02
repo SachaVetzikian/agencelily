@@ -42,6 +42,19 @@ Optionnel : vérifier le domaine agencelily.fr dans Resend (DNS chez OVH) puis d
 
 Le formulaire récupère la page d'origine et la sélection du simulateur (`evenement`, `service`, `pack`, `config`, `invites`, `estimation`). Champ piège anti-robots inclus. En cas d'échec, le visiteur voit l'e-mail et le téléphone.
 
+## Devis en ligne et acompte
+Les prix du livre d'or vivent dans `src/_data/grille.json` (formules, options, zones, acompte, validité). Le formulaire `/devis/` affiche le total en direct ; à l'envoi, `api/devis.js` recalcule le prix (`api/_grille.js`), crée un devis signé et renvoie son lien. Le client arrive sur `/devis/v/`, qui lit le devis via `api/devis-voir.js`. Le bouton d'acompte passe par `api/acompte.js` (Stripe Checkout).
+
+Variables Vercel (Production et Preview) :
+- `DEVIS_SECRET` (obligatoire) : longue phrase aléatoire. La changer invalide tous les liens de devis déjà envoyés.
+- `STRIPE_SECRET_KEY` (facultatif) : clé secrète Stripe (`sk_live_…`). Sans elle, le devis affiche seulement le virement.
+- `DEVIS_IBAN`, `DEVIS_BIC` (facultatif) : affichés sur le devis pour le virement.
+- `SITE_URL` (facultatif) : par défaut `https://www.agencelily.fr`. Sur une préversion Vercel, mettre l'adresse de la préversion pour tester les liens.
+
+Sans `DEVIS_SECRET`, le formulaire fonctionne comme avant : la demande part par e-mail et le client voit la page merci. Pour un lieu à plus d'1 h 30 de route, pas de devis automatique : la demande arrive marquée « hors zone ».
+
+À compléter dans `grille.json` : `entreprise.tva` (numéro de TVA intracommunautaire) et `entreprise.adresse`, obligatoires sur un devis.
+
 Guide d'édition depuis le téléphone : `docs/MODIFIER-LE-SITE.md`.
 
 ## À compléter avant la mise en ligne

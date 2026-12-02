@@ -1,0 +1,102 @@
+---
+layout: layouts/base.njk
+permalink: /devis/v/
+robots: "noindex, nofollow"
+eleventyExcludeFromCollections: true
+title: "Votre devis | Agence Lily"
+meta: "Votre devis Agence Lily."
+---
+{# Devis en ligne : le contenu vient de /api/devis-voir, qui vérifie la signature du lien et recalcule le prix depuis la grille. #}
+<section class="page-head u-pb0"><div class="wrap">
+<span class="eyebrow" id="dv-numero">Devis</span>
+<h1 id="dv-titre">Votre devis</h1>
+<p class="lede" id="dv-lede">Chargement…</p>
+</div></section>
+
+<section class="section u-pt6" id="dv" hidden><div class="wrap two-cols">
+<div>
+<div class="box">
+<span class="eyebrow">Votre événement</span>
+<ul class="options" id="dv-evenement"></ul>
+</div>
+<div class="box u-mt5">
+<span class="eyebrow">Le détail</span>
+<ul class="options" id="dv-lignes"></ul>
+<div class="config-total"><span>Total TTC</span><strong id="dv-total"></strong></div>
+<p class="f-note" id="dv-tva"></p>
+</div>
+<div class="box u-mt5">
+<span class="eyebrow">Conditions</span>
+<ul class="check" id="dv-conditions"></ul>
+</div>
+<p class="f-note u-mt5" id="dv-mentions"></p>
+</div>
+<div>
+<div class="box" style="position:sticky;top:96px;">
+<span class="eyebrow">Réserver ma date</span>
+<p class="u-m0">Acompte à régler</p>
+<p style="font-family:var(--serif);font-size:var(--fs-h2);margin:var(--s2) 0;" id="dv-acompte"></p>
+<p class="f-note" id="dv-paye" hidden>Merci, votre acompte est bien reçu. Votre date est bloquée.</p>
+<div id="dv-payer">
+<a class="btn primary" id="dv-stripe" href="#" data-track="acompte" hidden>Payer l'acompte en ligne</a>
+<div id="dv-virement" hidden>
+<p class="f-note">Par virement, avec le numéro <strong id="dv-ref"></strong> en référence :</p>
+<p class="f-note" id="dv-rib"></p>
+</div>
+</div>
+<p class="f-note" id="dv-validite"></p>
+<p class="f-note"><a href="#" onclick="window.print();return false;">Imprimer ou enregistrer en PDF</a></p>
+</div>
+</div>
+</div></section>
+
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var $ = function (id) { return document.getElementById(id); };
+  var eur = function (n) { return n.toLocaleString("fr-FR", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }) + " €"; };
+  var date = function (t) { return new Date(t).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }); };
+  var li = function (a, b) { var e = document.createElement("li"); var s = document.createElement("span"); s.textContent = a; var x = document.createElement("b"); x.textContent = b || ""; e.appendChild(s); e.appendChild(x); return e; };
+  var echec = function (txt) { $("dv-titre").textContent = "Devis introuvable"; $("dv-lede").innerHTML = txt + ' Écrivez-nous à <a href="mailto:{{ site.email }}">{{ site.email }}</a>.'; };
+
+  fetch("/api/devis-voir?d=" + encodeURIComponent(q.get("d") || "") + "&s=" + encodeURIComponent(q.get("s") || ""))
+    .then(function (r) { return r.json(); })
+    .then(function (r) {
+      if (!r.ok) return echec("Ce lien de devis n'est pas valide.");
+      var d = r.devis, c = r.conditions;
+      $("dv-numero").textContent = "Devis " + d.numero;
+      $("dv-titre").textContent = "Formule " + d.offre;
+      $("dv-lede").textContent = "Pour " + d.client.prenom + ", établi le " + date(d.cree) + ".";
+      [["Événement", d.evenement], ["Date", d.date ? date(d.date + "T12:00:00") : ""], ["Lieu", d.lieu], ["Invités", d.invites]]
+        .forEach(function (x) { if (x[1]) $("dv-evenement").appendChild(li(x[0], x[1])); });
+      d.lignes.forEach(function (l) {
+        var e = li(l.libelle, eur(l.prix));
+        if (l.detail) { var u = document.createElement("ul"); u.className = "check"; l.detail.forEach(function (t) { var i = document.createElement("li"); i.textContent = t; u.appendChild(i); }); e.querySelector("span").appendChild(u); }
+        $("dv-lignes").appendChild(e);
+      });
+      $("dv-total").textContent = eur(d.total);
+      $("dv-tva").textContent = "Dont TVA 20 % : " + eur(d.tva) + " (" + eur(d.ht) + " HT).";
+      [
+        "Acompte de " + Math.round(c.acompte * 100) + " % à la réservation, soit " + eur(d.acompte) + ". Il bloque votre date.",
+        "Solde de " + eur(d.total - d.acompte) + " à régler au plus tard " + c.soldeAvantJours + " jours avant l'événement.",
+        "Report sans frais jusqu'à 30 jours avant l'événement, selon nos disponibilités. En cas d'annulation, l'acompte reste acquis. À moins de 30 jours, la prestation est due en totalité.",
+        d.caution ? "Caution de " + eur(d.caution) + " au retrait de la borne, rendue au retour du matériel en bon état." : "",
+        "Espèces acceptées pour le solde, au même prix, dans la limite légale de 1 000 €."
+      ].forEach(function (t) { if (t) { var i = document.createElement("li"); i.textContent = t; $("dv-conditions").appendChild(i); } });
+      var e = r.entreprise;
+      $("dv-mentions").textContent = [e.nom, e.adresse, e.siret ? "SIRET " + e.siret : "", e.tva ? "TVA " + e.tva : ""].filter(Boolean).join(" · ");
+      $("dv-acompte").textContent = eur(d.acompte);
+      $("dv-ref").textContent = d.numero;
+      $("dv-validite").textContent = d.expire ? "Ce devis a expiré le " + date(d.valideJusquau) + ". Écrivez-nous pour le renouveler." : "Devis valable jusqu'au " + date(d.valideJusquau) + ".";
+      if (q.get("paye")) { $("dv-paye").hidden = false; $("dv-payer").hidden = true; }
+      else if (d.expire) $("dv-payer").hidden = true;
+      else {
+        if (r.paiement.enLigne) { $("dv-stripe").hidden = false; $("dv-stripe").href = "/api/acompte?d=" + encodeURIComponent(q.get("d")) + "&s=" + encodeURIComponent(q.get("s")); }
+        $("dv-virement").hidden = false;
+        $("dv-rib").textContent = r.paiement.iban ? "IBAN " + r.paiement.iban + (r.paiement.bic ? " · BIC " + r.paiement.bic : "") : "Nous vous envoyons notre RIB par e-mail.";
+      }
+      $("dv").hidden = false;
+    })
+    .catch(function () { echec("Le devis n'a pas pu être chargé."); });
+})();
+</script>

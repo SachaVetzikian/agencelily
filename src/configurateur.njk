@@ -117,6 +117,7 @@ meta: "Simulez votre budget en 1 minute : livre d'or audio et vidéo, bars gourm
     var q = new URLSearchParams();
     q.set("invites", n);
     if (summary) { q.set("config", summary); q.set("estimation", Math.round(total)); }
+    if (lv !== "") { q.set("service", "livre-dor-audio-video"); q.set("offre", livre.formules[parseInt(lv, 10)].id); }
     cta.href = "/devis/?" + q.toString();
     document.getElementById("c-cta-m").href = cta.href;
   }

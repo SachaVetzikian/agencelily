@@ -3,7 +3,7 @@ title: "Que faire des messages de votre livre d'or audio après la fête ? | Age
 h1: "Que faire des messages de votre livre d'or audio après la fête ?"
 meta: "Réécouter, sauvegarder, partager, monter, transcrire, offrir des extraits : nos idées pour faire vivre les messages de votre livre d'or audio après le mariage ou la fête."
 extrait: "Les fichiers sont arrivés, vous les avez écoutés une fois en pleurant de rire et d'émotion. Et maintenant ? Voici comment les garder, les partager et les faire vivre pendant des années."
-enBref: "Commencez par sauvegarder vos messages à deux endroits différents, puis offrez-vous une vraie séance d'écoute à deux. Ensuite, tout est possible. Partager quelques extraits avec la famille, monter un petit fichier best of, transcrire les plus beaux messages dans un carnet, ou réécouter le tout à chaque anniversaire de mariage. Chez Agence Lily, les messages arrivent en téléchargement sous 2 semaines, et le coffret souvenir (une clé USB dans un écrin) existe en option à 50 €."
+enBref: "Commencez par sauvegarder vos messages à deux endroits différents, puis offrez-vous une vraie séance d'écoute à deux. Ensuite, tout est possible. Partager quelques extraits avec la famille, monter un petit fichier best of, transcrire les plus beaux messages dans un carnet, ou réécouter le tout à chaque anniversaire de mariage. Chez Agence Lily, les messages arrivent en ligne sous 24 h, et le coffret écrin (une clé USB dans un écrin) est inclus dans la Signature."
 image: "/assets/photos/trio-souvenirs.webp"
 banniere: "/assets/photos/hero-carnet.webp"
 date: 2026-12-04
@@ -11,7 +11,7 @@ publication: 2026-12-04
 draft: true
 faq:
   - q: "Quand reçoit-on les messages du livre d'or audio ?"
-    a: "<strong>Sous 2 semaines, en téléchargement.</strong> Avec l'option express à 30 €, vous les recevez sous 48 h."
+    a: "<strong>Sous 24 h, sur votre espace en ligne.</strong>"
   - q: "Comment conserver les messages sur le long terme ?"
     a: "<strong>Gardez au moins deux copies, à deux endroits différents.</strong> Par exemple un disque dur à la maison et un espace de stockage en ligne. Le coffret souvenir avec sa clé USB peut servir de copie supplémentaire."
   - q: "Qu'est-ce que le coffret souvenir ?"
