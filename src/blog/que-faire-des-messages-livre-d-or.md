@@ -8,7 +8,6 @@ image: "/assets/photos/trio-souvenirs.webp"
 banniere: "/assets/photos/hero-carnet.webp"
 date: 2026-12-04
 publication: 2026-12-04
-draft: true
 faq:
   - q: "Quand reçoit-on les messages du livre d'or audio ?"
     a: "<strong>Sous 2 semaines, en téléchargement.</strong> Avec l'option express à 30 €, vous les recevez sous 48 h."
