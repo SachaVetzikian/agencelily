@@ -8,7 +8,6 @@ image: "/assets/photos/formule-animateur.webp"
 banniere: "/assets/photos/blog-animation-mariage.webp"
 date: 2026-12-08
 publication: 2026-12-08
-draft: true
 faq:
   - q: "Comment inclure un invité timide sans le mettre mal à l'aise ?"
     a: "<strong>Proposez sans insister, et jamais devant tout le monde.</strong> Une animation en petit groupe, un rôle discret ou un tête-à-tête avec le livre d'or audio conviennent mieux qu'un jeu au micro."
