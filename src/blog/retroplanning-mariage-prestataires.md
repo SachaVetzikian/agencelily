@@ -8,7 +8,6 @@ image: "/assets/photos/formule-audio.webp"
 banniere: "/assets/photos/hero-paris.webp"
 date: 2026-12-11
 publication: 2026-12-11
-draft: true
 faq:
   - q: "Quel prestataire réserver en premier pour un mariage ?"
     a: "<strong>Le lieu de réception.</strong> Il fixe la date, la capacité et souvent le traiteur. Tant qu'il n'est pas signé, les autres prestataires ne peuvent pas confirmer."
