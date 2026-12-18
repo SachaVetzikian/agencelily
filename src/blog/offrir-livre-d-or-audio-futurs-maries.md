@@ -8,7 +8,6 @@ image: "/assets/photos/trio-message.webp"
 banniere: "/assets/photos/mariage-soir.webp"
 date: 2026-12-15
 publication: 2026-12-15
-draft: true
 faq:
   - q: "Existe-t-il un bon cadeau pour offrir un livre d'or audio ?"
     a: "<strong>Oui, à 500 € livré et installé, ou à 250 € en click & collect.</strong> Vous le commandez via notre formulaire de devis, et Sacha vous envoie le bon personnalisé en PDF, à imprimer ou à offrir par e-mail."
