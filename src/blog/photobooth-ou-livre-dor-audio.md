@@ -94,6 +94,8 @@ Pour tout comprendre du fonctionnement, lisez notre guide [comment fonctionne un
 
 Chez nous, le livre d'or audio et vidéo coûte 500 € et le photobooth démarre à 290 €, livraison et installation comprises en Île-de-France. Sur le marché, un photobooth avec impressions illimitées se loue souvent entre 400 et 900 € selon les options.
 
+Si vous hésitez encore, voici nos idées d'[alternative au photobooth](/blog/alternative-photobooth-mariage/).
+
 Les deux se valent donc en prix chez nous, et restent bien en dessous du marché. Le livre d'or comprend la vidéo, avec une émotion que le photobooth n'atteint pas.
 
 Tous les détails sont sur notre page [tarifs](/tarifs/).

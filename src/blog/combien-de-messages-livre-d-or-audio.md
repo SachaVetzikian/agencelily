@@ -1,5 +1,5 @@
 ---
-title: "Combien de messages sur un livre d'or audio ? Ce qui fait (vraiment) la différence | Agence Lily"
+title: "Combien de messages sur un livre d'or audio ? | Agence Lily"
 h1: "Combien de messages sur un livre d'or audio ? Ce qui fait (vraiment) la différence"
 meta: "Combien de messages espérer sur un livre d'or audio ? Nombre d'invités, emplacement, moment, message d'accueil et surtout animation. Ce qui fait varier le résultat, expliqué par un loueur."
 extrait: "Certains livres d'or audio débordent de messages, d'autres restent étonnamment silencieux. La taille de la fête compte moins qu'on ne le croit. Voici ce qui fait vraiment la différence."

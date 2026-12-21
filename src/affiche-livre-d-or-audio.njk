@@ -3,6 +3,15 @@ layout: layouts/base.njk
 permalink: /affiche-livre-d-or-audio/
 title: "Affiche livre d'or audio à imprimer, gratuite (PDF A4) | Agence Lily"
 meta: "Téléchargez gratuitement notre affiche de livre d'or audio à imprimer : le mode d'emploi en 4 étapes à poser à côté du téléphone. PDF A4, prête à imprimer."
+faqAffiche:
+  - q: "L'affiche de livre d'or audio est-elle gratuite ?"
+    a: "Oui. Le PDF se télécharge sans inscription, et vous pouvez l'imprimer autant de fois que vous voulez."
+  - q: "Quel format et quel papier choisir ?"
+    a: "Le fichier est en A4 et s'agrandit en A3. Prenez un papier un peu épais, à partir de 160 g, ou glissez la feuille dans un cadre pour qu'elle tienne debout."
+  - q: "Où poser l'affiche ?"
+    a: "Juste à côté du téléphone, à hauteur des yeux. Une 2e affiche près du bar rappelle aux invités que le livre d'or existe."
+  - q: "Que doit dire une affiche de livre d'or audio ?"
+    a: "4 gestes suffisent : décrocher, écouter le message d'accueil, parler après le bip, raccrocher."
 ---
 {% set crumbs = [{ nom: "Affiche à imprimer" }] %}
 {% set heroImg = "/assets/photos/hero-tarifs.webp" %}{% set heroAlt = "Téléphone vintage posé sur une table en bois" %}{% set heroEyebrow = "Gratuit · PDF A4" %}
@@ -34,9 +43,25 @@ meta: "Téléchargez gratuitement notre affiche de livre d'or audio à imprimer 
 </div></section>
 
 <section class="section"><div class="wrap split-lead">
+<h2>Comment l'imprimer et où la poser</h2>
+<div><p>Imprimez à 100 %, sans ajuster à la page, pour garder les marges. En extérieur ou près du bar, plastifiez-la : un verre renversé arrive vite.</p>
+<p>Pour l'emplacement du téléphone lui-même, voyez notre guide <a href="/blog/ou-installer-telephone-livre-d-or/">où installer le téléphone livre d'or</a>.</p>
+<p>Il vous manque le message que les invités entendront ? Piochez dans nos <a href="/blog/exemples-message-accueil-livre-d-or-audio/">exemples de messages d'accueil</a>.</p></div>
+</div></section>
+
+{% set faq = faqAffiche %}{% include "partials/faq-section.njk" %}
+
+<section class="section"><div class="wrap split-lead">
 <h2>Et si on s'occupait de tout ?</h2>
 <div><p>À Paris et en Île-de-France, on livre le téléphone, l'affiche et la décoration, on installe et on vient tout reprendre après la fête.</p>
 <a class="link" href="/livre-d-or-audio-video/">Découvrir le livre d'or audio et vidéo</a></div>
 </div></section>
 
 {% include "partials/cta.njk" %}
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in faqAffiche %}{"@type":"Question","name":{{ f.q | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Affiche à imprimer"}]}
+</script>

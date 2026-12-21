@@ -44,7 +44,7 @@ permalink: "{{ o.url }}"
 <section class="section"><div class="wrap split-lead">
 <h2>{{ o.ideesTitre or "Idées de messages" }}</h2>
 <div><ul class="inline-list" style="flex-direction:column;">{% for i in o.idees %}<li>{{ i }}</li>{% endfor %}</ul>
-<p class="u-mt5 u-small"><a href="/blog/idees-livre-d-or-original/">Plus d'idées de livre d'or original</a>{% if o.slug == "mariage" %} · <a href="/blog/idees-animation-mariage/">18 idées d'animation mariage</a>{% endif %}</p></div>
+<p class="u-mt5 u-small">{% if o.slug == "entreprise" %}<a href="/blog/livre-d-or-depart-retraite/">Livre d'or retraite : idées et messages</a> · {% elif o.slug == "bapteme" %}<a href="/blog/livre-d-or-bapteme-original/">Livre d'or de baptême original : idées et messages</a> · {% elif o.slug == "mariage" %}<a href="/blog/livre-d-or-video-mariage/">Le livre d'or vidéo de mariage</a> · {% endif %}<a href="/blog/idees-livre-d-or-original/">Plus d'idées de livre d'or original</a>{% if o.slug == "mariage" %} · <a href="/blog/idees-animation-mariage/">18 idées d'animation mariage</a>{% endif %}</p></div>
 </div></section>
 
 <section class="section alt" id="formules"><div class="wrap">
@@ -69,4 +69,7 @@ permalink: "{{ o.url }}"
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Livre d'or audio et vidéo","item":"{{ site.url }}{{ livre.url }}"},{"@type":"ListItem","position":3,"name":{{ o.nom | json | safe }}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Service","name":{{ o.h1 | json | safe }},"serviceType":{{ ("Livre d'or audio et vidéo, " + (o.nom | lower)) | json | safe }},"url":"{{ site.url }}{{ o.url }}","areaServed":{"@type":"AdministrativeArea","name":"Île-de-France"},"provider":{"@id":"{{ site.url }}/#business"},"offers":{"@type":"AggregateOffer","lowPrice":"250","highPrice":"500","priceCurrency":"EUR","offerCount":"2"}}
 </script>

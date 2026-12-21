@@ -43,7 +43,7 @@ ressources:
 
 <figure><img src="/assets/photos/hero-livre-dor.webp" alt="Livre d'or audio sur téléphone vintage installé lors d'une réception" loading="lazy"><figcaption>Le téléphone vintage, posé sur une petite table avec son affiche.</figcaption></figure>
 
-**Le téléphone est posé sur une petite table, à un endroit de passage mais au calme.** Près du vin d'honneur ou du bar, jamais à côté de la musique. Une affiche explique le principe en une phrase.
+**Le téléphone est posé sur une petite table, à un endroit de passage mais au calme.** Près du vin d'honneur ou du bar, jamais à côté de la musique. Une [affiche de livre d'or audio à imprimer](/affiche-livre-d-or-audio/) explique le principe en une phrase.
 
 **Chez Agence Lily, nous livrons et installons le téléphone nous-mêmes.** Nous vérifions qu'il fonctionne avant l'arrivée des invités, et vous avez un contact joignable pendant toute la fête. Voir la [location de livre d'or audio en Île-de-France](/location-livre-d-or-audio/).
 

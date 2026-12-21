@@ -68,7 +68,7 @@ w.addEventListener('load',function(){setTimeout(go,3500);});
         {"@type": "AdministrativeArea", "name": "Essonne"},
         {"@type": "AdministrativeArea", "name": "Val-d'Oise"}
       ],{% if site.googleBusiness %}
-      "hasMap": "{{ site.googleBusiness }}",{% endif %}{% set same = [] %}{% if site.googleBusiness %}{% set same = (same.push(site.googleBusiness), same) %}{% endif %}{% if site.instagram %}{% set same = (same.push(site.instagram), same) %}{% endif %}{% if same.length %}
+      "hasMap": "{{ site.googleBusiness }}",{% endif %}{% set same = [] %}{% if site.googleBusiness %}{% set same = (same.push(site.googleBusiness), same) %}{% endif %}{% if site.instagram %}{% set same = (same.push(site.instagram), same) %}{% endif %}{% if site.tiktok %}{% set same = (same.push(site.tiktok), same) %}{% endif %}{% if same.length %}
       "sameAs": {{ same | json | safe }},{% endif %}
       "knowsAbout": ["Livre d'or audio", "Livre d'or vidéo", "Location de téléphone livre d'or", "Animation de mariage"]
     },

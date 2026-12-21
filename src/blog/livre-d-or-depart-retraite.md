@@ -1,12 +1,13 @@
 ---
-title: "Livre d'or de départ à la retraite : idées et messages | Agence Lily"
-h1: "Livre d'or de départ à la retraite : idées originales et messages"
-meta: "Idées de livre d'or retraite original pour un pot de départ : téléphone vintage, vidéo, carnet d'anecdotes, messages drôles ou émouvants. Paris et Île-de-France."
+title: "Livre d'or retraite : idées originales et messages | Agence Lily"
+h1: "Livre d'or retraite : idées originales et messages pour un pot de départ"
+meta: "Livre d'or retraite original pour un pot de départ : 4 idées, des messages drôles ou émouvants, et un téléphone vintage installé à Paris et en IDF."
 extrait: "La carte signée par tout l'étage, on connaît. Pour un départ à la retraite, un livre d'or original garde les voix des collègues, leurs anecdotes et leurs blagues."
 enBref: "Pour un départ à la retraite, le livre d'or le plus original est un téléphone vintage installé pendant le pot de départ. Chaque collègue décroche et laisse un message vocal, drôle ou émouvant, au futur retraité. La version vidéo garde aussi les visages. Chez Agence Lily, le livre d'or audio est livré et installé dans vos locaux ou dans la salle de réception, à Paris et en Île-de-France, pour 500 €."
 image: "/assets/photos/formule-animateur.webp"
 banniere: "/assets/photos/occasion-entreprise.webp"
 date: 2026-11-06
+modifie: 2026-12-22
 publication: 2026-11-06
 faq:
   - q: "Quel livre d'or original pour un départ à la retraite ?"
@@ -46,7 +47,7 @@ Le pot de départ arrive. Discours du chef, cadeau collectif, petits fours, cré
 
 On a tous signé ce genre de carte. Elle part dans un tiroir, et on ne la relit jamais. Pour un départ à la retraite, il existe des idées de livre d'or plus originales, qui gardent ce que les collègues ont vraiment envie de dire.
 
-## 💡 Quatre idées de livre d'or retraite original
+## 💡 4 idées de livre d'or retraite original
 
 ### 📞 Le téléphone vintage
 
