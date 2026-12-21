@@ -1,27 +1,27 @@
 ---
 layout: layouts/base.njk
-title: "Tarifs location livre d'or audio | Agence Lily"
-meta: "Tarifs de location d'un livre d'or audio et vidéo sur téléphone vintage : formules, options, ce qui est inclus. Paris et IDF. Devis gratuit en 24 h."
+title: "Tarif livre d'or audio et vidéo : 500 € installé | Agence Lily"
+meta: "Tarifs de location d'un livre d'or audio et vidéo sur téléphone vintage  : 500 € livré et installé, 250 € en click & collect, options et conditions. Paris et IDF. Devis gratuit en 24 h."
 ---
 {% from "partials/icon.njk" import icon, iconDefs %}{{ iconDefs() }}
 {% set crumbs = [{ nom: "Tarifs" }] %}
 {% set heroImg = "/assets/photos/hero-tarifs.webp" %}{% set heroAlt = "Téléphone vintage de livre d'or audio posé sur une table en bois" %}{% set heroEyebrow = "Prix transparents" %}
 {% set heroTitle = "Tarifs de location d'un livre d'or audio et vidéo" %}
-{% set heroIntro = "Livraison et installation comprises à Paris et en Île-de-France. Frais de déplacement indiqués sur le devis, avant toute réservation." %}
-{% set heroAside %}<div class="price-box"><strong>Dès 300 €</strong><span>formule Essentiel, livraison comprise</span></div>
+{% set heroIntro = "Livraison et installation comprises à Paris et en Île-de-France. Au-delà, comptez 100 € de déplacement." %}
+{% set heroAside %}<div class="price-box"><strong data-p="500">500 €</strong><span>audio et vidéo, livré et installé</span></div>
 <div class="btns"><a class="btn primary" href="/devis/" data-track="devis">Réserver ma date</a><a class="btn" href="/configurateur/">Simuler mon budget</a></div>{% endset %}
 {% include "partials/hero-full.njk" %}
 
 <section class="section alt"><div class="wrap">
-<div class="section-title"><span class="eyebrow">Livre d'or</span><h2>Deux formules, un seul téléphone</h2></div>
-{% include "partials/formules-livre.njk" %}
+<div class="section-title"><span class="eyebrow">Livre d'or</span><h2>Nos offres</h2></div>
+{% include "partials/offre.njk" %}
 <div class="btns u-center"><a class="btn" href="/livre-d-or-audio-video/">Découvrir le livre d'or</a></div>
 </div></section>
 
 <section class="section"><div class="wrap split-lead">
 <h2>Prix d'un livre d'or audio : ce qui fait varier le tarif</h2>
-<div><p>Trois choses : la formule (Essentiel ou Signature), la durée et votre lieu en Île-de-France pour les frais de déplacement.</p>
-<p>Avec la formule Essentiel, le téléphone est disponible 3 heures (par exemple de 18 h à 21 h), et vous pouvez ajouter des heures. Avec la formule Signature, il reste toute la soirée, sans limite d'heure, et nous le récupérons le lendemain.</p></div>
+<div><p>Trois choses : la livraison ou le click & collect, les options, et le lieu si vous êtes hors Île-de-France (+100 € de déplacement).</p>
+<p>L'audio, la vidéo, le décor et la soirée complète sont compris dans tous les cas.</p></div>
 </div></section>
 
 <section class="section alt"><div class="wrap split-lead">
@@ -29,15 +29,15 @@ meta: "Tarifs de location d'un livre d'or audio et vidéo sur téléphone vintag
 <ul class="pt-ilist pt-ilist-lg">
 <li><span class="pt-ico">{{ icon("phone") }}</span><span>Le téléphone vintage, son combiné et son affiche</span></li>
 <li><span class="pt-ico">{{ icon("mic") }}</span><span>Votre message d'accueil personnalisé</span></li>
-<li><span class="pt-ico">{{ icon("truck") }}</span><span>La livraison, l'installation et la récupération du matériel</span></li>
-<li><span class="pt-ico">{{ icon("check") }}</span><span>La vérification sur place avant l'arrivée des invités</span></li>
-<li><span class="pt-ico">{{ icon("calendar") }}</span><span>Des messages illimités, remis par lien numérique</span></li>
+<li><span class="pt-ico">{{ icon("video") }}</span><span>La tablette pour les messages vidéo</span></li>
+<li><span class="pt-ico">{{ icon("check") }}</span><span>Le décor, néon et fleurs</span></li>
+<li><span class="pt-ico">{{ icon("calendar") }}</span><span>Des messages illimités toute la soirée, livrés en 48 h</span></li>
 </ul>
 </div></section>
 
 <section class="section"><div class="wrap split-lead">
 <h2>Réservation et paiement</h2>
-<div><p>Un acompte de 50 % bloque votre date, le solde est réglé avant l'événement. Si vous réglez la totalité à la réservation, vous bénéficiez de 15 % de remise.</p><p>Jusqu'à 30 jours avant l'événement, vous pouvez reporter votre date sans frais (selon nos disponibilités) ; en cas d'annulation, l'acompte reste acquis et le reste vous est remboursé. À moins de 30 jours, la prestation est due en totalité.</p></div>
+<div><p>Un acompte de 30 % bloque votre date, par virement, PayPal ou espèces. Le solde se règle 48 h avant par virement, ou en espèces le jour J. Une caution de 500 € par chèque vous est rendue après la prestation.</p><p>Un changement de date est possible selon nos disponibilités. En cas d'annulation, l'acompte versé n'est pas remboursé.</p></div>
 </div></section>
 
 <section class="section"><div class="wrap">
@@ -52,9 +52,7 @@ meta: "Tarifs de location d'un livre d'or audio et vidéo sur téléphone vintag
 <thead><tr><th>Prestation</th><th>Détail</th><th>Prix</th></tr></thead>
 <tbody>
 {% for s in services | byCategorie('location') %}{% if not s.formules %}
-{% if s.formules %}{% for f in s.formules %}<tr><td><a href="{{ s | serviceUrl }}"><strong>{{ s.nom }}</strong></a></td><td>Formule {{ f.nom }}</td><td>{{ f.prix | euros }}</td></tr>{% endfor %}
-{% for o in s.options %}<tr><td>{{ s.nom }}</td><td>Option : {{ o.nom }}</td><td>+ {{ o.prix }}</td></tr>{% endfor %}
-{% else %}<tr><td><a href="{{ s | serviceUrl }}"><strong>{{ s.nom }}</strong></a></td><td>{{ s.prixDetail }}</td><td>Dès {{ s.prix | euros }}</td></tr>{% endif %}
+<tr><td><a href="{{ s | serviceUrl }}"><strong>{{ s.nom }}</strong></a></td><td>{{ s.prixDetail }}</td><td>Dès {{ s.prix | euros }}</td></tr>
 {% endif %}{% endfor %}
 </tbody>
 </table></div>
@@ -69,12 +67,12 @@ meta: "Tarifs de location d'un livre d'or audio et vidéo sur téléphone vintag
 <section class="section alt"><div class="wrap faq-center">
 <div class="section-title"><span class="eyebrow">Bon à savoir</span><h2>Vos questions</h2></div>
 {% set faq = [
-  { q: "Combien coûte un livre d'or ?", a: "Un carnet papier coûte quelques dizaines d'euros. Un livre d'or audio et vidéo sur téléphone vintage, livré et installé, démarre chez nous à 300 € ; le prix exact dépend de la formule et de la durée." },
-  { q: "Combien coûte un livre d'or audio ?", a: "À partir de 300 €, livraison et installation comprises à Paris et en Île-de-France. Le prix exact dépend de la formule, de la durée et du lieu : vous le recevez sur devis sous 24 h." },
-  { q: "Les frais de déplacement sont-ils inclus ?", a: "Ils sont calculés selon votre lieu en Île-de-France et indiqués clairement sur votre devis, avant toute réservation." },
-  { q: "Combien de temps dure la location ?", a: "Avec la formule Essentiel, le téléphone est disponible 3 heures (par exemple de 18 h à 21 h), et vous pouvez ajouter des heures. Avec la formule Signature, il reste toute la soirée, sans limite d'heure, et nous le récupérons le lendemain." },
-  { q: "Comment réserver ma date ?", a: "Un acompte de 50 % bloque votre date, le solde est réglé avant l'événement. Si vous réglez la totalité à la réservation, vous bénéficiez de 15 % de remise." },
-  { q: "Et en cas d'annulation ?", a: "Jusqu'à 30 jours avant l'événement, vous pouvez reporter votre date sans frais (selon nos disponibilités) ; en cas d'annulation, l'acompte reste acquis et le reste vous est remboursé. À moins de 30 jours, la prestation est due en totalité." },
+  { q: "Combien coûte un livre d'or ?", a: "Un carnet papier coûte quelques dizaines d'euros. Un livre d'or audio et vidéo sur téléphone vintage, livré et installé, coûte 500 €, ou 250 € si vous venez le chercher et l'installez vous-même." },
+  { q: "Combien coûte un livre d'or audio ?", a: "500 €, livraison et installation comprises à Paris et en Île-de-France. En click & collect, la même formule est à 250 €." },
+  { q: "Les frais de déplacement sont-ils inclus ?", a: "Oui, dans toute l'Île-de-France. Au-delà, comptez 100 € en plus." },
+  { q: "Combien de temps dure la location ?", a: "Toute la soirée, sans limite d'heure. Nous reprenons le matériel après la fête, le jour même ou le lendemain." },
+  { q: "Comment réserver ma date ?", a: "Un acompte de 30 % bloque votre date, par virement, PayPal ou espèces. Le solde se règle 48 h avant par virement, ou en espèces le jour J. Une caution de 500 € par chèque vous est rendue après la prestation." },
+  { q: "Et en cas d'annulation ?", a: "Un changement de date est possible selon nos disponibilités. En cas d'annulation, l'acompte versé n'est pas remboursé." },
   { q: "Et si j'ai moins d'invités que le minimum ?", a: "Demandez-nous un devis : nous adaptons le forfait aux petits comités." }
 ] %}{% include "partials/faq.njk" %}
 <script type="application/ld+json">

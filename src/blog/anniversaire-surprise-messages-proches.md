@@ -3,7 +3,7 @@ title: "Anniversaire surprise : récolter les messages des proches | Agence Lily
 h1: "Anniversaire surprise : comment récolter les messages des proches"
 meta: "Organiser un anniversaire surprise et récolter les messages des proches sans vendre la mèche : groupe secret, proches éloignés, livre d'or audio le jour J à Paris et en IDF."
 extrait: "Garder le secret, réunir les messages de ceux qui viennent et de ceux qui ne pourront pas venir, puis tout offrir le jour J. Le mode d'emploi d'un anniversaire surprise réussi, côté souvenirs."
-enBref: "Pour un anniversaire surprise, on récolte les messages en deux temps. Avant la fête, les proches éloignés envoient un mémo vocal ou une vidéo à un seul organisateur, dans un groupe dont la personne fêtée ignore l'existence. Le jour J, un livre d'or audio sur téléphone vintage recueille les messages des invités présents. Agence Lily le livre et l'installe en toute discrétion à Paris et en Île-de-France, dès 300 €."
+enBref: "Pour un anniversaire surprise, on récolte les messages en deux temps. Avant la fête, les proches éloignés envoient un mémo vocal ou une vidéo à un seul organisateur, dans un groupe dont la personne fêtée ignore l'existence. Le jour J, un livre d'or audio sur téléphone vintage recueille les messages des invités présents. Agence Lily le livre et l'installe en toute discrétion à Paris et en Île-de-France, pour 500 €."
 image: "/assets/photos/formule-animateur.webp"
 banniere: "/assets/photos/hero-blog.webp"
 date: 2026-12-29
@@ -17,9 +17,9 @@ faq:
   - q: "Le livre d'or audio peut-il être installé avant l'arrivée de la personne fêtée ?"
     a: "<strong>Oui, c'est même tout l'intérêt.</strong> Nous livrons et installons le téléphone avant l'arrivée des invités, en nous organisant avec vous en toute discrétion."
   - q: "Combien coûte un livre d'or audio pour un anniversaire surprise ?"
-    a: "<strong>300 € avec la formule Essentiel</strong>, livraison et installation comprises, avec la borne pendant 3 h. La Signature à 600 € ajoute la vidéo, une heure d'animation et la borne toute la soirée."
+    a: "<strong>500 € livré et installé</strong>, avec l'audio, la vidéo et les messages illimités toute la soirée. En click & collect, la même formule est à 250 €."
   - q: "Quand la personne fêtée peut-elle écouter ses messages ?"
-    a: "<strong>Sous 2 semaines, par lien de téléchargement.</strong> Avec l'option express à 30 €, ils arrivent sous 48 h, de quoi prolonger la surprise quelques jours après."
+    a: "<strong>Sous 48 h, par lien de téléchargement.</strong> De quoi prolonger la surprise quelques jours après."
 ressources:
   - titre: "Livre d'or anniversaire sur téléphone vintage"
     url: "/livre-d-or-anniversaire/"
@@ -107,15 +107,15 @@ Un dernier point, souvent oublié. Le jour J, désignez quelqu'un pour vous pré
 
 Dans une fête surprise, les visages racontent autant que les voix. La tête de l'invité qui raconte comment il a menti trois semaines d'affilée, ça vaut le détour.
 
-Avec la formule Signature, le livre d'or vidéo filme les invités pendant qu'ils parlent au téléphone. Un animateur passe aussi une heure pendant le cocktail à aller chercher ceux qui n'osent pas, et la borne reste en place toute la soirée. Pour en savoir plus, voyez notre page [livre d'or vidéo](/livre-d-or-video/).
+Le livre d'or enregistre l'audio au téléphone et la vidéo sur une tablette, au choix de chaque invité. En option, un animateur passe 2 heures à aller chercher ceux qui n'osent pas, et la borne reste en place toute la soirée. Pour en savoir plus, voyez notre page [livre d'or vidéo](/livre-d-or-video/).
 
-## 💶 Les formules, en bref
+## 💶 Le tarif, en bref
 
-**L'Essentiel, à 300 €.** Le livre d'or audio, la borne pendant 3 h, les messages illimités, la livraison et l'installation.
+**En click & collect, 250 €.** Le livre d'or audio et vidéo, son décor et les messages illimités. Vous venez le chercher et vous l'installez vous-même.
 
-**La Signature, à 600 €.** L'Essentiel, plus le livre d'or vidéo, une heure d'animation pendant le cocktail et la borne toute la soirée.
+**Livré et installé, 500 €.** La même chose, avec la livraison, le montage et le démontage en Île-de-France.
 
-En option, la livraison express des messages sous 48 h coûte 30 €. Pratique pour réunir la famille quelques jours après et tout réécouter ensemble, en ajoutant les mémos des absents. Le coffret souvenir, une clé USB dans un écrin, coûte 50 €. La livraison est offerte à Paris et en petite couronne.
+Les messages sont livrés sous 48 h. Pratique pour réunir la famille quelques jours après et tout réécouter ensemble, en ajoutant les mémos des absents. En option, le montage film avec son coffret et sa clé USB coûte 150 €. La livraison est comprise dans toute l'Île-de-France.
 
 Si vous cherchez des idées de messages selon l'âge fêté, notre article sur le [livre d'or d'anniversaire pour 30, 40 ou 50 ans](/blog/livre-d-or-anniversaire-30-40-50-ans/) en propose décennie par décennie.
 

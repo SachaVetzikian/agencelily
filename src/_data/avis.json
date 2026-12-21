@@ -20,6 +20,36 @@
     ]
   },
   {
+    "prenom": "Maxence J.",
+    "evenement": "",
+    "date": "",
+    "note": 5,
+    "texte": "Très original. Sacha nous a expliqué son fonctionnement et a guidé tous les invités pour l'utilisation du livre d'or vidéo. Il était super sympa.",
+    "services": [
+      "livre-dor-audio-video"
+    ]
+  },
+  {
+    "prenom": "Geoffrey B.",
+    "evenement": "",
+    "date": "",
+    "note": 5,
+    "texte": "Grosse surprise ! J'ai joué le jeu, j'ai laissé mon message et j'ai trouvé super comme concept.",
+    "services": [
+      "livre-dor-audio-video"
+    ]
+  },
+  {
+    "prenom": "Kevin L.",
+    "evenement": "",
+    "date": "",
+    "note": 5,
+    "texte": "J'ai laissé mon petit message, ça m'a rappelé plein de souvenirs. Je recommande.",
+    "services": [
+      "livre-dor-audio-video"
+    ]
+  },
+  {
     "prenom": "Tania Y.",
     "evenement": "Mariage",
     "date": "octobre 2026",

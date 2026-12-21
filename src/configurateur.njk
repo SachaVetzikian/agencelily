@@ -25,7 +25,7 @@ meta: "Simulez votre budget en 1 minute : livre d'or audio et vidéo, bars gourm
 {% set livre = services | findBySlug("livre-dor-audio-video") %}
 <div class="config-grid">
 {% for f in livre.formules %}
-<label class="config-item"><input type="radio" name="livre" value="{{ loop.index0 }}"{% if f.populaire %} checked{% endif %}><span class="ci-body"><strong>{{ f.nom }}</strong><span>{{ f.prix }} €</span></span></label>
+<label class="config-item"><input type="radio" name="livre" value="{{ loop.index0 }}"{% if f.populaire %} checked{% endif %}><span class="ci-body"><strong>{{ f.nom }}</strong><span data-p="{{ f.prix }}">{{ f.prix }} €</span></span></label>
 {% endfor %}
 <label class="config-item"><input type="radio" name="livre" value=""><span class="ci-body"><strong>Pas de livre d'or</strong></span></label>
 </div>
@@ -62,7 +62,7 @@ meta: "Simulez votre budget en 1 minute : livre d'or audio et vidéo, bars gourm
 <ul class="options" id="c-lines"><li><span>Rien de sélectionné pour l'instant</span><b></b></li></ul>
 <div class="config-total"><span>Total estimé</span><strong id="c-total">0 €</strong></div>
 <p class="config-note" id="c-pack" hidden>Bar gourmand + location : demandez le tarif pack, il est souvent plus avantageux.</p>
-<p class="config-note">Estimation hors frais de déplacement, confirmée dans votre devis.</p>
+<p class="config-note">Déplacement compris en Île-de-France (+100 € au-delà). Prix confirmé dans votre devis.</p>
 <a class="btn primary" id="c-cta" href="/devis/" data-track="configurateur">Réserver ma date</a>
 </div>
 </aside>
@@ -97,7 +97,7 @@ meta: "Simulez votre budget en 1 minute : livre d'or audio et vidéo, bars gourm
     optionsBox.hidden = lv === "";
     if (lv !== "") {
       var f = livre.formules[parseInt(lv, 10)];
-      lines.push(["Livre d'or : " + f.nom, f.prix]); total += f.prix; hasLoc = true;
+      var fp = Math.round(f.prix * (window.lilyPromo ? window.lilyPromo().taux : 1)); lines.push(["Livre d'or : " + f.nom, fp]); total += fp; hasLoc = true;
       form.querySelectorAll('input[name="livre-option"]:checked').forEach(function (i) {
         var o = livre.options[parseInt(i.value, 10)];
         var op = toNumber(o.prix); lines.push([o.nom, op]); total += op;
@@ -123,5 +123,7 @@ meta: "Simulez votre budget en 1 minute : livre d'or audio et vidéo, bars gourm
   form.addEventListener("input", update);
   form.addEventListener("change", update);
   update();
+  // La promo est calculée après ce script : on recalcule une fois la page prête
+  document.addEventListener("DOMContentLoaded", update);
 })();
 </script>

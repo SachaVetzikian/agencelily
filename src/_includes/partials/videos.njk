@@ -1,0 +1,15 @@
+{# « Un mariage avec Lily » : vraies vidéos de nos prestations (assets/reserver/), chargées seulement à l'écran #}
+<section class="section"><div class="wrap">
+<div class="section-title"><span class="eyebrow">En vidéo</span><h2>Un mariage avec Lily</h2><p>Quelques secondes de nos derniers mariages.</p></div>
+<div class="vid-grid">
+{% for v in [["installation","Installation par notre équipe"],["la-borne","Personnalisation du livre d'or"],["la-tablette","Prêt en 1 clic pour vos invités"],["messages-invites","Des messages toute la soirée"]] %}<figure><video data-src="/assets/reserver/video/{{ v[0] }}.mp4" poster="/assets/reserver/img/{{ v[0] }}-poster.webp" muted loop playsinline preload="none" aria-label="{{ v[1] }}"></video><figcaption>{{ v[1] }}</figcaption></figure>{% endfor %}
+</div>
+</div></section>
+<script>
+(function () {
+  var vs = document.querySelectorAll(".vid-grid video");
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) { vs.forEach(function (v) { v.src = v.dataset.src; v.controls = true; }); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { var v = e.target; if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; var p = v.play(); if (p) p.catch(function () {}); } else v.pause(); }); }, { threshold: .25 });
+  vs.forEach(function (v) { io.observe(v); });
+})();
+</script>

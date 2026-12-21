@@ -1,25 +1,25 @@
 ---
 layout: layouts/base.njk
 permalink: /location-livre-d-or-audio/
-title: "Location livre d'or audio, téléphone vintage installé | Agence Lily"
-meta: "Location de livre d'or audio à Paris et en Île-de-France : téléphone vintage livré, installé et récupéré par nos soins. Dès 300 €, devis sous 24 h."
+title: "Location livre d'or audio : 500 € installé | Agence Lily"
+meta: "Location de livre d'or audio et vidéo à Paris et en Île-de-France : 500 € livré et installé, messages sous 48 h. Acompte 30 %, devis sous 24 h."
 faqLocation:
   - q: "Combien coûte la location d'un livre d'or audio ?"
-    a: "À partir de 300 €, livraison et installation comprises à Paris et en Île-de-France. Le prix exact dépend de la formule, de la durée et du lieu : vous le recevez sur devis sous 24 h."
+    a: "500 €, livraison et installation comprises à Paris et en Île-de-France. En click & collect, la même formule est à 250 €."
   - q: "Intervenez-vous en dehors de l'Île-de-France ?"
-    a: "Nous intervenons à Paris et dans toute l'Île-de-France. Pour un événement ailleurs, demandez-nous un devis."
+    a: "Oui, avec 100 € de déplacement en plus. Envoyez-nous le lieu et la date pour vérifier."
   - q: "Faut-il une prise électrique ?"
     a: "Une simple prise électrique dans la salle suffit. Le téléphone peut aussi être installé en extérieur : nous nous occupons du branchement."
   - q: "Combien de temps dure la location ?"
-    a: "Avec la formule Essentiel, le téléphone est disponible 3 heures (par exemple de 18 h à 21 h), et vous pouvez ajouter des heures. Avec la formule Signature, il reste toute la soirée, sans limite d'heure, et nous le récupérons le lendemain."
+    a: "Toute la soirée, sans limite d'heure. Nous reprenons le matériel après la fête, le jour même ou le lendemain."
   - q: "Peut-on installer le téléphone en extérieur ?"
     a: "Oui, en jardin, sous une tente ou en terrasse. Prévoyez simplement un endroit à l'abri de la pluie et du vent pour que vos invités s'entendent bien."
   - q: "Comment réserver ma date ?"
-    a: "Un acompte de 50 % bloque votre date, le solde est réglé avant l'événement. Si vous réglez la totalité à la réservation, vous bénéficiez de 15 % de remise."
+    a: "Un acompte de 30 % bloque votre date, par virement, PayPal ou espèces. Le solde se règle 48 h avant par virement, ou en espèces le jour J. Une caution de 500 € par chèque vous est rendue après la prestation."
   - q: "Et en cas d'annulation ?"
     a: "Jusqu'à 30 jours avant l'événement, vous pouvez reporter votre date sans frais (selon nos disponibilités) ; en cas d'annulation, l'acompte reste acquis et le reste vous est remboursé. À moins de 30 jours, la prestation est due en totalité."
   - q: "Quand récupère-t-on les messages ?"
-    a: "Après l'événement, vous recevez vos messages en ligne. Avec le coffret souvenir (clé USB dans un écrin), vous les avez aussi sur un support physique."
+    a: "Après l'événement, vous recevez vos messages en ligne. Avec l'option film, un montage et tous vos messages arrivent aussi sur une clé USB, dans un coffret."
   - q: "Que comprend la location d'un livre d'or audio ?"
     a: "Le téléphone vintage et son affiche, la livraison et l'installation sur votre lieu, la vérification avant l'arrivée des invités, un contact joignable pendant l'événement, la récupération du matériel et vos messages par lien en ligne."
   - q: "Y a-t-il des frais de déplacement ?"
@@ -32,9 +32,9 @@ faqLocation:
 {% set livre = services | findBySlug("livre-dor-audio-video") %}
 {% set crumbs = [{ nom: "Livre d'or audio et vidéo", url: livre.url }, { nom: "Location" }] %}
 {% set heroImg = livre.image %}{% set heroImgMobile = livre.imageMobile %}{% set heroAlt = "Location de livre d'or audio" %}{% set heroEyebrow = "Location · Paris & Île-de-France" %}
-{% set heroTitle = "Location de livre d'or audio en Île-de-France" %}
+{% set heroTitle = "Location de livre d'or audio et vidéo, installée chez vous" %}
 {% set heroIntro = "Nous livrons, installons et reprenons le téléphone. Vous gardez les souvenirs." %}
-{% set heroAside %}<div class="price-box"><strong>Dès 300 €</strong><span>livraison et installation comprises</span></div>{% include "partials/hero-date.njk" %}{% endset %}
+{% set heroAside %}<div class="price-box"><strong data-p="500">500 €</strong><span>livraison et installation comprises</span></div>{% include "partials/hero-date.njk" %}{% endset %}
 {% include "partials/hero-full.njk" %}
 
 <section class="section"><div class="wrap split-lead">
@@ -48,13 +48,13 @@ faqLocation:
 <ol class="steps-min">
 <li>Livraison et installation sur votre lieu.</li>
 <li>Vérification sur place, prise en main en cinq minutes.</li>
-<li>Reprise du matériel, puis vos messages en ligne.</li>
+<li>Reprise du matériel, puis vos messages en ligne sous 48 h.</li>
 </ol>
 </div></section>
 
 <section class="section" id="tarifs"><div class="wrap">
 <h2 class="center">Tarifs de location</h2>
-{% include "partials/formules-min.njk" %}
+{% include "partials/offre.njk" %}
 </div></section>
 
 <section class="section alt"><div class="wrap split-lead">

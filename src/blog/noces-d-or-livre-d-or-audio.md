@@ -1,9 +1,9 @@
 ---
 title: "Noces d'or : un livre d'or audio pour 50 ans de mariage | Agence Lily"
 h1: "Noces d'or : un livre d'or audio pour 50 ans de mariage"
-meta: "Pour des noces d'or, offrez aux mariés un livre d'or audio sur téléphone vintage : idées de messages, conseils pour les invités âgés et formules à Paris et en IDF."
+meta: "Pour des noces d'or, offrez aux mariés un livre d'or audio sur téléphone vintage : idées de messages, conseils pour les invités âgés et tarifs à Paris et en IDF."
 extrait: "Cinquante ans de mariage, des enfants, des petits-enfants, parfois des témoins de la première heure. Comment recueillir toutes ces voix pendant la fête, et pourquoi le téléphone vintage s'y prête si bien."
-enBref: "Pour des noces d'or, le livre d'or audio recueille les messages de toute la famille sur un téléphone vintage que les plus âgés savent utiliser sans explication. Enfants, petits-enfants et vieux amis racontent un souvenir, et les mariés peuvent même laisser le leur. Chez Agence Lily, il est livré et installé à Paris et en Île-de-France, dès 300 €."
+enBref: "Pour des noces d'or, le livre d'or audio recueille les messages de toute la famille sur un téléphone vintage que les plus âgés savent utiliser sans explication. Enfants, petits-enfants et vieux amis racontent un souvenir, et les mariés peuvent même laisser le leur. Chez Agence Lily, il est livré et installé à Paris et en Île-de-France, pour 500 €."
 image: "/assets/photos/trio-souvenirs.webp"
 banniere: "/assets/photos/blog-livre-dor-original.webp"
 date: 2026-12-22
@@ -16,10 +16,10 @@ faq:
     a: "<strong>Bien sûr, et c'est souvent l'un des plus beaux.</strong> Proposez-leur de raconter leur rencontre ou leur mariage, à deux ou chacun de son côté."
   - q: "Qui organise le livre d'or pour des noces d'or ?"
     a: "<strong>Le plus souvent, les enfants ou les petits-enfants.</strong> Ils réservent la date, choisissent le message d'accueil et nous indiquent le lieu de la fête."
-  - q: "Quelle formule choisir pour des noces d'or ?"
-    a: "<strong>L'Essentiel à 300 € pour un déjeuner de famille</strong>, avec la borne pendant 3 h. La Signature à 600 € ajoute la vidéo, une heure d'animation et la borne toute la soirée, idéale pour une grande fête."
+  - q: "Quelle offre choisir pour des noces d'or ?"
+    a: "<strong>Le click & collect à 250 € pour un déjeuner de famille</strong>, si un proche peut l'installer. À 500 €, nous livrons et installons tout, idéal pour une grande fête."
   - q: "Peut-on remettre les messages aux mariés sur un support physique ?"
-    a: "<strong>Oui, avec le coffret souvenir à 50 €.</strong> Les messages sont livrés sur une clé USB dans un écrin, en plus du lien de téléchargement."
+    a: "<strong>Oui, avec l'option film à 150 €.</strong> Vous recevez un montage et une clé USB dans un coffret, en plus du lien de téléchargement."
 ressources:
   - titre: "Livre d'or anniversaire sur téléphone vintage"
     url: "/livre-d-or-anniversaire/"
@@ -102,19 +102,19 @@ Je n'en dis pas plus. Vous voyez très bien ce que je veux dire.
 
 ## 🎁 Après la fête, offrir les messages
 
-Les messages arrivent en téléchargement sous 2 semaines. Avec l'option express à 30 €, ils arrivent sous 48 h, pratique si vous voulez les faire écouter lors d'un repas de famille quelques jours après.
+Les messages arrivent en téléchargement sous 48 h. C'est pratique si vous voulez les faire écouter lors d'un repas de famille quelques jours après.
 
-Pour des mariés qui ne vivent pas forcément avec un ordinateur ouvert en permanence, le coffret souvenir à 50 € a beaucoup de sens. Les messages sont livrés sur une clé USB dans un écrin, un objet qu'on peut leur remettre en main propre et ranger avec l'album de mariage.
+Pour des mariés qui ne vivent pas forcément avec un ordinateur ouvert en permanence, l'option film à 150 € a beaucoup de sens. Les messages sont livrés sur une clé USB dans un écrin, un objet qu'on peut leur remettre en main propre et ranger avec l'album de mariage.
 
 Une idée simple pour la suite. Organisez une séance d'écoute en famille, autour d'un café, quelques semaines après la fête. Nous avons détaillé d'autres pistes dans notre article sur [que faire des messages d'un livre d'or](/blog/que-faire-des-messages-livre-d-or/).
 
-## 💶 Quelle formule pour des noces d'or ?
+## 💶 Quelle offre pour des noces d'or ?
 
-**L'Essentiel, à 300 €.** Le livre d'or audio, la borne pendant 3 h, les messages illimités, la livraison et l'installation. Parfait pour un déjeuner de famille au restaurant ou dans une salle.
+**En click & collect, 250 €.** Le livre d'or audio et vidéo, son décor et les messages illimités. Vous venez le chercher et vous l'installez vous-même. Parfait pour un déjeuner de famille au restaurant ou dans une salle.
 
-**La Signature, à 600 €.** L'Essentiel, plus le livre d'or vidéo, une heure d'animation pendant le cocktail et la borne toute la soirée. Pour une grande fête avec beaucoup d'invités, la vidéo permet de garder aussi les visages, et l'animateur s'assure que les plus discrets passent par le téléphone.
+**Livré et installé, 500 €.** La même chose, avec la livraison, le montage et le démontage en Île-de-France. Pour une grande fête avec beaucoup d'invités, un animateur peut venir 2 heures en option (150 €) et s'assurer que les plus discrets passent par le téléphone.
 
-La touche florale à 50 € habille le téléphone de fleurs blanches. Avec l'Essentiel, une heure d'animation en option coûte 100 €. La livraison est offerte à Paris et en petite couronne, et le paiement intégral à la réservation donne droit à 15 % de remise.
+La décoration personnalisée coûte 50 €.  La livraison est comprise en Île-de-France, et un acompte de 30 % bloque la date.
 
 Pour tout le détail, consultez notre page [livre d'or d'anniversaire](/livre-d-or-anniversaire/).
 

@@ -39,4 +39,4 @@ Une baby shower réunit en général 15 à 40 proches, en journée, autour d'un 
 
 ## Notre pack baby shower
 
-Le [pack Baby shower](/evenements/baby-shower/#pack) réunit le bar à mini pancakes et le livre d'or audio pour 500 €, livrés et installés en Île-de-France. Vous êtes moins de 50 invités ? Demandez-nous un devis, nous adaptons le forfait.
+Le [pack Baby shower](/evenements/baby-shower/#pack) réunit le bar à mini pancakes et le livre d'or audio sur devis, livrés et installés en Île-de-France. Vous êtes moins de 50 invités ? Demandez-nous un devis, nous adaptons le forfait.

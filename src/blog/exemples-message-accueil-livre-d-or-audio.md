@@ -3,7 +3,7 @@ title: "15 exemples de message d'accueil pour livre d'or audio | Agence Lily"
 h1: "15 exemples de message d'accueil pour livre d'or audio"
 meta: "15 exemples de message d'accueil pour livre d'or audio : mariage, anniversaire, baptême, retraite, ton drôle ou ému. Plus la durée idéale et les erreurs à éviter."
 extrait: "Mariage, anniversaire, baptême ou pot de départ, drôle ou ému. Quinze messages d'accueil prêts à enregistrer pour votre livre d'or audio, avec les conseils pour les adapter à votre voix."
-enBref: "Un bon message d'accueil de livre d'or audio tient en quelques phrases. Il dit à qui l'invité parle et ce qu'on attend de lui, avant le bip. Le ton suit l'événement, tendre pour un baptême, plus taquin pour un anniversaire ou une retraite. Chez Agence Lily, le message d'accueil est personnalisé dans les deux formules, dès 300 €."
+enBref: "Un bon message d'accueil de livre d'or audio tient en quelques phrases. Il dit à qui l'invité parle et ce qu'on attend de lui, avant le bip. Le ton suit l'événement, tendre pour un baptême, plus taquin pour un anniversaire ou une retraite. Chez Agence Lily, le message d'accueil est personnalisé, en livraison comme en click & collect."
 image: "/assets/photos/trio-message.webp"
 banniere: "/assets/photos/hero-livre-dor.webp"
 date: 2026-11-13
@@ -18,7 +18,7 @@ faq:
   - q: "Faut-il mettre de l'humour dans le message ?"
     a: "<strong>Un peu, oui, si cela vous ressemble.</strong> Une pointe d'humour détend les invités timides. Gardez quand même une consigne claire pour qu'ils sachent quoi faire après le bip."
   - q: "Le message d'accueil est-il inclus dans la location ?"
-    a: "<strong>Oui, dans l'Essentiel comme dans la Signature.</strong> On l'enregistre avec vous sur place, au début de la fête, directement sur le téléphone."
+    a: "<strong>Oui, il est toujours compris.</strong> On l'enregistre avec vous sur place, au début de la fête, directement sur le téléphone."
 ressources:
   - titre: "Livre d'or audio et vidéo sur téléphone vintage"
     url: "/livre-d-or-audio-video/"
@@ -141,7 +141,7 @@ Gardez deux éléments. À qui l'invité parle, et ce que vous aimeriez entendre
 <li>✅ Faites écouter le résultat à un proche <span>→ il vous dira si vous parlez trop vite</span></li>
 </ul>
 
-<div class="post-callout"><p class="post-callout-title">💡 Bon à savoir</p><p><strong>Le message d'accueil est personnalisé dans nos deux formules.</strong> On l'enregistre avec vous sur place, au début de la fête, juste avant l'arrivée des invités. Préparez votre texte, on s'occupe du reste.</p></div>
+<div class="post-callout"><p class="post-callout-title">💡 Bon à savoir</p><p><strong>Le message d'accueil personnalisé est compris.</strong> Quand nous installons la borne, on l'enregistre avec vous sur place, au début de la fête, juste avant l'arrivée des invités. Préparez votre texte, on s'occupe du reste.</p></div>
 
 ## 🙈 Les erreurs les plus fréquentes
 

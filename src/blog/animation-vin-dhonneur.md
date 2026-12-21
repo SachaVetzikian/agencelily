@@ -19,7 +19,7 @@ Un [mur cascade personnalisé](/location/mur-cascade/) à vos prénoms, à l'ent
 
 ## 2. Le livre d'or audio
 
-C'est le bon moment pour le [livre d'or audio](/location/livre-dor-audio-video/) : les invités sont détendus, pas encore pris par le dîner et la danse. Placez le téléphone sur le passage et, idéalement, prenez la formule avec animateur pour aller chercher les plus timides.
+C'est le bon moment pour le [livre d'or audio](/location/livre-dor-audio-video/) : les invités sont détendus, pas encore pris par le dîner et la danse. Placez le téléphone sur le passage et, idéalement, prenez l'option animateur pour aller chercher les plus timides.
 
 ## 3. Une animation gourmande
 
@@ -41,4 +41,4 @@ Le [photobooth](/location/photobooth/) peut démarrer au vin d'honneur, mais il 
 
 ## Tout réunir en un seul devis
 
-Notre [pack Mariage](/evenements/mariage/#pack) réunit le bar à crêpes, le livre d'or audio et vidéo et le mur cascade pour 750 €. Un seul interlocuteur, une seule livraison. Pour composer votre propre sélection, utilisez le [simulateur de budget](/configurateur/).
+Notre [pack Mariage](/evenements/mariage/#pack) réunit le bar à crêpes, le livre d'or audio et vidéo et le mur cascade, sur devis. Un seul interlocuteur, une seule livraison. Pour composer votre propre sélection, utilisez le [simulateur de budget](/configurateur/).

@@ -75,9 +75,9 @@ Pour un livre d'or uniquement audio, la lumière compte surtout pour l'ambiance.
 
 Avec la vidéo, c'est une autre histoire.
 
-La caméra filme le visage de chaque invité pendant qu'il parle. Une fenêtre en plein dans le dos, et vous récupérez des silhouettes noires sur fond blanc. Un spot trop fort au plafond, et tout le monde a l'air fatigué. L'idéal reste une lumière douce, de face ou de côté, qui ne bouge pas au fil de la soirée.
+Avec la vidéo, vos invités se filment sur la tablette. Une fenêtre en plein dans le dos, et vous récupérez des silhouettes noires sur fond blanc. Un spot trop fort au plafond, et tout le monde a l'air fatigué. L'idéal reste une lumière douce, de face ou de côté, qui ne bouge pas au fil de la soirée.
 
-Pensez aussi à l'heure. Un emplacement magnifique à 17 h, baigné de soleil, peut devenir un trou noir à 22 h. Avec la formule Signature, la borne reste toute la soirée, donc nous vérifions l'éclairage pour les deux moments. Si vous hésitez sur la version filmée, notre page [livre d'or vidéo](/livre-d-or-video/) détaille ce qu'elle demande.
+Pensez aussi à l'heure. Un emplacement magnifique à 17 h, baigné de soleil, peut devenir un trou noir à 22 h. La borne reste toute la soirée, donc nous vérifions l'éclairage pour les deux moments. Si vous hésitez sur la version filmée, notre page [livre d'or vidéo](/livre-d-or-video/) détaille ce qu'elle demande.
 
 {% set ctaTitre = "Un lieu en tête pour votre fête ? Réservez votre date" %}{% include "partials/blog-cta.njk" %}
 

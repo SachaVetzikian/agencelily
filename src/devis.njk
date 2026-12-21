@@ -6,16 +6,16 @@ faqDevis:
   - q: "Combien de temps à l'avance réserver ?"
     a: "Quelques semaines suffisent en général. Pour un samedi entre mai et septembre, réservez plusieurs mois avant : nous avons un nombre limité de téléphones par date."
   - q: "Comment se passe le paiement ?"
-    a: "Un acompte de 50 % bloque votre date, le solde est réglé avant l'événement. Si vous réglez la totalité à la réservation, vous bénéficiez de 15 % de remise."
+    a: "Un acompte de 30 % bloque votre date, par virement, PayPal ou espèces. Le solde se règle 48 h avant par virement, ou en espèces le jour J. Une caution de 500 € par chèque vous est rendue après la prestation."
   - q: "Et en cas d'annulation ?"
-    a: "Jusqu'à 30 jours avant l'événement, vous pouvez reporter votre date sans frais (selon nos disponibilités) ; en cas d'annulation, l'acompte reste acquis et le reste vous est remboursé. À moins de 30 jours, la prestation est due en totalité."
+    a: "Un changement de date est possible selon nos disponibilités. En cas d'annulation, l'acompte versé n'est pas remboursé."
 ---
 {% set crumbs = [{ nom: "Contact et devis" }] %}
 {% include "partials/crumbs.njk" %}
 <section class="page-head u-pb0"><div class="wrap">
 <span class="eyebrow">Réserver ma date</span>
 <h1>Demandez votre devis livre d'or audio</h1>
-<p class="lede">Disponibilité et devis précis sous {{ site.delaiReponse }}, frais de déplacement compris.</p>
+<p class="lede">Disponibilité et devis précis sous {{ site.delaiReponse }}.</p>
 </div></section>
 <section class="section u-pt6"><div class="wrap two-cols">
 <div>
@@ -44,13 +44,13 @@ faqDevis:
 <label class="f-field"><span>Nombre d'invités <small>environ</small></span><input name="invites" type="number" min="1" max="2000" inputmode="numeric"></label>
 </div>
 <details class="f-more">
-<summary>Préciser la formule ou laisser un message <small>facultatif</small></summary>
+<summary>Choisir la livraison ou le click &amp; collect, laisser un message <small>facultatif</small></summary>
 <div class="f-more-body">
 <label class="f-field"><span>Formule</span><select name="formule">
 <option value="Je ne sais pas encore">Je ne sais pas encore</option>
-{% for f in livre.formules %}<option value="{{ f.nom }} (formule)">{{ f.nom }}</option>{% endfor %}
-<option value="Bon cadeau Essentiel">Bon cadeau Essentiel (300 €)</option>
-<option value="Bon cadeau Signature">Bon cadeau Signature (600 €)</option>
+{% for f in livre.formules %}<option value="{{ f.nom }} (formule)">{{ f.nom }} ({{ f.prix }} €)</option>{% endfor %}
+<option value="Bon cadeau livré et installé">Bon cadeau livré et installé (500 €)</option>
+<option value="Bon cadeau click & collect">Bon cadeau click &amp; collect (250 €)</option>
 <option value="Autre prestation">Autre prestation (bar, photobooth…)</option>
 </select></label>
 <label class="f-field"><span>Message</span><textarea name="message" rows="3" placeholder="Une question, une envie particulière…"></textarea></label>
@@ -77,7 +77,7 @@ faqDevis:
   var service = q.get("service");
   if (service === "bon-cadeau") {
     // Bon cadeau : pas de date obligatoire, formule du bon, prénoms des bénéficiaires dans le message
-    form.elements.formule.value = "Bon cadeau Signature";
+    form.elements.formule.value = "Bon cadeau livré et installé";
     form.elements.date.required = false;
     form.elements.date.closest(".f-field").querySelector("span").textContent = "Date de l'événement (si connue)";
     form.elements.message.placeholder = "Prénoms des bénéficiaires, occasion, petit mot à inscrire sur le bon…";
@@ -108,6 +108,7 @@ faqDevis:
   if (/^\d{4}-\d{2}-\d{2}$/.test(q.get("date") || "")) form.elements.date.value = q.get("date");
   var fq = q.get("formule");
   if (fq) [].forEach.call(form.elements.formule.options, function (o) { if (o.value.indexOf(fq + " (") === 0) form.elements.formule.value = o.value; });
+  (function () { var d = document.querySelector(".f-more"); if (d && (form.elements.formule.value !== "Je ne sais pas encore" || form.elements.message.value)) d.open = true; })();
   if (q.get("erreur")) erreur("L'envoi n'a pas fonctionné. Réessayez, ou " + contact);
 
   form.addEventListener("submit", function (e) {
@@ -148,8 +149,8 @@ faqDevis:
 <h2 style="font-size:var(--fs-body);font-family:var(--font);text-transform:uppercase;letter-spacing:.06em;font-weight:500;">Ce qui se passe ensuite</h2>
 <div class="steps" style="grid-template-columns:1fr;gap:12px;margin-top:16px;">
 <div class="step"><p><strong>Sous {{ site.delaiReponse }}</strong>, on vous confirme la disponibilité et on vous envoie le devis.</p></div>
-<div class="step"><p><strong>Un acompte</strong> bloque votre date.</p></div>
-<div class="step"><p><strong>Le jour J</strong>, on installe, on anime, on range.</p></div>
+<div class="step"><p><strong>Un acompte de 30 %</strong> bloque votre date.</p></div>
+<div class="step"><p><strong>Le jour J</strong>, on installe, vous profitez, on range.</p></div>
 </div>
 {# Le nombre d'avis ne s'affiche qu'à partir du seuil défini dans site.json #}
 {% if site.avis.nombre >= site.avis.seuilAffichage %}<p style="margin-top:20px;color:var(--muted);"><span class="stars">★★★★★</span> {{ site.avis.nombre }} avis Google</p>{% elif site.avis.lien %}<p class="u-mt5"><a href="{{ site.avis.lien }}" rel="noopener" target="_blank">Voir notre fiche Google</a></p>{% endif %}
@@ -165,5 +166,4 @@ faqDevis:
 {% set faq = faqDevis %}{% include "partials/faq-section.njk" %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in faqDevis %}{"@type":"Question","name":{{ f.q | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | json | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
-  (function () { var d = document.querySelector(".f-more"); if (d && (form.elements.formule.value !== "Je ne sais pas encore" || form.elements.message.value)) d.open = true; })();
 </script>

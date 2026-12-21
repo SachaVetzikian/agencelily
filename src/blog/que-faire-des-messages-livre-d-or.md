@@ -3,18 +3,18 @@ title: "Que faire des messages de votre livre d'or audio après la fête ? | Age
 h1: "Que faire des messages de votre livre d'or audio après la fête ?"
 meta: "Réécouter, sauvegarder, partager, monter, transcrire, offrir des extraits : nos idées pour faire vivre les messages de votre livre d'or audio après le mariage ou la fête."
 extrait: "Les fichiers sont arrivés, vous les avez écoutés une fois en pleurant de rire et d'émotion. Et maintenant ? Voici comment les garder, les partager et les faire vivre pendant des années."
-enBref: "Commencez par sauvegarder vos messages à deux endroits différents, puis offrez-vous une vraie séance d'écoute à deux. Ensuite, tout est possible. Partager quelques extraits avec la famille, monter un petit fichier best of, transcrire les plus beaux messages dans un carnet, ou réécouter le tout à chaque anniversaire de mariage. Chez Agence Lily, les messages arrivent en téléchargement sous 2 semaines, et le coffret souvenir (une clé USB dans un écrin) existe en option à 50 €."
+enBref: "Commencez par sauvegarder vos messages à deux endroits différents, puis offrez-vous une vraie séance d'écoute à deux. Ensuite, tout est possible. Partager quelques extraits avec la famille, monter un petit fichier best of, transcrire les plus beaux messages dans un carnet, ou réécouter le tout à chaque anniversaire de mariage. Chez Agence Lily, les messages arrivent en téléchargement sous 48 h, et un montage film avec coffret et clé USB existe en option à 150 €."
 image: "/assets/photos/trio-souvenirs.webp"
 banniere: "/assets/photos/hero-carnet.webp"
 date: 2026-12-04
 publication: 2026-12-04
 faq:
   - q: "Quand reçoit-on les messages du livre d'or audio ?"
-    a: "<strong>Sous 2 semaines, en téléchargement.</strong> Avec l'option express à 30 €, vous les recevez sous 48 h."
+    a: "<strong>Sous 48 h, en téléchargement.</strong> Vous recevez un lien vers votre espace."
   - q: "Comment conserver les messages sur le long terme ?"
     a: "<strong>Gardez au moins deux copies, à deux endroits différents.</strong> Par exemple un disque dur à la maison et un espace de stockage en ligne. Le coffret souvenir avec sa clé USB peut servir de copie supplémentaire."
-  - q: "Qu'est-ce que le coffret souvenir ?"
-    a: "<strong>Une clé USB contenant vos messages, présentée dans un écrin.</strong> Il s'ajoute en option à 50 € à la formule Essentiel comme à la formule Signature."
+  - q: "Qu'est-ce que l'option film ?"
+    a: "<strong>Un montage de vos messages, remis sur une clé USB dans un coffret.</strong> L'option coûte 150 € et le film est livré en 2 semaines."
   - q: "Agence Lily fait-elle le montage des messages ?"
     a: "<strong>Non, nous livrons les messages tels qu'ils ont été enregistrés.</strong> Vous restez libres d'en faire un montage vous-mêmes, ou de le confier à un proche à l'aise avec un logiciel audio."
   - q: "Peut-on partager les messages avec les invités ?"
@@ -46,7 +46,7 @@ Pas très romantique, je vous l'accorde. Mais c'est la seule étape vraiment urg
 
 Un ordinateur tombe en panne, un téléphone se perd. Avant toute autre chose, gardez vos messages à au moins deux endroits différents. Un disque dur à la maison et un espace de stockage en ligne, par exemple. Ou un ordinateur et une clé USB rangée chez vos parents.
 
-Le [coffret souvenir](/tarifs/) que nous proposons en option à 50 € joue ce rôle-là aussi. Une clé USB avec vos messages, présentée dans un écrin, que l'on range dans une boîte à souvenirs plutôt que dans un tiroir à câbles. Gardez quand même une autre copie ailleurs. Une clé, ça se prête et ça s'égare.
+Le [coffret avec clé USB](/tarifs/) de notre option film, à 150 €, joue ce rôle-là aussi. Une clé USB avec vos messages, présentée dans un écrin, que l'on range dans une boîte à souvenirs plutôt que dans un tiroir à câbles. Gardez quand même une autre copie ailleurs. Une clé, ça se prête et ça s'égare.
 
 Si vous avez pris le livre d'or vidéo, sauvegardez l'audio et la vidéo, qui arrivent séparément. Les fichiers vidéo pèsent plus lourd, prévoyez la place.
 
@@ -131,4 +131,4 @@ Raison de plus pour en prendre soin.
 
 Sauvegardez d'abord, écoutez ensuite, à deux et sans vous presser. Puis triez, montez, transcrivez ou offrez, selon votre temps et votre envie.
 
-Pour garder vos messages dans un bel objet, le coffret souvenir et les autres options sont détaillés sur notre page [tarifs](/tarifs/).
+Pour garder vos messages dans un bel objet, l'option film et les autres options sont détaillées sur notre page [tarifs](/tarifs/).

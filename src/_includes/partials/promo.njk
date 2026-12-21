@@ -1,0 +1,14 @@
+{# Promo en cours (site.json > promos) : bandeau du haut, prix barrés sur tout élément [data-p]. Passé la dernière date, les prix pleins reviennent seuls.
+   Garder les mêmes dates que la landing (_includes/reserver/body.html, constante OFF). #}
+<script>
+(function () {
+  var P = {{ site.promos | json | safe }};
+  window.lilyPromo = function () { return P.filter(function (o) { return Date.now() < Date.parse(o.fin); })[0] || { taux: 1 }; };
+  var o = window.lilyPromo(), root = document.documentElement, f = function (n) { return n.toLocaleString("fr-FR") + " €"; };
+  if (o.taux === 1) return;
+  root.classList.add("promo");
+  document.getElementById("promo-bar").innerHTML = o.texte;
+  document.querySelectorAll("[data-p]").forEach(function (e) { var p = +e.dataset.p; e.innerHTML = "<s>" + f(p) + "</s> " + f(Math.round(p * o.taux)); });
+  document.querySelectorAll("[data-promo-label]").forEach(function (e) { e.textContent = o.label; e.hidden = false; });
+})();
+</script>

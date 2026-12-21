@@ -3,7 +3,7 @@ title: "Comment fonctionne un livre d'or audio ? Guide complet"
 h1: "Comment fonctionne un livre d'or audio ? Le guide complet"
 meta: "Comment fonctionne un livre d'or audio (audio guest book) : téléphone vintage, message d'accueil, enregistrement, récupération des messages."
 extrait: "Un téléphone vintage, un message d'accueil, un bip : le livre d'or audio est simple à utiliser. Voici comment il fonctionne, de l'installation à la récupération des messages."
-enBref: "Un livre d'or audio, ou audio guest book, est un téléphone vintage transformé en enregistreur. Vos invités décrochent le combiné, écoutent votre message d'accueil personnalisé et laissent témoignage, vœux ou anecdote drôle après le bip. Après la fête, vous recevez tous les messages par lien en ligne. Chez Agence Lily, il est livré et installé à Paris et en Île-de-France, dès 300 €."
+enBref: "Un livre d'or audio, ou audio guest book, est un téléphone vintage transformé en enregistreur. Vos invités décrochent le combiné, écoutent votre message d'accueil personnalisé et laissent témoignage, vœux ou anecdote drôle après le bip. Après la fête, vous recevez tous les messages par lien en ligne. Chez Agence Lily, il est livré et installé à Paris et en Île-de-France, pour 500 €."
 image: "/assets/photos/trio-message.webp"
 banniere: "/assets/photos/hero-livre-dor.webp"
 date: 2026-09-26
@@ -15,11 +15,11 @@ faq:
   - q: "Faut-il une prise électrique ?"
     a: "<strong>Une simple prise dans la salle suffit.</strong> Le téléphone peut aussi être installé en extérieur : nous nous occupons du branchement."
   - q: "Combien de temps dure la location ?"
-    a: "<strong>3 heures avec l'Essentiel, toute la soirée avec la Signature.</strong> Vous pouvez ajouter des heures à l'Essentiel, et nous récupérons le téléphone le lendemain."
+    a: "<strong>Toute la soirée.</strong> Nous récupérons le téléphone après la fête, le jour même ou le lendemain."
   - q: "Quand récupère-t-on les messages ?"
-    a: "<strong>Sous 2 semaines, par lien de téléchargement</strong> (48 h avec l'option express). Avec le coffret souvenir (clé USB dans un écrin), vous les avez aussi sur un support à ranger avec vos photos."
+    a: "<strong>Sous 48 h, par lien de téléchargement.</strong> Avec l'option film, vous avez aussi un montage et une clé USB dans un coffret, à ranger avec vos photos."
   - q: "Combien coûte un livre d'or audio ?"
-    a: "<strong>À partir de 300 €</strong>, livraison et installation comprises à Paris et en Île-de-France. Le prix exact dépend de la formule et de la durée : vous le recevez sur devis sous 24 h."
+    a: "<strong>500 €</strong>, livraison et installation comprises à Paris et en Île-de-France. En click & collect, la même formule est à 250 €."
 ressources:
   - titre: "Livre d'or audio et vidéo sur téléphone vintage"
     url: "/livre-d-or-audio-video/"
@@ -57,11 +57,11 @@ ressources:
 
 ## 2️⃣ Étape 2 : vos invités décrochent et parlent après le bip
 
-<figure><img src="/assets/photos/formule-video.webp" alt="Invités laissant un message sur le livre d'or audio et vidéo" loading="lazy"><figcaption>Avec la formule Signature, vos invités sont filmés pendant qu'ils parlent.</figcaption></figure>
+<figure><img src="/assets/photos/formule-video.webp" alt="Invités laissant un message sur le livre d'or audio et vidéo" loading="lazy"><figcaption>Vos invités choisissent, un message vocal au téléphone ou une vidéo.</figcaption></figure>
 
 **La plupart des messages durent de 30 secondes à 2 minutes.** Certains invités reviennent plusieurs fois dans la soirée, souvent en groupe. Les messages sont illimités.
 
-**Avec la formule Signature, un espace filmé enregistre aussi leur visage.** Vous gardez la voix et l'expression de chacun. C'est notre formule la plus choisie.
+**Sur la tablette, vos invités peuvent aussi se filmer.** Vous gardez la voix et l'expression de chacun. L'audio et la vidéo sont compris dans la même offre.
 
 {% set avisIndex = 0 %}{% include "partials/blog-avis.njk" %}
 
@@ -69,26 +69,26 @@ ressources:
 
 **Après l'événement, vous recevez tous les messages par lien en ligne.** Vous les écoutez sur votre téléphone ou votre ordinateur, et vous les partagez avec qui vous voulez.
 
-**Avec le coffret souvenir (clé USB dans un écrin), vous avez aussi un souvenir physique** à ranger avec vos photos de famille.
+**Avec l'option film, vous avez aussi un souvenir physique**, un coffret et sa clé USB, à ranger avec vos photos de famille.
 
-## 📊 Essentiel ou Signature : que choisir ?
+## 📊 Livré ou en click & collect : que choisir ?
 
 | Formule | Ce que vous gardez | Pour qui |
 |---|---|---|
-| Essentiel (300 €) | Les voix de vos invités, pendant 3 h | Petits comités, anniversaires, baptêmes |
-| Signature (600 €) | Les voix et les visages, toute la soirée, avec 1 h d'animation | La plupart des mariages et grandes fêtes |
+| Click & collect (250 €) | Audio et vidéo, toute la soirée, installés par vous | Petits comités, anniversaires, baptêmes |
+| Livré et installé (500 €) | Audio et vidéo, toute la soirée, installés par nous | La plupart des mariages et grandes fêtes |
 
-Besoin de plus de messages encore ? Ajoutez une heure d'animation (100 €) à la Signature.
+Besoin de plus de messages encore ? Ajoutez un animateur pendant 2 heures (150 €).
 
-{% set ctaTitre = "Trouvez la bonne formule pour votre date" %}{% include "partials/blog-cta.njk" %}
+{% set ctaTitre = "Vérifiez que votre date est libre" %}{% include "partials/blog-cta.njk" %}
 
 ## ⭐ Tableau de notes
 
-| Critère | Essentiel | Signature |
+| Critère | Click & collect | Livré et installé |
 |---|---|---|
 | Facilité pour les invités | ★★★★★ | ★★★★★ |
-| Émotion du souvenir | ★★★★☆ | ★★★★★ |
-| Nombre de messages | ★★★☆☆ | ★★★★★ |
+| Émotion du souvenir | ★★★★★ | ★★★★★ |
+| Tranquillité le jour J | ★★★☆☆ | ★★★★★ |
 | Budget | ★★★★★ | ★★★☆☆ |
 
 ## ⚖️ Comment avoir un maximum de messages ?

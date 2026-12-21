@@ -3,7 +3,7 @@ title: "Audio guest book : le livre d'or audio venu des États-Unis | Agence Lil
 h1: "Audio guest book : tout savoir sur le livre d'or audio venu des États-Unis"
 meta: "Audio guest book, phone guest book, greeting, beep : définition, origine de la tendance, vocabulaire et différences avec le livre d'or audio à la française."
 extrait: "Vous avez vu passer « audio guest book » sur Pinterest ou Instagram sans être sûr de ce que ça désigne ? Définition, origine de la tendance, petit lexique franco-anglais et ce qui change quand on le loue en France."
-enBref: "Un audio guest book est un livre d'or audio, un téléphone vintage transformé en enregistreur sur lequel les invités laissent un message après le bip. La tendance s'est popularisée dans les mariages anglo-saxons avant d'arriver en France, où on parle de livre d'or audio ou sonore. Chez Agence Lily, il est livré, installé et récupéré à Paris et en Île-de-France, dès 300 €."
+enBref: "Un audio guest book est un livre d'or audio, un téléphone vintage transformé en enregistreur sur lequel les invités laissent un message après le bip. La tendance s'est popularisée dans les mariages anglo-saxons avant d'arriver en France, où on parle de livre d'or audio ou sonore. Chez Agence Lily, il est livré, installé et récupéré à Paris et en Île-de-France, pour 500 €."
 image: "/assets/photos/formule-video.webp"
 banniere: "/assets/photos/hero-livre-dor.webp"
 date: 2026-12-25
@@ -17,7 +17,7 @@ faq:
   - q: "D'où vient la mode de l'audio guest book ?"
     a: "<strong>Des mariages anglo-saxons, surtout américains.</strong> L'idée s'est diffusée par les réseaux sociaux, où les vidéos de mariés écoutant leurs messages ont beaucoup circulé, avant d'arriver en France."
   - q: "Peut-on louer un audio guest book en France ?"
-    a: "<strong>Oui, à l'achat, par colis ou livré et installé.</strong> Chez Agence Lily, nous l'installons sur place à Paris et en Île-de-France, dès 300 € avec la formule Essentiel."
+    a: "<strong>Oui, à l'achat, par colis ou livré et installé.</strong> Chez Agence Lily, nous l'installons sur place à Paris et en Île-de-France pour 500 €, vidéo comprise."
   - q: "Le message d'accueil peut-il être en anglais ?"
     a: "<strong>Oui, il est entièrement personnalisé.</strong> Pour un mariage franco-américain ou une fête internationale, vous pouvez même le faire en deux langues."
 ressources:
@@ -86,7 +86,7 @@ Le principe est identique des deux côtés de l'Atlantique. Les usages, eux, dif
 
 **Le moment.** En France, le vin d'honneur est le créneau idéal. Les invités circulent, les voix sont encore claires, et la file d'attente devant le téléphone devient une animation à part entière.
 
-**La vidéo.** De plus en plus de couples veulent aussi garder les visages. Notre formule Signature ajoute un [livre d'or vidéo](/livre-d-or-video/), avec un animateur pendant une heure au cocktail pour aller chercher les invités.
+**La vidéo.** De plus en plus de couples veulent aussi garder les visages. Notre offre comprend le [livre d'or vidéo](/livre-d-or-video/), et un animateur peut venir 2 heures en option pour aller chercher les invités.
 
 ## 🤷 Quatre idées reçues à oublier
 
@@ -94,7 +94,7 @@ Le principe est identique des deux côtés de l'Atlantique. Les usages, eux, dif
 
 « Il faut être à l'aise avec la technologie. » Aucune application à télécharger, aucun QR code à scanner. On décroche, on parle, on raccroche. Les grands-parents s'en sortent souvent mieux que les adolescents, qui cherchent instinctivement l'écran.
 
-« Les gens ne vont rien dire. » Certains hésitent, c'est vrai. Un message d'accueil bien tourné, une affiche avec quelques pistes et un premier invité qui se lance suffisent en général à débloquer la situation. Avec la formule Signature, l'animateur s'en charge pour vous.
+« Les gens ne vont rien dire. » Certains hésitent, c'est vrai. Un message d'accueil bien tourné, une affiche avec quelques pistes et un premier invité qui se lance suffisent en général à débloquer la situation. Avec l'option animateur, quelqu'un s'en charge pour vous.
 
 « Avec la musique, on n'entendra rien. » Tout dépend de l'emplacement. Installé à l'écart des enceintes, le combiné collé à l'oreille capte surtout la voix de l'invité. C'est d'ailleurs l'une des premières choses que nous vérifions en arrivant sur place.
 
@@ -102,11 +102,11 @@ Petite digression, puisqu'on parle d'importation. Les Américains disent volonti
 
 ## 💶 Combien coûte un audio guest book chez nous ?
 
-**L'Essentiel, à 300 €.** Le livre d'or audio, la borne pendant 3 h, les messages illimités, la livraison et l'installation.
+**En click & collect, 250 €.** Le livre d'or audio et vidéo, son décor et les messages illimités. Vous venez le chercher et vous l'installez vous-même.
 
-**La Signature, à 600 €.** L'Essentiel, plus le livre d'or vidéo, une heure d'animation pendant le cocktail et la borne toute la soirée.
+**Livré et installé, 500 €.** La même chose, avec la livraison, le montage et le démontage en Île-de-France.
 
-Les messages arrivent en téléchargement sous 2 semaines, ou sous 48 h avec l'option express à 30 €. Le coffret souvenir, une clé USB dans un écrin, coûte 50 €, tout comme la touche florale. La livraison est offerte à Paris et en petite couronne.
+Les messages arrivent en téléchargement sous 48 h. L'option film, un montage remis avec un coffret et une clé USB, coûte 150 €. La décoration personnalisée coûte 50 €. La livraison est comprise dans toute l'Île-de-France.
 
 Si vous hésitez encore avec un livre d'or classique, notre comparatif [livre d'or audio ou papier](/blog/livre-d-or-audio-ou-papier/) peut vous aider à trancher.
 
@@ -116,4 +116,4 @@ Audio guest book, phone guest book, livre d'or audio. Trois noms pour un même t
 
 La tendance vient d'outre-Atlantique. La façon de la vivre peut être bien de chez nous, avec un téléphone livré et installé, un message d'accueil à votre image et des invités qui font la queue au vin d'honneur.
 
-Pour découvrir le téléphone et nos formules, passez par notre page [livre d'or audio et vidéo](/livre-d-or-audio-video/).
+Pour découvrir le téléphone et notre offre, passez par notre page [livre d'or audio et vidéo](/livre-d-or-audio-video/).

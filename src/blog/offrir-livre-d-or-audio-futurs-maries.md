@@ -1,9 +1,9 @@
 ---
 title: "Offrir un livre d'or audio à des futurs mariés pour Noël | Agence Lily"
 h1: "Offrir un livre d'or audio à des futurs mariés : la bonne idée de Noël ?"
-meta: "Témoins, parents ou amis : offrez un livre d'or audio à des futurs mariés pour Noël avec un bon cadeau Essentiel ou Signature, à Paris et en Île-de-France."
+meta: "Témoins, parents ou amis : offrez un livre d'or audio à des futurs mariés pour Noël avec un bon cadeau, à Paris et en Île-de-France."
 extrait: "Un couple de votre entourage se marie bientôt et vous cherchez quoi glisser sous le sapin ? Le livre d'or audio fait un très joli cadeau. Bon cadeau ou réservation directe, voici comment vous organiser."
-enBref: "Le livre d'or audio fait un beau cadeau de Noël pour des futurs mariés, offert par les témoins, la famille ou à l'occasion des fiançailles. Le plus simple est le bon cadeau Agence Lily, Essentiel à 300 € ou Signature à 600 €, valable 12 mois à partir de l'achat et envoyé en PDF personnalisé. Le couple réserve ensuite sa date selon les disponibilités, à Paris ou en Île-de-France. Vous pouvez aussi nous contacter pour organiser la surprise directement avec nous."
+enBref: "Le livre d'or audio fait un beau cadeau de Noël pour des futurs mariés, offert par les témoins, la famille ou à l'occasion des fiançailles. Le plus simple est le bon cadeau Agence Lily, à 500 € livré et installé ou à 250 € en click & collect, valable 12 mois à partir de l'achat et envoyé en PDF personnalisé. Le couple réserve ensuite sa date selon les disponibilités, à Paris ou en Île-de-France. Vous pouvez aussi nous contacter pour organiser la surprise directement avec nous."
 image: "/assets/photos/trio-message.webp"
 banniere: "/assets/photos/mariage-soir.webp"
 date: 2026-12-15
@@ -11,7 +11,7 @@ publication: 2026-12-15
 draft: true
 faq:
   - q: "Existe-t-il un bon cadeau pour offrir un livre d'or audio ?"
-    a: "<strong>Oui, pour la formule Essentiel (300 €) ou Signature (600 €).</strong> Vous le commandez via notre formulaire de devis, et Sacha vous envoie le bon personnalisé en PDF, à imprimer ou à offrir par e-mail."
+    a: "<strong>Oui, à 500 € livré et installé, ou à 250 € en click & collect.</strong> Vous le commandez via notre formulaire de devis, et Sacha vous envoie le bon personnalisé en PDF, à imprimer ou à offrir par e-mail."
   - q: "Combien de temps le bon cadeau est-il valable ?"
     a: "<strong>12 mois à partir de l'achat.</strong> Le mariage doit donc avoir lieu dans ce délai. Pour une date plus lointaine, mieux vaut organiser la réservation directement avec nous."
   - q: "Comment le couple réserve-t-il sa date avec le bon ?"
@@ -53,9 +53,9 @@ Et puis les amis qui se cotisent. Quatre ou cinq personnes, une cagnotte, un seu
 
 ## 🎁 Le bon cadeau, la solution la plus simple
 
-Pour Noël, le plus pratique reste le [bon cadeau](/bon-cadeau/). Il existe pour nos deux formules, l'Essentiel à 300 € et la Signature à 600 €.
+Pour Noël, le plus pratique reste le [bon cadeau](/bon-cadeau/). Il existe en 2 versions, livré et installé à 500 €, ou en click & collect à 250 €.
 
-La commande passe par notre formulaire de devis. Vous précisez la formule, le prénom des futurs mariés et, si vous le souhaitez, un petit mot. Je vous envoie ensuite le bon personnalisé en PDF. Vous l'imprimez pour le glisser dans une enveloppe sous le sapin, ou vous l'offrez par e-mail si la famille est dispersée aux quatre coins du pays.
+La commande passe par notre formulaire de devis. Vous précisez la version, le prénom des futurs mariés et, si vous le souhaitez, un petit mot. Je vous envoie ensuite le bon personnalisé en PDF. Vous l'imprimez pour le glisser dans une enveloppe sous le sapin, ou vous l'offrez par e-mail si la famille est dispersée aux quatre coins du pays.
 
 Le couple n'a plus qu'à nous contacter pour réserver sa date, selon nos disponibilités, pour un mariage à Paris ou en Île-de-France.
 
@@ -80,7 +80,7 @@ Le bon ne convient pas à toutes les situations. Mariage trop lointain, envie de
 
 Vous nous donnez la date et le lieu du mariage. On vérifie que la date est libre. Vous annoncez le cadeau au couple pendant les fêtes, puis on confirme la réservation avec vous, en accord avec les futurs mariés. Ils prennent ensuite la main sur ce qui les concerne directement, comme le message d'accueil ou l'emplacement du téléphone.
 
-Dans ce cas, la réservation se fait comme pour n'importe quel client. Un acompte de 50 % bloque la date, et le paiement intégral à la réservation donne droit à 15 % de remise.
+Dans ce cas, la réservation se fait comme pour n'importe quel client. Vous réglez le bon à la commande.
 
 ## ✉️ Comment l'annoncer sous le sapin
 
@@ -92,21 +92,21 @@ Vous pouvez aussi enregistrer un mémo vocal sur votre propre téléphone et le 
 
 Les plus bricoleurs emballeront un vieux combiné trouvé dans un vide-grenier (débranché, évidemment, il sert juste de symbole). Effet garanti autour de la bûche.
 
-## 💶 Essentiel ou Signature ?
+## 💶 Livré ou en click & collect ?
 
-**L'Essentiel, à 300 €.** Le livre d'or audio, la borne pendant 3 h, les messages illimités, la livraison et l'installation sur le lieu de réception. Pour des témoins qui offrent à deux, c'est souvent le bon point d'équilibre.
+**Le click & collect, à 250 €.** Le livre d'or audio et vidéo, son décor et les messages illimités. Les mariés viennent le chercher et l'installent. Pour des témoins qui offrent à deux, c'est souvent le bon point d'équilibre.
 
-**La Signature, à 600 €.** Tout l'Essentiel, plus le livre d'or vidéo, une heure d'animation pendant le cocktail et la borne toute la soirée. Si vous êtes plusieurs à vous cotiser, c'est la formule que je recommande. L'animateur va chercher les invités un par un, y compris l'oncle qui jure qu'il « n'a rien à dire » et qui finit par parler quatre minutes.
+**Livré et installé, à 500 €.** La même chose, avec la livraison, le montage et le démontage en Île-de-France. Si vous êtes plusieurs à vous cotiser, c'est la version que je recommande. En ajoutant un animateur, vous êtes sûrs que tout le monde passe, y compris l'oncle qui jure qu'il « n'a rien à dire » et qui finit par parler quatre minutes.
 
-Côté options, le couple pourra ajouter ce qu'il veut au moment de réserver sa date. Le coffret souvenir (une clé USB dans un écrin) à 50 €, la touche florale à 50 €, une heure d'animation à 100 € avec l'Essentiel ou la livraison express des messages sous 48 h à 30 €. La livraison est offerte à Paris et en petite couronne.
+Côté options, le couple pourra ajouter ce qu'il veut au moment de réserver sa date. Le montage film avec coffret USB à 150 €, la décoration personnalisée à 50 € ou un animateur pendant 2 heures à 150 €. La livraison est comprise dans toute l'Île-de-France.
 
-Toutes les formules sont détaillées sur la page [tarifs](/tarifs/).
+Tout est détaillé sur la page [tarifs](/tarifs/).
 
 ## ⚠️ Les quelques pièges à éviter
 
 Le doublon, d'abord. Rien de pire que de découvrir en janvier que la mariée avait déjà réservé un livre d'or audio en octobre. Posez la question à quelqu'un qui suit les préparatifs, discrètement.
 
-Le calendrier, ensuite. Un mariage dans plus de 12 mois, et le bon n'est plus la bonne formule. Contactez-nous plutôt.
+Le calendrier, ensuite. Un mariage dans plus de 12 mois, et le bon n'est plus la bonne idée. Contactez-nous plutôt.
 
 Il y a aussi le cadeau qui impose. Offrir un prestataire, c'est entrer un peu dans l'organisation. Laissez le couple choisir son message d'accueil et l'emplacement du téléphone, même si vous aviez une idée géniale pour les deux. Vous pouvez suggérer. Pas décider.
 

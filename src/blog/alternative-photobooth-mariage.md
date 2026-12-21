@@ -3,7 +3,7 @@ title: "Quelle alternative au photobooth pour un mariage ? | Agence Lily"
 h1: "Quelle alternative au photobooth pour un mariage ?"
 meta: "Envie d'autre chose qu'un photobooth à votre mariage ? Livre d'or vidéo, livre d'or audio, appareils jetables, portraitiste, animation gourmande. Le panorama d'un loueur."
 extrait: "Le photobooth ne vous fait plus rêver, ou vous l'avez vu à chaque mariage cette année ? Voici les alternatives qui marchent vraiment, en commençant par celle qui laisse le plus beau souvenir."
-enBref: "La meilleure alternative au photobooth pour un mariage est le livre d'or vidéo sur téléphone vintage. Vos invités vous parlent au combiné pendant qu'une caméra les filme, et vous gardez leur voix et leur visage. Le livre d'or audio seul, les appareils jetables ou un portraitiste sont d'autres pistes. Chez Agence Lily, le livre d'or vidéo coûte 600 € avec une heure d'animation, et l'audio seul 300 €."
+enBref: "La meilleure alternative au photobooth pour un mariage est le livre d'or vidéo sur téléphone vintage. Vos invités se filment sur la tablette ou vous parlent au combiné, et vous gardez leur voix et leur visage. Le livre d'or audio seul, les appareils jetables ou un portraitiste sont d'autres pistes. Chez Agence Lily, le livre d'or audio et vidéo coûte 500 € livré et installé, ou 250 € en click & collect."
 image: "/assets/photos/formule-audio.webp"
 banniere: "/assets/photos/mariage-soir.webp"
 date: 2026-11-20
@@ -12,11 +12,11 @@ faq:
   - q: "Quelle est la meilleure alternative au photobooth ?"
     a: "<strong>Le livre d'or vidéo, à notre avis.</strong> Il anime le cocktail comme un photobooth, et il vous laisse en plus ce que vos invités avaient vraiment à vous dire, avec leur voix et leur visage."
   - q: "Combien coûte un livre d'or vidéo ?"
-    a: "<strong>600 € avec la formule Signature</strong>, qui comprend aussi une heure d'animation pendant le cocktail et la borne toute la soirée. La livraison est offerte à Paris et en petite couronne."
+    a: "<strong>500 € livré et installé</strong>, avec l'audio, la vidéo et le décor, pour toute la soirée. La livraison est comprise en Île-de-France."
   - q: "Existe-t-il une alternative moins chère ?"
-    a: "<strong>Le livre d'or audio, avec la formule Essentiel à 300 €.</strong> Le téléphone vintage reste 3 h, les messages sont illimités et nous l'installons pour vous."
+    a: "<strong>Le click & collect, à 250 €.</strong> Vous venez chercher le livre d'or audio et vidéo et vous l'installez vous-même. Les messages sont illimités."
   - q: "Le livre d'or vidéo intimide-t-il les invités ?"
-    a: "<strong>Beaucoup moins qu'une caméra classique.</strong> Les invités parlent au téléphone, comme à un proche, et oublient vite qu'ils sont filmés."
+    a: "<strong>Certains, oui, et c'est pour ça que le téléphone est là.</strong> Ceux qui n'aiment pas se filmer décrochent et laissent un message vocal."
   - q: "Peut-on garder un photobooth en plus ?"
     a: "<strong>Bien sûr.</strong> Nous louons aussi un photobooth dès 290 €. Le livre d'or au cocktail et le photobooth en soirée se complètent sans se gêner."
 ressources:
@@ -42,7 +42,7 @@ Je m'appelle Sacha, je loue des animations de mariage à Paris et en Île-de-Fra
 
 C'est celle que je mets en tête, et pas seulement parce que c'est la nôtre.
 
-Le principe reste simple. Un téléphone vintage, votre message d'accueil, et vos invités qui vous parlent après le bip. Pendant ce temps, une caméra discrète les filme. Vous gardez la voix et le visage, le sourire en coin du témoin et les yeux qui brillent de votre mère.
+Le principe reste simple. Un téléphone vintage, votre message d'accueil, et une tablette sur laquelle vos invités se filment. Vous gardez la voix et le visage, le sourire en coin du témoin et les yeux qui brillent de votre mère.
 
 Ce qui en fait une vraie alternative au photobooth, c'est l'attroupement. Comme devant une cabine photo, les invités viennent en groupe, se poussent du coude, rient avant même de décrocher. Sauf qu'au lieu d'une grimace, ils vous laissent un message. Souvent drôle, presque toujours plus long que prévu.
 
@@ -50,15 +50,15 @@ Ce qui en fait une vraie alternative au photobooth, c'est l'attroupement. Comme 
 
 Ce genre de phrase, on l'entend en boucle autour du téléphone.
 
-Avec la formule Signature à 600 €, vous avez la vidéo, une heure d'animation pendant le cocktail et la borne toute la soirée. L'animateur va chercher les invités, y compris ceux qui juraient qu'ils ne parleraient jamais dans un combiné. Tout est détaillé sur notre page [livre d'or vidéo](/livre-d-or-video/).
+Pour 500 €, vous avez l'audio, la vidéo, le décor et la borne toute la soirée. En option, un animateur va chercher les invités, y compris ceux qui juraient qu'ils ne parleraient jamais dans un combiné. Tout est détaillé sur notre page [livre d'or vidéo](/livre-d-or-video/).
 
 ## 📞 Le livre d'or audio, la version sobre
 
-Même téléphone, sans caméra. La formule Essentiel coûte 300 €, avec la borne pendant 3 h, les messages illimités, la livraison et l'installation.
+Si vos invités préfèrent parler que se filmer, le téléphone suffit. La formule livrée et installée coûte 500 €, avec les messages illimités toute la soirée.
 
 C'est l'alternative idéale si votre budget animation est serré, ou si vos proches sont du genre pudique. Sans objectif braqué sur eux, certains se livrent davantage. La voix suffit à faire revenir quelqu'un, des années après.
 
-Elle a un défaut, soyons honnêtes. Elle anime un peu moins qu'un photobooth, faute d'image et d'animateur. Placez-la sur le passage, annoncez-la au micro, et le bouche-à-oreille fait le reste.
+Il a un défaut, soyons honnêtes. Il anime un peu moins qu'un photobooth si personne ne lance le mouvement. Placez-le sur le passage, annoncez-le au micro, et le bouche-à-oreille fait le reste.
 
 {% set ctaTitre = "Un mariage sans photobooth ? Réservez votre date" %}{% include "partials/blog-cta.njk" %}
 
@@ -92,7 +92,7 @@ Leur faiblesse tient à leur durée de vie. Elles amusent une demi-heure, puis s
 
 | | Anime le cocktail | Ce que vous gardez | Pour qui |
 |---|---|---|---|
-| Livre d'or vidéo | Oui, avec l'animateur | Voix et visages de vos invités | Ceux qui veulent le souvenir le plus complet |
+| Livre d'or vidéo | Oui, surtout avec un animateur | Voix et visages de vos invités | Ceux qui veulent le souvenir le plus complet |
 | Livre d'or audio | Oui, s'il est bien placé | La voix de vos invités | Les budgets serrés et les familles pudiques |
 | Appareils jetables | Un peu, pendant le dîner | Des photos imprévisibles | Les amoureux de l'argentique |
 | Portraitiste | Oui, avec une file d'attente | Rien, les invités repartent avec | Les petits mariages chics |
@@ -119,4 +119,4 @@ Choisir une alternative au photobooth, c'est donc aussi choisir le moment que vo
 
 Si vous ne prenez qu'une alternative au photobooth, prenez le livre d'or vidéo. Il occupe vos invités au cocktail, et il vous laisse des images qu'aucune autre animation ne vous donnera.
 
-Découvrez le fonctionnement et la formule sur la page [livre d'or vidéo](/livre-d-or-video/). Et si vous hésitez encore avec un carnet classique, lisez notre article [livre d'or audio ou papier](/blog/livre-d-or-audio-ou-papier/).
+Découvrez le fonctionnement et le tarif sur la page [livre d'or vidéo](/livre-d-or-video/). Et si vous hésitez encore avec un carnet classique, lisez notre article [livre d'or audio ou papier](/blog/livre-d-or-audio-ou-papier/).

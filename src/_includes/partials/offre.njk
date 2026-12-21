@@ -1,0 +1,22 @@
+{# Bloc « Nos offres » : même composant que la landing /reserver/. Prix, options et conditions viennent de services.json ; la promo de site.json (promos). #}
+{% from "partials/icon.njk" import icon, iconDefs %}{{ iconDefs() }}
+{% set livre = services | findBySlug("livre-dor-audio-video") %}{% set f1 = livre.formules[0] %}{% set f2 = livre.formules[1] %}
+<div class="of">
+<div class="of-card of-brun">
+<div class="of-head"><div><h3>{{ f1.nom }}</h3><span>{{ f1.zone }}</span></div><span class="of-tag">Clé en main</span></div>
+<ul>{% for d in f1.detail %}<li>{{ icon(f1.icones[loop.index0]) }}<span>{{ d }}</span></li>{% endfor %}</ul>
+<div class="of-prix"><strong data-p="{{ f1.prix }}">{{ f1.prix }} €</strong><span class="of-tag of-lt" data-promo-label hidden></span></div>
+<a class="btn blanc" href="/devis/?service=livre-dor-audio-video&formule={{ f1.nom | urlencode }}" data-track="devis">Réserver ma date</a>
+<div class="of-cond"><span>{{ icon("truck") }}Hors Île-de-France, +{{ livre.conditions.horsZone }} € de déplacement</span><span>{{ icon("star") }}Caution de {{ livre.conditions.caution }} € par chèque, rendue après la prestation</span><span>{{ icon("clock") }}{{ livre.conditions.acompte }} % d'acompte pour réserver, par virement, PayPal ou espèces</span></div>
+</div>
+<div class="of-card of-blanc">
+<div class="of-head"><div><h3>Options</h3><span>En plus de la formule</span></div></div>
+<ul>{% for o in livre.options %}<li>{{ icon(o.icone) }}<span>{{ o.nom }}<small>{{ o.detail }}</small></span><b>+{{ o.prix }}</b></li>{% endfor %}</ul>
+</div>
+<div class="of-card of-sable">
+{{ icon("store") }}
+<div><h3>{{ f2.nom }}</h3><p>{{ f2.desc }} Caution de {{ livre.conditions.caution }} €.</p></div>
+<strong class="of-cc" data-p="{{ f2.prix }}">{{ f2.prix }} €</strong>
+<a class="btn blanc" href="/devis/?service=livre-dor-audio-video&formule={{ f2.nom | urlencode }}" data-track="devis">Réserver en click &amp; collect</a>
+</div>
+</div>

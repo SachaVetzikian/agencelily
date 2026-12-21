@@ -4,14 +4,14 @@
     "nom": "Mariage",
     "unNom": "un mariage",
     "title": "Animation mariage Paris & IDF | Agence Lily",
-    "meta": "Animations et location pour votre mariage à Paris et en Île-de-France : bar à crêpes, livre d'or audio et vidéo, mur cascade, photobooth. Pack mariage dès 750 €.",
+    "meta": "Animations et location pour votre mariage à Paris et en Île-de-France : bar à crêpes, livre d'or audio et vidéo, mur cascade, photobooth. Pack mariage sur devis.",
     "h1": "Animations et location pour votre mariage en Île-de-France",
     "accroche": "Vin d'honneur, dessert, fin de soirée : on s'occupe des moments où vos invités ont besoin d'autre chose qu'une chaise et un verre.",
     "enjeu": "Un mariage, c'est une longue journée avec des temps morts : entre la cérémonie et le dîner, pendant les photos de couple, après le gâteau. Ce sont ces moments que vos invités retiennent si vous les remplissez, et qu'ils subissent si vous ne faites rien.",
     "services": [
       {
         "slug": "livre-dor-audio-video",
-        "pourquoi": "Le souvenir que vous réécouterez dans 20 ans. Avec l'animateur, même les timides laissent un message."
+        "pourquoi": "Le souvenir que vous réécouterez dans 20 ans. Avec un animateur, même les timides laissent un message."
       },
       {
         "slug": "mur-cascade",
@@ -32,8 +32,6 @@
     ],
     "pack": {
       "nom": "Pack Mariage",
-      "prix": 750,
-      "valeur": 850,
       "contenu": [
         "Bar à crêpes (50 invités)",
         "Livre d'or audio + vidéo",
@@ -81,8 +79,6 @@
     ],
     "pack": {
       "nom": "Pack Baptême",
-      "prix": 450,
-      "valeur": 480,
       "contenu": [
         "Bar à tiramisu (40 invités)",
         "Livre d'or audio"
@@ -133,8 +129,6 @@
     ],
     "pack": {
       "nom": "Pack Baby shower",
-      "prix": 500,
-      "valeur": 550,
       "contenu": [
         "Bar à mini pancakes (50 invités)",
         "Livre d'or audio"
@@ -161,7 +155,7 @@
     "nom": "Anniversaire",
     "unNom": "un anniversaire",
     "title": "Animation anniversaire Paris & IDF | Agence Lily",
-    "meta": "Animations pour anniversaire à Paris et en Île-de-France : bar à gaufres, bar à crêpes, photobooth avec impressions illimitées. Pack anniversaire dès 600 €.",
+    "meta": "Animations pour anniversaire à Paris et en Île-de-France : bar à gaufres, bar à crêpes, photobooth avec impressions illimitées. Pack anniversaire sur devis.",
     "h1": "Animations pour un anniversaire à Paris et en Île-de-France",
     "accroche": "18 ans, 30 ans, 50 ans ou goûter d'enfants : une animation gourmande et un photobooth, et la fête démarre toute seule.",
     "enjeu": "Pour un anniversaire, on cherche à faire la fête sans passer la soirée derrière le buffet. Il faut des animations qui occupent les invités et qui laissent des souvenirs.",
@@ -189,8 +183,6 @@
     ],
     "pack": {
       "nom": "Pack Anniversaire",
-      "prix": 600,
-      "valeur": 640,
       "contenu": [
         "Bar à gaufres (50 invités)",
         "Photobooth impressions illimitées"
@@ -241,8 +233,6 @@
     ],
     "pack": {
       "nom": "Pack Entreprise",
-      "prix": 650,
-      "valeur": 690,
       "contenu": [
         "Bar à crêpes (50 personnes)",
         "Photobooth à votre logo"
