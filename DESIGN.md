@@ -1,8 +1,27 @@
 # Design system Agence Lily
 
-Direction artistique inspirée de « Rosella » (site de wedding planner haut de gamme) : fond ivoire chaud, brun très foncé, un accent taupe, grand serif, photos de mariage généreuses, filets fins, angles quasi droits, beaucoup d'air. Le luxe vient de la chaleur et de la retenue.
+Depuis décembre 2026, le site suit les codes de la landing `/reserver/`. Les valeurs vivent dans `src/assets/style.css`, bloc « DA LANDING » en fin de fichier, prioritaire sur les couches précédentes. Ne jamais écrire une couleur, une taille ou un espacement en dur dans un gabarit.
 
-Toutes les valeurs vivent dans `src/assets/style.css` (bloc `:root` et couche « DA Rosella » en fin de fichier). Ne jamais écrire une couleur, une taille ou un espacement en dur dans un template : utiliser un token ou une classe existante.
+## Règles en vigueur (priment sur les sections plus bas)
+- **Palette** : ivoire `#f8f6f2`, sable `#f0ebe4`, blanc, encre `#2a2420`, taupe `#7a6558` (survol `#5e4d43`), filets `#e2d9cf`. Teintes d'appui, réservées aux cartes d'avis : pêche `#f3e6dc`, rose `#efdcd0`, sauge `#dce2d2`.
+- **Titres** : Instrument Serif en bas de casse, jamais en capitales, alignés à gauche avec un surtitre taupe. Seuls le hero et l'appel final sont centrés.
+- **Texte** : Manrope, 16 px. Boutons et questions de FAQ en 600.
+- **Boutons** : pilules de 48 px. Taupe plein sur fond clair, blanc (`.btn.blanc`) sur photo et sur brun, blanc à filet pour le secondaire.
+- **Rayons** : 2 px pour les cartes, 6 px pour les photos et vidéos, 12 px pour la barre de navigation, 999 px pour boutons et étiquettes.
+- **En-tête** : barre flottante en verre, sous le bandeau promo.
+- **Hero** : photo plein écran, voile brun, titre centré, phrase, prix, action.
+- **Nos offres** (`partials/offre.njk`) : seul composant de prix du site. Carte brune (livré et installé), carte blanche (options), bande sable (click & collect).
+- **Avis** : cartes colorées, citation en serif. Uniquement de vrais avis Google.
+- **Appel final** (`partials/cta.njk`) : photo floutée, « Vérifier que ma date est disponible ».
+
+## Prix et promo
+- Prix, options et conditions : `src/_data/services.json`, entrée `livre-dor-audio-video`.
+- Promo : `src/_data/site.json` > `promos` (date de fin, taux, texte). Tout élément `data-p="500"` affiche seul le prix barré, puis revient au prix plein après la dernière date.
+- La landing garde ses propres dates dans `_includes/reserver/body.html` (constante `OFF`) : modifier les deux ensemble.
+
+---
+
+# Historique : direction « Rosella » (avant décembre 2026)
 
 ## 1. Principes
 1. **La photo porte l'émotion** : grandes images de vrais moments, l'interface reste neutre et chaude.
