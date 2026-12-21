@@ -1,0 +1,36 @@
+---
+permalink: /reserver/index.html
+eleventyExcludeFromCollections: true
+---
+{#- Landing page B2C du livre d'or (trafic TikTok, Instagram, publicité). Page autonome, non indexée.
+    Contenu : _includes/reserver/head.html et body.html ; médias : assets/reserver/. -#}
+{% include "reserver/head.html" %}
+{% if site.gtmId %}<script>
+// Consent Mode v2 : tout est refusé par défaut, GTM ne dépose aucun cookie de mesure avant l'accord du visiteur
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied", wait_for_update: 500 });
+try { if (localStorage.getItem("lily-consent") === "oui") gtag("consent", "update", { analytics_storage: "granted" }); } catch (e) {}
+</script>
+<!-- Google Tag Manager -->
+<script>/* Chargé au premier geste du visiteur (ou après 3,5 s) pour ne pas ralentir l'affichage */
+(function(w,d,s,l,i){var done=false;function go(){if(done)return;done=true;w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}
+['scroll','pointerdown','keydown','touchstart'].forEach(function(e){w.addEventListener(e,go,{once:true,passive:true});});
+w.addEventListener('load',function(){setTimeout(go,3500);});
+})(window,document,'script','dataLayer','{{ site.gtmId }}');</script>
+<!-- End Google Tag Manager -->{% endif %}
+</head>
+{% include "reserver/body.html" %}
+{% include "partials/analytics.njk" %}
+<style>
+.consent{position:fixed;left:20px;bottom:20px;z-index:90;max-width:380px;padding:20px;background:#fff;border:1px solid #e2d9cf;border-radius:14px;font-size:14px;color:#2a2420;box-shadow:0 12px 40px rgb(42 36 32/.12)}
+.consent p{margin:0 0 14px}.consent-btns{display:flex;gap:10px}
+.consent .btn{flex:1;padding:11px 14px;border-radius:999px;border:1px solid #d9cec4;background:#fff;color:#2a2420;font:600 14px Manrope,system-ui,sans-serif;cursor:pointer}
+.consent .btn.primary{background:#7a6558;border-color:#7a6558;color:#fff}
+@media(max-width:760px){.consent{left:12px;right:12px;bottom:12px;max-width:none}}
+</style>
+</body>
+</html>
