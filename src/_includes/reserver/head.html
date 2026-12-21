@@ -28,4 +28,13 @@ a{color:inherit}.u{text-decoration:underline;text-underline-offset:3px;text-deco
 @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media(max-width:700px){section{scroll-margin-top:70px}.pr,.bfs,.rcv,.faq,.tl{padding-block:48px!important}.prc{padding:22px!important}.prc .wd{font-size:44px!important;padding-top:16px!important}.prc ul{font-size:14px}.prc li{padding:8px 0}}
+
+/* hero video 4:3 desktop : meme video floutee en fond */
+.vids.one .vb .bgv{display:none}
+@media(min-width:821px){
+.vids.one{max-width:min(920px,82vw)!important}
+.vids.one .vb{aspect-ratio:4/3!important}
+.vids.one .vb .bgv{display:block;inset:-10%;width:120%;height:120%;filter:blur(40px) saturate(1.1) brightness(.72);transform:translateZ(0)}
+.vids.one .vb video:not(.bgv){left:50%;right:auto;width:auto;aspect-ratio:9/16;translate:-50% 0;box-shadow:0 0 60px rgb(0 0 0/.35)}
+}
 </style>
