@@ -8,7 +8,6 @@ image: "/assets/photos/formule-audio.webp"
 banniere: "/assets/photos/occasion-anniversaire.webp"
 date: 2026-12-18
 publication: 2026-12-18
-draft: true
 faq:
   - q: "Quel livre d'or choisir pour un anniversaire de 30 ans ?"
     a: "<strong>Un format qui laisse place à l'humour.</strong> Le livre d'or audio s'y prête bien, parce que les amis se lâchent davantage au téléphone que sur une page blanche."
