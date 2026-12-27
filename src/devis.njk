@@ -14,7 +14,7 @@ faqDevis:
 {% include "partials/crumbs.njk" %}
 <section class="page-head u-pb0"><div class="wrap">
 <span class="eyebrow">Réserver ma date</span>
-<h1>Demandez votre devis livre d'or audio</h1>
+<h1>Demandez votre devis livre d'or audio et vidéo</h1>
 <p class="lede">Disponibilité et devis précis sous {{ site.delaiReponse }}.</p>
 </div></section>
 <section class="section u-pt6"><div class="wrap two-cols">
@@ -42,7 +42,9 @@ faqDevis:
 </div>
 <div class="f-row">
 <label class="f-field"><span>Nombre d'invités <small>environ</small></span><input name="invites" type="number" min="1" max="2000" inputmode="numeric"></label>
+<label class="f-field"><span>Code promo <small>facultatif</small></span><input name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" aria-describedby="code-info"></label>
 </div>
+<div class="box code-info" id="code-info" role="status" hidden></div>
 <details class="f-more">
 <summary>Choisir la livraison ou le click &amp; collect, laisser un message <small>facultatif</small></summary>
 <div class="f-more-body">
@@ -109,6 +111,38 @@ faqDevis:
   var fq = q.get("formule");
   if (fq) [].forEach.call(form.elements.formule.options, function (o) { if (o.value.indexOf(fq + " (") === 0) form.elements.formule.value = o.value; });
   (function () { var d = document.querySelector(".f-more"); if (d && (form.elements.formule.value !== "Je ne sais pas encore" || form.elements.message.value)) d.open = true; })();
+
+  // Codes promo (site.json > codes). Non cumulables avec la promo en cours (promo.njk) : on affiche le prix le plus bas.
+  // Les codes LILY-XXXX viennent de la roue du jeu concours : ils sont vérifiés à la main avant l'envoi du devis.
+  var CODES = {{ site.codes | json | safe }};
+  var PRIX = { {% for f in livre.formules %}{{ f.nom | json | safe }}: {{ f.prix }}{% if not loop.last %}, {% endif %}{% endfor %} };
+  var champCode = form.elements.code, infoCode = document.getElementById("code-info");
+  function verifierCode() {
+    var saisi = champCode.value.trim().toUpperCase(), eur = function (n) { return n.toLocaleString("fr-FR") + " €"; };
+    if (!saisi) { infoCode.hidden = true; return null; }
+    var o = CODES.filter(function (x) { return x.code === saisi && Date.now() < Date.parse(x.fin); })[0], texte;
+    if (o) {
+      var plein = PRIX[o.formule], avecCode = plein - o.remise, promo = Math.round(plein * (window.lilyPromo ? window.lilyPromo().taux : 1));
+      texte = promo <= avecCode
+        ? "Code " + o.code + " reconnu. L'offre en cours est au moins aussi avantageuse : vous payez " + eur(promo) + " au lieu de " + eur(plein) + ". Les 2 remises ne se cumulent pas."
+        : "Code " + o.code + " appliqué : " + eur(o.remise) + " offerts, soit " + eur(avecCode) + " au lieu de " + eur(plein) + ", livré et installé.";
+    } else if (/^LILY-[A-Z0-9]{4}$/.test(saisi)) texte = "Code du jeu concours enregistré. Nous vérifions votre lot et l'appliquons à votre devis.";
+    else texte = "Ce code n'est pas reconnu ou n'est plus valable. Vous pouvez quand même envoyer votre demande.";
+    infoCode.textContent = texte;
+    infoCode.hidden = false;
+    return o;
+  }
+  if (q.get("code")) champCode.value = q.get("code").slice(0, 20).toUpperCase();
+  // Arrivée depuis le flyer (QR code) : le message passe en haut du formulaire
+  if (champCode.value) form.insertBefore(infoCode, form.firstChild);
+  var codeOk = verifierCode();
+  // promo.njk se charge en bas de page : on recalcule une fois la promo connue
+  document.addEventListener("DOMContentLoaded", verifierCode);
+  if (codeOk && !fq && !c && form.elements.formule.value === "Je ne sais pas encore") {
+    form.elements.formule.value = codeOk.formule + " (formule)";
+    document.querySelector(".f-more").open = true;
+  }
+  champCode.addEventListener("input", verifierCode);
   if (q.get("erreur")) erreur("L'envoi n'a pas fonctionné. Réessayez, ou " + contact);
 
   form.addEventListener("submit", function (e) {

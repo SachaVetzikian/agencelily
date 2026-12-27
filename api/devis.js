@@ -16,6 +16,7 @@ const CHAMPS = {
   volume: "Mariages par an",
   invites: "Nombre d'invités",
   formule: "Formule",
+  code: "Code promo",
   message: "Message",
   config: "Sélection du simulateur",
   estimation: "Estimation",
