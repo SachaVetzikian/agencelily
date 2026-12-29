@@ -8,7 +8,6 @@ image: "/assets/photos/trio-souvenirs.webp"
 banniere: "/assets/photos/blog-livre-dor-original.webp"
 date: 2026-12-22
 publication: 2026-12-22
-draft: true
 faq:
   - q: "Les personnes âgées savent-elles utiliser un livre d'or audio ?"
     a: "<strong>Oui, et souvent mieux que tout le monde.</strong> Décrocher un combiné, attendre le bip, parler, raccrocher. Ce sont des gestes qu'elles connaissent depuis toujours."
