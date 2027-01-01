@@ -8,7 +8,6 @@ image: "/assets/photos/formule-video.webp"
 banniere: "/assets/photos/hero-livre-dor.webp"
 date: 2026-12-25
 publication: 2026-12-25
-draft: true
 faq:
   - q: "Que veut dire audio guest book ?"
     a: "<strong>Livre d'or audio, tout simplement.</strong> Guest book signifie livre d'or en anglais, et audio précise que les invités parlent au lieu d'écrire."
