@@ -617,7 +617,7 @@ document.querySelectorAll('.vb video').forEach(v=>{v.muted=true;const p=v.play()
 {
 const OFF=[{end:new Date('2027-01-15T23:59:59+01:00').getTime(),r:.7,tb:"<b>Offre de lancement -30 %</b> jusqu'au vendredi 15 janvier",lt:"Offre de lancement",h:"<b>Offre de lancement -30 %</b> jusqu'au 15 janvier"},{end:new Date('2027-01-31T23:59:59+01:00').getTime(),r:.8,tb:"<b>Offre -20 %</b> jusqu'au dimanche 31 janvier",lt:"Offre -20 %",h:"<b>Offre -20 %</b> jusqu'au 31 janvier"}];let END=0,R=1,CUR=null;
 const fmt=n=>n.toLocaleString('fr-FR')+' €',$=id=>document.getElementById(id);
-const wa=t=>'https://wa.me/33665704220?text='+encodeURIComponent(t);
+const wa=t=>'https://wa.me/33665704220?text='+encodeURIComponent(t+(window.lilyRef?'\n\n(réf. '+window.lilyRef()+')':''));
 const fd=v=>new Date(v+'T12:00:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 function prices(){
   const o=OFF.find(x=>Date.now()<x.end)||null;if(o!==CUR){CUR=o;if(o){END=o.end;R=o.r;const a=document.getElementById('lbt'),b=document.getElementById('hot');if(a)a.innerHTML=o.tb;if(b)b.innerHTML=o.h;document.querySelectorAll('.lt').forEach(e=>e.textContent=o.lt);requestAnimationFrame(()=>typeof navTop=='function'&&navTop())}else{END=0;R=1}}
@@ -666,7 +666,7 @@ function draw(){cm.value=vm;cy.value=vy;const f=new Date(vy,vm,1),off=(f.getDay(
 for(let d=1;d<=n;d++){const x=new Date(vy,vm,d),w=x.getDay();h+=`<button type="button" data-d="${d}" class="${w===0||w===6?'we':''}${sel&&+sel===+x?' sel':''}" ${x<mn?'disabled':''} aria-label="${d} ${MO[vm]} ${vy}">${d}</button>`}cg.innerHTML=h;
 $('cp').disabled=vy===t.getFullYear()&&vm===t.getMonth()}
 function pick(d,keep){if(!keep)sel=new Date(vy,vm,d);const L=sel.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-ds.innerHTML=`Votre date : <b>${L}</b>`;go.href='https://wa.me/33665704220?text='+encodeURIComponent(`Bonjour, je souhaite vérifier la disponibilité du ${L} pour le livre d'or Lily (formule ${FN[fm]}).`);go.classList.remove('off');go.removeAttribute('aria-disabled');draw()}
+ds.innerHTML=`Votre date : <b>${L}</b>`;go.href='https://wa.me/33665704220?text='+encodeURIComponent(`Bonjour, je souhaite vérifier la disponibilité du ${L} pour le livre d'or Lily (formule ${FN[fm]}).`+(window.lilyRef?'\n\n(réf. '+window.lilyRef()+')':''));go.classList.remove('off');go.removeAttribute('aria-disabled');draw()}
 cg.addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(b&&!b.disabled)pick(+b.dataset.d)});
 $('cp').onclick=()=>{vm--;if(vm<0){vm=11;vy--}draw()};$('cn').onclick=()=>{vm++;if(vm>11){vm=0;vy++}if(vy>t.getFullYear()+3){vy--;vm=11}draw()};
 cm.onchange=()=>{vm=+cm.value;draw()};cy.onchange=()=>{vy=+cy.value;if(vy===t.getFullYear()&&vm<t.getMonth())vm=t.getMonth();draw()};
