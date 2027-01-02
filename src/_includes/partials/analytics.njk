@@ -4,6 +4,30 @@
    Événements poussés dans le dataLayer : generate_lead (devis envoyé), clic_devis, clic_appel, clic_email, temoignage_ecoute. #}
 {% set mesure = site.gtmId or site.ga4Id %}
 <script>
+// Provenance des demandes : mémorise d'où vient le visiteur (?src=tiktok, utm_source, site référent) et sa page d'arrivée,
+// puis l'ajoute aux formulaires de devis (champ « source ») et aux messages WhatsApp (réf.). Aucune donnée personnelle.
+(function () {
+  var K = "lily-src", o = null;
+  try { o = JSON.parse(localStorage.getItem(K) || "null"); } catch (e) {}
+  var q = new URLSearchParams(location.search), s = q.get("src") || q.get("utm_source"), r = "";
+  try { r = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : ""; } catch (e) {}
+  if (/agencelily/.test(r)) r = "";
+  if (s || !o) {
+    o = { src: (s || r || "direct").toLowerCase().slice(0, 40), page: location.pathname, date: new Date().toISOString().slice(0, 10) };
+    try { localStorage.setItem(K, JSON.stringify(o)); } catch (e) {}
+  }
+  window.lilySource = function () { return o.src + ", arrivé sur " + o.page + " le " + o.date + ", demande depuis " + location.pathname; };
+  window.lilyRef = function () { return (location.pathname.indexOf("/reserver") === 0 ? "RES" : "SITE") + "-" + o.src.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 10); };
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll('form[action="/api/devis"]').forEach(function (f) {
+      var i = f.querySelector('input[name="source"]');
+      if (!i) { i = document.createElement("input"); i.type = "hidden"; i.name = "source"; f.appendChild(i); }
+      i.value = window.lilySource();
+    });
+  });
+})();
+</script>
+<script>
 window.dataLayer = window.dataLayer || [];
 window.lilyTrack = function (name, params) {
   var p = params || {};

@@ -22,6 +22,7 @@ const CHAMPS = {
   estimation: "Estimation",
   service: "Page d'origine (service)",
   pack: "Pack demandé",
+  source: "Provenance",
 };
 
 function lireCorps(req) {
